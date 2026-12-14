@@ -5,8 +5,8 @@
   "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
   "repo_branch": "main",
   "repo_sync": "origin/main...main = behind 0 / ahead 34",
-  "evidence_commit": "<EVIDENCE_COMMIT>",
-  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/<EVIDENCE_COMMIT>/shadow-fill-fidelity-01/",
+  "evidence_commit": "616f4ee33333f539f4b8a4e7a22899e978902485",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/616f4ee33333f539f4b8a4e7a22899e978902485/shadow-fill-fidelity-01/",
   "raw_verified": "Immutable evidence artifacts (logs, screenshots, MOCK/UI_TEST fixture, sample) pinned at the evidence commit. Each fetched over Raw returns HTTP 200 and downloaded SHA256 matches local. REPORT/MANIFEST/SHA256SUMS follow-up doc commits are visible in git history; latest docs match the pushed origin/main HEAD.",
   "worktree_note": "57 modified / 179 untracked pre-existing changes untouched this round; this round touched only the six source files listed under source_files. No git add/commit/push on the main repo.",
   "release_exe": {
