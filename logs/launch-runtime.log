@@ -1,0 +1,47 @@
+运行与截图日志（DP-DESKTOP-VM-VISUAL-ACCEPTANCE-01，本机默认环境验收轮）
+时间：2026-12-15 CST（UTC+8）
+采集方式：gcu 绑定进程窗口 → AX 树读取（getState）→ 导航 Shadow 页 / 滚动；
+截图由 PrintWindow 按 PID 抓取（capture-window.ps1），未使用外注 SendInput / 全局鼠标键盘。
+每个场景独立进程；上一场景结束后 Stop-Process 再启动下一场景。
+环境变量：OFFLINE=1；DATA_ROOT=<session>\run\data；SHADOW_MIRROR 指向对应 mirror-X；
+SHADOW_RUN_ID 全程未设置（不绕过默认最新选择与失败阻断）。
+
+场景 A 零成交脱敏 run
+  PID 23424  mirror-A  窗口标题 "deep-prediction · 只读监控"
+  观察：选中 20261214-144804-082badaa045b；synced；Settled 0；两条轨道 PnL 占位「暂无已结算成交」。
+  截图：A-zero-trade-run.png / A-zero-trade-pnl-placeholder.png
+
+场景 B 有成交合成 fixture（首跑，最大化）
+  PID 23244  mirror-B
+  观察：2 条 / 1 胜 1 负；250ms 0.130000、1000ms 0.000000；两条记录 +0.250000 / -0.120000。
+  截图：B-nonzero-test-run.png / B-run-provenance.png
+
+场景 C 新 run 同步失败
+  PID 28252  mirror-C
+  观察：阻断页「没有可用的本地 Shadow run」；展示失败 run testfixture-b-newer-failed 与失败原因；
+  旧 run testfixture-a-old 仅作历史缓存；无 cohort 表、无 PnL。
+  截图：C-newer-run-sync-failed.png
+
+场景 D 双有效 run 自动选新
+  PID 27372  mirror-D
+  观察：自动选中 testfixture-newer-1rec（1 条 / 1 胜 0 负 / 0.200000）；旧 5 记录 run 未混入。
+  截图：D-latest-run-selected.png / D-run-provenance.png
+
+场景 E 无有效 run
+  PID 24952  mirror-E
+  观察：提示「未发现任何 runs/ 运行目录」；无旧账本回退、无旧 PnL。
+  截图：E-no-valid-run.png
+
+场景 B 普通尺寸布局复核（重拉）
+  PID 25696  mirror-B  普通尺寸（未最大化）
+  观察：侧栏导航 + cohort + 双轨道表 + 成交表在普通尺寸下完整可见，列无横向溢出。
+  截图：F-main-window-layout.png
+
+进程收尾
+  全部场景结束后 Stop-Process 所有 deep-prediction-desktop 进程；未在宿主机留下常驻 GUI。
+
+展示层观察（未改源码，交主控决策）
+  - C/E 阻断与空态页：左侧「重新读取账本」按钮与下方「来源: …」一行文字在左侧存在重叠（按钮压住来源行开头）。
+  - C 阻断长句在最大化宽度下右侧尾部仍被裁切（未见横向滚动条）；来源行同样在右侧截断。
+  - A 页 binary_sha256 在界面为前缀截断显示（完整 64 位哈希在 manifest / 本证据 fixture-verification.json）。
+  - 本轮未做任何源码修改；是否做最小展示层修正并重新 Release 编译，需主控拍板。

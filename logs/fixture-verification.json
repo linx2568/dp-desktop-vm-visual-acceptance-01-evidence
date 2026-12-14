@@ -1,0 +1,141 @@
+{
+  "ticket": "DP-DESKTOP-VM-VISUAL-ACCEPTANCE-01",
+  "captured_at_cst": "2026-12-15T03:10:43+08:00",
+  "offline": true,
+  "note": "B/C/D/E 全部为离线合成测试 fixture，slug 前缀 TESTDATA、run_id 前缀 testfixture；不得将合成 PnL 当作生产盈利。A 为既有本地脱敏零成交镜像，未访问生产 VPS。",
+  "fixture_root": "fixtures/mirror-<X>.zip，包内根目录 data/local-shadow/...",
+  "scenarios": [
+    {
+      "scenario": "A",
+      "title": "零成交生产脱敏 run",
+      "data_class": "real-anonymized-mirror",
+      "zip": "fixtures/mirror-A.zip",
+      "run_id": "20261214-144804-082badaa045b",
+      "started_at": "2026-12-14T14:48:04.706+00:00",
+      "binary_sha256": "483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f",
+      "strategy_version": "twap-fair-d37198606cb5",
+      "config_hash": "1417bdb18b60",
+      "manifest_status": "running",
+      "sync_status": "synced",
+      "last_synced_at": "2026-12-14T17:02:24.115996600+00:00",
+      "record_count": 0,
+      "settled": 0,
+      "wins": 0,
+      "losses": 0,
+      "pnl": { "250ms": "暂无已结算成交", "1000ms": "暂无已结算成交" },
+      "records": [],
+      "expected_selector": "选中该唯一已发布 run；零成交放行；不把旧 run 历史收益当当前统计；不显示已验证的 0.000000。",
+      "observed": {
+        "run_id": "20261214-144804-082badaa045b",
+        "synced": true,
+        "settled": 0,
+        "cohort": "0 条 / 0 胜 0 负",
+        "pnl_placeholder": "两条轨道均显示「暂无已结算成交」",
+        "screenshots": ["screenshots/A-zero-trade-run.png", "screenshots/A-zero-trade-pnl-placeholder.png"]
+      }
+    },
+    {
+      "scenario": "B",
+      "title": "有成交合成 fixture",
+      "data_class": "synthetic-test",
+      "zip": "fixtures/mirror-B.zip",
+      "run_id": "testfixture-b-20261215",
+      "started_at": "2026-12-15T02:00:00.000+00:00",
+      "strategy_version": "twap-fair-fixture-b",
+      "config_hash": "cfgfixtureb",
+      "manifest_status": "completed",
+      "sync_status": "synced",
+      "last_synced_at": "2026-12-15T02:30:00.000+00:00",
+      "record_count": 2,
+      "settled": 2,
+      "wins": 1,
+      "losses": 1,
+      "pnl": { "250ms": "0.130000", "1000ms": "0.000000" },
+      "records": [
+        { "slug": "TESTDATA-up-win", "side": "Up", "winner": "Up", "won": true, "net_pnl_250ms": "0.250000", "net_pnl_1000ms": "0.000000" },
+        { "slug": "TESTDATA-down-loss", "side": "Up", "winner": "Down", "won": false, "net_pnl_250ms": "-0.120000", "net_pnl_1000ms": "0.000000" }
+      ],
+      "arithmetic_check": "250ms 净 PnL = 0.250000 + (-0.120000) = 0.130000；1000ms 两条均 no_match，净 0.000000。",
+      "expected_selector": "选中该唯一已发布 run；记录按 run_id 过滤，其他 run 不混入统计。",
+      "observed": {
+        "settled": 2,
+        "wins_losses": "1 胜 / 1 负",
+        "cohort": "2 条",
+        "pnl": "250ms 0.130000 / 1000ms 0.000000",
+        "screenshots": ["screenshots/B-nonzero-test-run.png", "screenshots/B-run-provenance.png"]
+      }
+    },
+    {
+      "scenario": "C",
+      "title": "新 run 同步失败阻断",
+      "data_class": "synthetic-test",
+      "zip": "fixtures/mirror-C.zip",
+      "failed_candidate": {
+        "run_id": "testfixture-b-newer-failed",
+        "started_at": "2026-12-15T02:20:00.000+00:00",
+        "status": "failed",
+        "error": "首次同步失败：trades 文件截断（测试 fixture，非生产）",
+        "published_to_runs": false
+      },
+      "historical_cache": {
+        "run_id": "testfixture-a-old",
+        "started_at": "2026-12-15T01:00:00.000+00:00",
+        "sync_status": "synced",
+        "last_synced_at": "2026-12-15T01:30:00.000+00:00",
+        "record_count": 1
+      },
+      "expected_selector": "新 run 失败且晚于最新已发布 run → 阻断当前统计；展示失败 run 的 run_id/启动时间/失败原因；旧 run 仅标历史缓存，不展示旧 PnL，不出 cohort 聚合表。",
+      "observed": {
+        "blocked": true,
+        "failed_run_id": "testfixture-b-newer-failed",
+        "historical_cache_label": "testfixture-a-old 仅为旧数据，不参与当前统计",
+        "no_cohort_or_pnl": true,
+        "screenshots": ["screenshots/C-newer-run-sync-failed.png"]
+      }
+    },
+    {
+      "scenario": "D",
+      "title": "双有效 run 自动选较新",
+      "data_class": "synthetic-test",
+      "zip": "fixtures/mirror-D.zip",
+      "selected": {
+        "run_id": "testfixture-newer-1rec",
+        "started_at": "2026-12-15T02:10:00.000+00:00",
+        "strategy_version": "twap-fair-newer",
+        "config_hash": "cfgnew",
+        "record_count": 1,
+        "settled": 1,
+        "wins": 1,
+        "losses": 0,
+        "pnl": { "250ms": "0.200000", "1000ms": "0.000000" },
+        "records": [{ "slug": "TESTDATA-newer", "side": "Down", "winner": "Down", "won": true, "net_pnl_250ms": "0.200000" }]
+      },
+      "excluded": {
+        "run_id": "testfixture-old-5rec",
+        "started_at": "2026-12-15T00:30:00.000+00:00",
+        "record_count": 5
+      },
+      "expected_selector": "不设置 run_id override；自动选 started_at 较晚的 newer-1rec；汇总/胜率/PnL/记录全部属于新选 run，旧 5 记录不混入。",
+      "observed": {
+        "selected_run_id": "testfixture-newer-1rec",
+        "settled": 1,
+        "wins_losses": "1 胜 / 0 负",
+        "pnl": "250ms 0.200000 / 1000ms 0.000000",
+        "screenshots": ["screenshots/D-latest-run-selected.png", "screenshots/D-run-provenance.png"]
+      }
+    },
+    {
+      "scenario": "E",
+      "title": "无有效 run",
+      "data_class": "synthetic-test",
+      "zip": "fixtures/mirror-E.zip",
+      "state": "runs/ 为空目录，sync-manifest.json 的 runs 为空对象 {}",
+      "expected_selector": "明确提示「未发现任何 runs/ 运行目录」；不回退扁平旧账本；不显示旧版本 PnL。",
+      "observed": {
+        "message": "未发现任何 runs/ 运行目录",
+        "fallback_legacy_ledger": false,
+        "screenshots": ["screenshots/E-no-valid-run.png"]
+      }
+    }
+  ]
+}

@@ -1,9 +1,51 @@
-path=D:\dev\projects\deep-prediction\desktop\target\release\deep-prediction-desktop.exe
-size_bytes=28006912
-sha256=dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
-expected_sha256=dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
-match=True
-pe_signature=0x00004550
-machine=0x8664
-architecture=x64 Windows PE32+
-is_cli=false (bin target desktop/src/main.rs, GPUI types)
+EXE 身份与格式校验（DP-DESKTOP-VM-VISUAL-ACCEPTANCE-01，本机默认环境验收轮）
+采集时间（本地 CST / UTC+8）：2026-12-15 03:10
+标注：[已实测] 本轮本地命令采集。
+
+文件路径
+  D:\dev\projects\deep-prediction\desktop\target\release\deep-prediction-desktop.exe
+
+大小（bytes）
+  28,006,912
+
+SHA256（小写）
+  dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
+
+与工单预期哈希
+  预期：dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
+  实测：一致（完全相等）
+
+PE 结构（[已实测]，二进制解析）
+  DOS 签名：MZ
+  PE 签名 e_lfanew 偏移：264（0x108）
+  PE 签名：0x00004550（"PE\0\0"）
+  COFF Machine：0x8664（AMD64 / x64）
+  Optional Header Magic：0x020B（PE32+，64 位）
+  结论：Windows x64 PE32+，非 32 位 PE32（0x10B）。
+
+身份判定
+  构建自 desktop crate（desktop/src/main.rs，GPUI 原生桌面壳）；
+  不是 CLI（core/cli 二进制）。进程名 deep-prediction-desktop，窗口标题
+  "deep-prediction · 只读监控"。
+
+运行环境（[已实测]）
+  主机名：WIN-NDRD70GD2QJ
+  系统：Windows 11 专业版 build 26300
+  DPI：144（缩放 1.5）
+  会话身份：WIN-NDRD70GD2QJ\Linx
+  执行模式：本机默认工作环境（主控改判：放弃 Hyper-V / Sandbox / 新 MCP 自动化探索，
+  保留已编译 EXE 与现有代码，未安装新软件，未调整权限）。
+
+本轮构建状态
+  未重新编译、未改 Desktop 源码；所用 EXE 为编译轮既有 Release 产物，哈希如上。
+  主仓库 HEAD：af7eaa08c3b99247fe9927ec971bd3ed86daee04（详见 logs/git-status.txt）。
+
+启动时环境变量（每个场景同一进程内设置，Start-Process 继承；SHADOW_RUN_ID 全程保持空）
+  DEEP_PREDICTION_DESKTOP_OFFLINE=1
+  DEEP_PREDICTION_DATA_ROOT=<session>\run\data
+  DEEP_PREDICTION_SHADOW_MIRROR=<session>\build\mirror-<X>\data\local-shadow
+  DEEP_PREDICTION_SHADOW_RUN_ID=（未设置，禁止显式指定 run 以绕过默认最新选择与失败阻断）
+
+隔离与边界
+  离线模式：未探测生产 VPS；未连接真实交易服务；未加载 API key / 交易凭据 / session key；
+  未启动 Live；未提交订单；未改 Kill Switch；未部署二进制；未重启生产 dp-shadow。

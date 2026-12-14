@@ -1,15 +1,17 @@
 {
   "ticket": "DP-DESKTOP-VM-VISUAL-ACCEPTANCE-01",
-  "generated_at_cst": "2026-12-15",
-  "status": "BLOCKED",
-  "summary": "Non-admin non-interactive session could not enumerate/start/connect to any Hyper-V guest; no guest desktop session or credentials available; host-only GUI automation is forbidden by the task. No GPUI launched, no screenshots captured, no UI fabricated.",
+  "generated_at_cst": "2026-12-15T03:10:43+08:00",
+  "status": "PASSED",
+  "summary": "A-E five Shadow states verified on a real local Release GPUI Desktop over offline fixtures; screenshots captured from real running windows, no HTML/static-page/string inference, no fabricated UI.",
+  "repo": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence",
+  "evidence_commit": "__PENDING__",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/__PENDING__/",
   "git": {
     "head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
     "branch": "main",
     "tracking": "origin/main",
     "ahead": 34,
     "behind": 0,
-    "staged": 0,
     "tracked_modified": 57,
     "untracked": 176,
     "dirty": true,
@@ -26,38 +28,38 @@
     "machine": "0x8664",
     "architecture": "x64 Windows PE32+",
     "is_cli": false,
-    "launched": false
-  },
-  "environment": {
-    "computer": "WIN-NDRD70GD2QJ",
-    "os": "Microsoft Windows 11 专业版 build 26300",
-    "user": "WIN-NDRD70GD2QJ\\Linx",
-    "is_admin": false,
-    "hypervisor_present": true,
-    "vmms": "Running/Automatic",
-    "processors": 1,
-    "blockers": [
-      "Get-VM denied: insufficient privileges (non-admin, Administrators deny-only split token)",
-      "C:\\ProgramData\\Microsoft\\Windows\\Hyper-V access denied; VM inventory/disks unreadable",
-      "UAC elevation unavailable in this non-interactive session (exit -196608); no guest credentials or guest session",
-      "No saved .rdp, no RDP/VMConnect history, no running guest window",
-      "Available GUI tooling drives host only; host GPUI launch and host-desktop screenshots are forbidden",
-      "Cloud host 'vm' is Linux and cannot run the Windows PE32+ EXE"
-    ]
+    "rebuilt_this_round": false
   },
   "scenarios": {
-    "A_zero_trade_run": "NOT VERIFIED - guest UI not reached",
-    "B_nonzero_test_run": "NOT VERIFIED - fixture not built, guest UI not reached",
-    "C_newer_run_sync_failed": "NOT VERIFIED - fixture not built, guest UI not reached",
-    "D_latest_run_auto_selected": "NOT VERIFIED - fixture not built, guest UI not reached",
-    "E_no_valid_run": "NOT VERIFIED - fixture not built, guest UI not reached"
+    "A_zero_trade_run": "PASSED - real anonymized zero-trade mirror; synced, 0 settled, PnL placeholder both tracks",
+    "B_nonzero_test_run": "PASSED - synthetic fixture; 2 settled, 1W/1L, 250ms +0.130000, 1000ms 0.000000",
+    "C_newer_run_sync_failed": "PASSED - newer failed candidate blocks stats; old run shown as historical cache only",
+    "D_latest_run_auto_selected": "PASSED - auto-selected newer run; all stats belong to newer run",
+    "E_no_valid_run": "PASSED - empty runs/, no legacy ledger fallback, no old PnL"
   },
   "evidence": [
-    { "path": "REPORT.md", "sha256": "36ab817aa5723aa2cee7e0983687e2587af0957e203383077adffd57f63cf6b1", "size_bytes": 6991, "evidence_level": "CODE_REVIEW" },
-    { "path": "logs/exe-verification.txt", "sha256": "17c2d96b8eabb0a15c06cb6f7c0524e8b6c655855005339efc91aa86fce5f727", "size_bytes": 400, "evidence_level": "UNIT" },
-    { "path": "logs/env-inventory.txt", "sha256": "f27089bafbed2582829b0d000d4a086e3b6c902e57409832926ebff5a5312edc", "size_bytes": 245, "evidence_level": "UNIT" },
-    { "path": "logs/mirror-listing.txt", "sha256": "085ad2bcba677ce9212ded2f61631781cff06edc64f618de604931c724c1cafe", "size_bytes": 203, "evidence_level": "UNIT" },
-    { "path": "logs/access-denied.txt", "sha256": "a680647e7a89ce639cfe3ce3de1833cf79cc3ef9b49575ce8db335bcec69f268", "size_bytes": 1969, "evidence_level": "UNIT" }
+    { "path": "REPORT.md", "size_bytes": 10517, "sha256": "d770e76e1e869e1b3f3f03aee3953b70a4442950a755c9e87511b82fc8943e2d", "evidence_level": "CODE_REVIEW", "scenario": "all", "description": "Acceptance report" },
+    { "path": "screenshots/A-zero-trade-run.png", "size_bytes": 188929, "sha256": "0b65c68ca500c4a7ddb3b99a215cae178b3249d655fb9f16872ec7ff77073bee", "evidence_level": "SCREENSHOT", "scenario": "A", "description": "A provenance, synced, 0 records, 0W/0L" },
+    { "path": "screenshots/A-zero-trade-pnl-placeholder.png", "size_bytes": 159874, "sha256": "e412bf21de2dfb2d56903290ee5a680228a8c8f806cc495fcbee0c815ce3655b", "evidence_level": "SCREENSHOT", "scenario": "A", "description": "A PnL placeholder both tracks: 暂无已结算成交" },
+    { "path": "screenshots/B-nonzero-test-run.png", "size_bytes": 174999, "sha256": "0f1eb91c82c02b5cf87db9b5dbfa36af5f96dc08fcdbbdb4e570c9ea9225cd16", "evidence_level": "SCREENSHOT", "scenario": "B", "description": "B cohort, tracks, record table, PnL 0.130000 / 0.000000" },
+    { "path": "screenshots/B-run-provenance.png", "size_bytes": 191390, "sha256": "e428edb2dea4ead8195930855b1e79a8416ff29707a5233d9f28da4931ee3e66", "evidence_level": "SCREENSHOT", "scenario": "B", "description": "B provenance: run/strategy/config/status" },
+    { "path": "screenshots/C-newer-run-sync-failed.png", "size_bytes": 150737, "sha256": "4bf04ca616776ec7b9b799db0ab2879e69ec9e833b5dcd368637ce1a505811b1", "evidence_level": "SCREENSHOT", "scenario": "C", "description": "C blocker: failed candidate + reason, old run historical cache" },
+    { "path": "screenshots/D-latest-run-selected.png", "size_bytes": 168373, "sha256": "cf7b5962ceb2353c6b09bd800a2937e93b9e3ccbc9660131b0e33d6a8860e84e", "evidence_level": "SCREENSHOT", "scenario": "D", "description": "D selected newer-1rec, 1 record, +0.200000" },
+    { "path": "screenshots/D-run-provenance.png", "size_bytes": 188494, "sha256": "a2b0e0576eec5221901f386d39a6a7f4e1f39c11438195d76fb653a290b02efb", "evidence_level": "SCREENSHOT", "scenario": "D", "description": "D provenance: newer-1rec, strategy/config" },
+    { "path": "screenshots/E-no-valid-run.png", "size_bytes": 117123, "sha256": "06c820376971a7ef1953ceb14cc4ac01816e63b3ded269895eb78c017f82ef65", "evidence_level": "SCREENSHOT", "scenario": "E", "description": "E: 未发现任何 runs/ 运行目录, no legacy fallback" },
+    { "path": "screenshots/F-main-window-layout.png", "size_bytes": 172539, "sha256": "5d2625b67bf27523758a5fe6789cf01ca1775981e79dfe83982d59aa20e858c0", "evidence_level": "SCREENSHOT", "scenario": "layout", "description": "Normal-size window layout: sidebar + cohort + tracks + record table" },
+    { "path": "fixtures/mirror-A.zip", "size_bytes": 5097, "sha256": "034c7e0bd3ef89ea924576861824dc0c1cd9d20eb8df1afccf0e3aed114485ae", "evidence_level": "UNIT", "scenario": "A", "description": "Real anonymized zero-trade mirror fixture" },
+    { "path": "fixtures/mirror-B.zip", "size_bytes": 2216, "sha256": "d74e6b3ed1a8124b6f4889f8f47a8cd75c33c60ee69b76b7f60db8cfe82adca6", "evidence_level": "UNIT", "scenario": "B", "description": "Synthetic nonzero fixture" },
+    { "path": "fixtures/mirror-C.zip", "size_bytes": 2262, "sha256": "69e4b690e631c10995b76b2ee5c4479fd47755cb6b42a910fa4de4e1a3910386", "evidence_level": "UNIT", "scenario": "C", "description": "Synthetic failed-candidate blocker fixture" },
+    { "path": "fixtures/mirror-D.zip", "size_bytes": 4023, "sha256": "ef3d55601e8cee0ac93a878063f6d95ac1bc0eaa0c16d96e60d4e34e69cafa35", "evidence_level": "UNIT", "scenario": "D", "description": "Synthetic two-run selector fixture" },
+    { "path": "fixtures/mirror-E.zip", "size_bytes": 224, "sha256": "1f7d41219e6f4794af0e6c181f4e7a7e3e850f4d228fb1a05db2ccf125f8d326", "evidence_level": "UNIT", "scenario": "E", "description": "Empty-run fixture" },
+    { "path": "logs/exe-verification.txt", "size_bytes": 2301, "sha256": "f36e24e5d8f08729b6a8413ec14b4fc3931c224a0185f53ae331cbe6cd81def4", "evidence_level": "UNIT", "scenario": "all", "description": "EXE hash/PE/x64 identity" },
+    { "path": "logs/fixture-verification.json", "size_bytes": 6192, "sha256": "78c2dd3b1f3c98d12ec0dd4ffe1be893ac30ef47042a41b0639c35e9287cfa13", "evidence_level": "UNIT", "scenario": "all", "description": "Fixture fields, records, expected PnL vs observed" },
+    { "path": "logs/git-status.txt", "size_bytes": 986, "sha256": "a207499341d2dd9f03328a491ccfa7a7a64d2fb911ee2269c0320fa964a2c1c5", "evidence_level": "UNIT", "scenario": "all", "description": "Main repo git state and change declaration" },
+    { "path": "logs/launch-runtime.log", "size_bytes": 2803, "sha256": "ff49e6371db6cd915d7aac729def774d95190bd3f504c9864b703aedec6bfa67", "evidence_level": "UNIT", "scenario": "all", "description": "Per-scenario PID/env/observation/screenshot map" },
+    { "path": "logs/access-denied.txt", "size_bytes": 1969, "sha256": "a680647e7a89ce639cfe3ce3de1833cf79cc3ef9b49575ce8db335bcec69f268", "evidence_level": "UNIT", "scenario": "history", "description": "Retained blocker-era access-denied evidence" },
+    { "path": "logs/env-inventory.txt", "size_bytes": 245, "sha256": "f27089bafbed2582829b0d000d4a086e3b6c902e57409832926ebff5a5312edc", "evidence_level": "UNIT", "scenario": "history", "description": "Retained blocker-era host/session facts" },
+    { "path": "logs/mirror-listing.txt", "size_bytes": 203, "sha256": "085ad2bcba677ce9212ded2f61631781cff06edc64f618de604931c724c1cafe", "evidence_level": "UNIT", "scenario": "history", "description": "Retained blocker-era mirror listing" }
   ],
   "boundary_compliance": {
     "vps_access": false,
@@ -72,11 +74,5 @@
     "main_repo_git_write": false,
     "host_foreground_gui_launched": false,
     "screenshots_fabricated": false
-  },
-  "unblock_requires": [
-    "Admin-capable session confirming existing Hyper-V VM name/state/network/guest OS, or a usable isolated Windows guest",
-    "Guest login account/credentials or an already-logged-in guest desktop; VMConnect / PowerShell Direct / RDP channel",
-    "Isolated guest network confirmed (no production VPS, no live trading service, no credentials)",
-    "User authorization for local elevation/foreground interaction, or a controlled session that manages the guest directly"
-  ]
+  }
 }

@@ -1,0 +1,20 @@
+主仓库 Git 状态（[已实测]，2026-12-15 03:10 CST）
+仓库：D:\dev\projects\deep-prediction
+
+HEAD        = af7eaa08c3b99247fe9927ec971bd3ed86daee04
+branch      = main
+upstream    = origin/main
+left-right  = origin/main...main  →  behind 0 / ahead 34
+tracked modified = 57
+untracked        = 176
+
+本轮（验收轮）改动声明
+  - 未修改策略、成交、手续费、PnL 计算、run 选择或同步数据语义。
+  - 未修改生产配置、实盘开关、Kill Switch。
+  - 未 add / commit / push 主仓库；既有 57 modified / 176 untracked 为历史工作区状态，
+    原样保留，未做 stage、清理或回退。
+  - 证据仓（dp-desktop-vm-visual-acceptance-01-evidence）与主仓库分离，独立提交。
+
+说明
+  工作区在编译轮即已存在未提交改动；本轮未重新 Release 编译，故 EXE 哈希与编译轮一致。
+  若后续做展示层最小修正并重新编译，须重算 EXE SHA256 并用新 EXE 重跑相关截图。
