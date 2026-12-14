@@ -1,85 +1,78 @@
 {
   "task": "DP-SHADOW-FILL-FIDELITY-01",
-  "created_at": "2026-12-15T05:38:22+08:00",
+  "stage": "UI Finalization",
+  "created_at": "2026-12-15T06:20:43+08:00",
   "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
   "repo_branch": "main",
   "repo_sync": "origin/main...main = behind 0 / ahead 34",
-  "evidence_commit": "5b99a5b389b361f5b0fbcc0522eb791e53657f8f",
-  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/5b99a5b389b361f5b0fbcc0522eb791e53657f8f/shadow-fill-fidelity-01/",
-  "raw_verified": "Immutable evidence artifacts (logs, screenshot, sample) pinned at commit 5b99a5b; each fetched over Raw returned HTTP 200 and downloaded SHA256 matches local. REPORT/MANIFEST/SHA256SUMS follow-up doc commits are visible in git history; latest docs match the pushed origin/main HEAD.",
+  "evidence_commit": "<EVIDENCE_COMMIT>",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/<EVIDENCE_COMMIT>/shadow-fill-fidelity-01/",
+  "raw_verified": "Immutable evidence artifacts (logs, screenshots, MOCK/UI_TEST fixture, sample) pinned at the evidence commit. Each fetched over Raw returns HTTP 200 and downloaded SHA256 matches local. REPORT/MANIFEST/SHA256SUMS follow-up doc commits are visible in git history; latest docs match the pushed origin/main HEAD.",
   "worktree_note": "57 modified / 179 untracked pre-existing changes untouched this round; this round touched only the six source files listed under source_files. No git add/commit/push on the main repo.",
   "release_exe": {
     "path": "desktop/target/release/deep-prediction-desktop.exe",
-    "size_bytes": 28274688,
-    "sha256": "8686d279100bd6000e49a84661ebca39db19f9d5eb4837f1a037e8f43072ce45",
+    "size_bytes": 28410880,
+    "sha256": "09888f7f2373c9d9190d166a06508ed5d41b5f3ae73a61eaa68148bc57d7fe5f",
     "profile": "release (local Windows RC; not deployed to any production environment)"
   },
   "production_target": {
     "access": "none this round: no SSH/VPS connection, no restart, no deploy, no Live, no credential load, no order placement, no Kill Switch change",
-    "local_mirror_run_id": "20261214-144804-082badaa045b"
+    "gui_source": "offline MOCK fixture mirror (dp-fidelity-mock); the cohort-record9 screenshot retains the local formal production-desensitized mirror run 20261214-144804-082badaa045b"
   },
   "source_files": [
     {
       "path": "crates/core/src/shadow_fill_observation.rs",
-      "size_bytes": 18391,
-      "sha256": "78437d9dd1e260d48401c4c3ee656d1f72cd6742c81d1c795b79094ce2962892",
-      "note": "New module: observation status enum, PendingObservation, FillObservation, TrackerSnapshot, build_captured/build_missing, 1U ask walk, 6 inline unit tests."
+      "size_bytes": 22964,
+      "sha256": "e6886527fbddb02bfba3b792c6ed302c4d078d35fac97ec68868505b3655b9b7",
+      "note": "T0 status variant, PendingObservation t0_bid/t0_ask, build_t0 baseline record, 1U ask walk, inline unit tests."
     },
     {
       "path": "crates/core/src/lib.rs",
       "size_bytes": 2227,
       "sha256": "fa23d163cc13d72b22b8d40f9861bac90a629965d060676dd142fd0eb6eb7379",
-      "note": "Register pub mod shadow_fill_observation."
+      "note": "Register pub mod shadow_fill_observation (unchanged this round)."
     },
     {
       "path": "crates/core/src/shadow.rs",
-      "size_bytes": 639353,
-      "sha256": "0eb976179826a79b654a56544205d339620d5ef530369dfb27b0ad12a588dc57",
-      "note": "StepEvents.observations, pending_obs, observation registration, advance_observations, drain_remaining_observations, guard_observation_line, sidecar write and runner flush."
+      "size_bytes": 642392,
+      "sha256": "2869f2dfa58c127e78b8c03f8ccdf90fbed732c2134792a341af30016fa78ee1",
+      "note": "immediate_obs, T0 baseline registered on the fill tick, t0 bid/ask mirrored to pending rows, observation registration/advance/drain, sidecar guard."
     },
     {
       "path": "desktop/src/shadow_ledger.rs",
-      "size_bytes": 78527,
-      "sha256": "c5b41f6aa26abdc02e64e8b3b5dac1cfcd39574d5dc02be1a28277768b7efe71",
-      "note": "ShadowObservation deserialization, (slug, track_id) grouping, attach_observations run_id filter, observations_for, SelectedRun.observations_path, 3 inline unit tests."
+      "size_bytes": 80705,
+      "sha256": "b2e9593df4a19b3a8838615426b5f7a7c11f871e007c7f42c334b621555a0238",
+      "note": "ShadowObservation grouping by (slug, track_id), run_id filter, sorted_observations, observation_price, price_delta (exact Decimal), inline unit tests."
     },
     {
       "path": "desktop/src/main.rs",
       "size_bytes": 89691,
       "sha256": "d550a36fceeaeb4647be122d21b22b19db794ff8839d4f2fcac016edddfe8158",
-      "note": "Read sidecar (empty if absent) and attach_observations."
+      "note": "Read sidecar (empty if absent) and attach_observations (unchanged this round)."
     },
     {
       "path": "desktop/src/views_shadow.rs",
-      "size_bytes": 42143,
-      "sha256": "8c6142eb395d1986968ee28d3ffa802f0ab5e35a4421c5e0ac46a6e7f71d7ad7",
-      "note": "track_detail split field rows + observation block; absent observations render history/no-observation without fabricating snapshots."
+      "size_bytes": 50469,
+      "sha256": "ff367e56d9276f2bc006b338e3f89f4d83313dc0f6fb4b70449157881edd0bb1",
+      "note": "Five-point observation table, DeltaBid/DeltaAsk, status explanations, Bid/Ask line chart, disclaimer; absent observations render history/no-observation without fabricating snapshots."
     }
   ],
   "files": [
     {
-      "filename": "REPORT.md",
-      "mime_type": "text/markdown",
-      "size_bytes": 14371,
-      "sha256": "bdea9e6c1399ccc3fc78c11f84a401cd899910454cf1e8f51900d3e1eb4dde61",
-      "evidence_level": "REPORT",
-      "description": "Field-mapping audit, observation schema, Core/Desktop implementation and test results, real-window no-observation capture, byte-parity and Linux-RC gaps, boundary compliance, unverified items."
-    },
-    {
       "filename": "logs/core-test.log",
       "mime_type": "text/plain",
-      "size_bytes": 68450,
-      "sha256": "2a099b880472aed75770ae3e045b5e91597393a8ba2945766f171b8b126e6fb9",
+      "size_bytes": 68547,
+      "sha256": "f142f62877b63472cd11a054c9cf809d89e065248cfb550930928466730bd63c",
       "evidence_level": "UNIT",
-      "description": "cargo test --lib: 850 passed / 0 failed / 7 ignored; includes 6 module tests and 2 engine-level observation tests."
+      "description": "cargo test --lib: 851 passed / 0 failed / 7 ignored; includes T0 baseline, five-point registration and shutdown pending observation tests."
     },
     {
       "filename": "logs/desktop-test.log",
       "mime_type": "text/plain",
-      "size_bytes": 16209,
-      "sha256": "929e8122aa95b76e9099d4c9ebd91d73df5b0d929e5abc9e03f23a689c8c94e1",
+      "size_bytes": 16851,
+      "sha256": "be7d96ef5eb95eb00cff2c6363af8d93afb14b1465a2db1814850268777da9da",
       "evidence_level": "UNIT",
-      "description": "cargo test (desktop crate): 173 passed / 0 failed / 1 ignored; includes 3 ledger observation tests."
+      "description": "cargo test (desktop crate): 175 passed / 0 failed / 1 ignored; includes exact-Decimal delta and T0-first ordering tests."
     },
     {
       "filename": "fixtures/sample-observation.jsonl",
@@ -90,19 +83,83 @@
       "description": "Schema example only (not a production record): 4 observation points CAPTURED / LATE / BOOK_UNAVAILABLE / SHUTDOWN_BEFORE_SAMPLE."
     },
     {
+      "filename": "fixtures/gui-fixture/local-shadow/sync-manifest.json",
+      "mime_type": "application/json",
+      "size_bytes": 129,
+      "sha256": "f5476df9d15f92793aafe74e6efafcfed3ed073e1058b7fb9ce15708475f52e7",
+      "evidence_level": "MOCK",
+      "description": "Offline GUI fixture sync manifest; synthetic run, not production data."
+    },
+    {
+      "filename": "fixtures/gui-fixture/local-shadow/runs/dp-fidelity-mock/manifest.json",
+      "mime_type": "application/json",
+      "size_bytes": 232,
+      "sha256": "7514aa7f3521227f8d41a72540ab8766f3780f41dd0af0c0ab7f3b12e7e5cf4f",
+      "evidence_level": "MOCK",
+      "description": "Offline GUI fixture run manifest; synthetic run, not production data."
+    },
+    {
+      "filename": "fixtures/gui-fixture/local-shadow/runs/dp-fidelity-mock/shadow_trades.jsonl",
+      "mime_type": "application/jsonl",
+      "size_bytes": 2380,
+      "sha256": "d200409d0f3d3394f73809c49e53082d455f1e142da73f8f21310401bab88dbe",
+      "evidence_level": "MOCK",
+      "description": "Offline GUI fixture trades: 3 filled 250ms tracks (0.55/0.54/0.52) + 1 legacy no-match record; synthetic, not production data."
+    },
+    {
+      "filename": "fixtures/gui-fixture/local-shadow/runs/dp-fidelity-mock/shadow_fill_observations.jsonl",
+      "mime_type": "application/jsonl",
+      "size_bytes": 11447,
+      "sha256": "edc9338b08ad320cb22f759c7de700e987439872d77bbc4ca43b02993875872e",
+      "evidence_level": "MOCK",
+      "description": "Offline GUI fixture sidecar: full five-point, partial-missing, all-generation-mismatch sequences; synthetic, not production data."
+    },
+    {
+      "filename": "screenshots/obs-full-5points.png",
+      "mime_type": "image/png",
+      "size_bytes": 160707,
+      "sha256": "9d1b34e98d0783c5dfe735c6d289fb57241b10be1248e50cc3acb05077736e05",
+      "evidence_level": "UIA_LIVE",
+      "description": "Real Release GPUI window, offline MOCK fixture record 1797277800. T0 0.54/0.55, four CAPTURED points, DeltaBid/DeltaAsk vs T0, green Bid / red Ask continuous line. 2182x1406, DPI 144, scale 1.5, PrintWindow capture."
+    },
+    {
+      "filename": "screenshots/obs-partial-missing.png",
+      "mime_type": "image/png",
+      "size_bytes": 148702,
+      "sha256": "40274908ecb9efb95053cabc7a4a52a05d156812ef741009cbfe3d9bb14b6820",
+      "evidence_level": "UIA_LIVE",
+      "description": "Real Release GPUI window, offline MOCK fixture record 1797278100. T0 + 250ms captured; +1s BOOK_UNAVAILABLE; +3s GENERATION_MISMATCH; +10s SHUTDOWN_BEFORE_SAMPLE; missing points break the line, no interpolation."
+    },
+    {
+      "filename": "screenshots/obs-generation-mismatch.png",
+      "mime_type": "image/png",
+      "size_bytes": 172141,
+      "sha256": "0b1dfabc5c25c2d54f4d7d3e5e8d7ee5508d1cb3c35cb71f0b89f32bc641498d",
+      "evidence_level": "UIA_LIVE",
+      "description": "Real Release GPUI window, offline MOCK fixture record 1797278400. T0 baseline; all four post-fill points GENERATION_MISMATCH with reason book generation differs from T0 generation."
+    },
+    {
+      "filename": "screenshots/obs-legacy-no-observation.png",
+      "mime_type": "image/png",
+      "size_bytes": 136772,
+      "sha256": "cc40bcafa43547a64f774ab8d92a88471351cb553fe8495d4f5d9f5793f86cfb",
+      "evidence_level": "UIA_LIVE",
+      "description": "Real Release GPUI window, offline MOCK fixture record 1797278700, both tracks no_match. Both tracks show history/no-observation, no chart, no fabricated snapshots."
+    },
+    {
       "filename": "screenshots/cohort-record9-no-observation.png",
       "mime_type": "image/png",
       "size_bytes": 156004,
       "sha256": "24e33fff07d2beb5a19af5a37a211351ecbea93b73b417bf22524b9d4783622b",
       "evidence_level": "UIA_LIVE",
-      "description": "Real Release GPUI window, local production-desensitized mirror run 20261214-144804-082badaa045b, Cohort Explorer record 9. 250ms filled @0.55, shares 1.777273, fee 0.022500002250, net PnL +0.777273 win; 1000ms no_match needed 0.570 > cap 0.550. Both tracks show history/no-observation; no fabricated snapshots. 2182x1406, DPI 144, scale 1.5, PrintWindow capture."
+      "description": "Retained prior-stage capture: local formal production-desensitized mirror run 20261214-144804-082badaa045b, record 9. 250ms filled @0.55, shares 1.777273, fee 0.022500002250, net PnL +0.777273 win; 1000ms no_match needed 0.570 > cap 0.550. Both tracks history/no-observation."
     }
   ],
-  "synthetic_vs_real": "The GUI read the local formal mirror (production read-only desensitized copy); the sample-observation.jsonl is a schema fixture only and is not presented as production data. No production VPS was contacted this round.",
+  "synthetic_vs_real": "The populated-sidecar GUI read an offline MOCK fixture mirror; gui-fixture files are labelled MOCK/UI_TEST and are not presented as production data. The cohort-record9 screenshot reads the local formal production-desensitized copy. No production VPS was contacted this round.",
   "unverified": [
-    "Populated-sidecar observation UI sample (needs offline fixture sidecar, labelled MOCK/UI_TEST).",
-    "Bid/Ask time chart, DeltaBid/DeltaAsk, explanation labels, Markout disclaimer; T0 L1 snapshot is the prerequisite for T0-relative delta.",
-    "Pre/post 60-fill byte-exact parity replay (requires retained baseline fixture).",
-    "Shadow Linux musl RC binary fingerprint (Alpine/WSL2 build; deployment separately approved)."
+    "Pre/post 60-fill byte-exact parity replay (ruled out this round; requires retained baseline fixture).",
+    "Shadow Linux musl RC binary fingerprint (Alpine/WSL2 build; deployment separately approved).",
+    "High-DPI / multi-scale layout and hit-area review of the observation chart at 125%/150%/200%.",
+    "Production Shadow deployment, Live enablement and any Kill Switch change are separate approved actions."
   ]
 }
