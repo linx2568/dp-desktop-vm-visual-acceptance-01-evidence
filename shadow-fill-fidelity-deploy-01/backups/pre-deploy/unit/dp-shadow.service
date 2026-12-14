@@ -1,0 +1,34 @@
+[Unit]
+Description=Polymarket BTC 5m twap_fair read-only 0U shadow runner
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/deep-prediction-shadow shadow --out-dir /var/lib/deep-prediction-shadow --stake-usdc 1.00 --t-start 240 --t-end 294 --min-edge 0.12 --pl 0.55 --ph 0.88 --min-sigma-1s 0.00007 --max-book-stale-ms 5000 --vol-lookback 12 --delays-ms 250,1000 --virtual-max-loss-usdc 2.00 --ref-source synthetic-usd --settlement-mode gamma
+WorkingDirectory=/var/lib/deep-prediction-shadow
+Environment=PM_LOG=info
+Environment=RUST_BACKTRACE=1
+Environment=PM_SHADOW_DIAG=1
+Environment=DP_GIT_COMMIT=af7eaa08c3b99247fe9927ec971bd3ed86daee04
+Environment=DP_SOURCE_DIRTY=true
+KillSignal=SIGTERM
+TimeoutStopSec=15
+Restart=always
+RestartSec=5
+Nice=10
+MemoryHigh=96M
+MemoryMax=128M
+MemorySwapMax=64M
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/lib/deep-prediction-shadow
+
+[Install]
+WantedBy=multi-user.target

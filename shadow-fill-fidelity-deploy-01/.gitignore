@@ -1,0 +1,6 @@
+# Large binaries and archive tarballs are recorded by SHA256 in MANIFEST/REPORT
+# but are not committed to the evidence git repo (repo stays a few MB).
+artifacts/deep-prediction-shadow
+backups/deep-prediction-desktop.prev.exe
+backups/pre-deploy/bin/
+backups/pre-deploy/*.tar.gz

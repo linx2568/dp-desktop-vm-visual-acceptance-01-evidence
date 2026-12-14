@@ -1,0 +1,89 @@
+=== date ===
+2026-12-14T23:03:53Z
+=== dp-shadow service ===
+MainPID=2215542
+NRestarts=0
+ExecMainStatus=0
+MemoryCurrent=34648064
+MemoryHigh=100663296
+MemoryMax=134217728
+MemorySwapMax=67108864
+ActiveState=active
+SubState=running
+=== deployed binary ===
+91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc  /usr/local/bin/deep-prediction-shadow
+/usr/local/bin/deep-prediction-shadow: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, BuildID[sha1]=57028ff36075963bb1321ed55ebefd2a42513964, not stripped
+=== rollback prev ===
+483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f  /usr/local/bin/deep-prediction-shadow.prev
+=== unit ExecStart / env ===
+# /etc/systemd/system/dp-shadow.service
+[Unit]
+Description=Polymarket BTC 5m twap_fair read-only 0U shadow runner
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/deep-prediction-shadow shadow --out-dir /var/lib/deep-prediction-shadow --stake-usdc 1.00 --t-start 240 --t-end 294 --min-edge 0.12 --pl 0.55 --ph 0.88 --min-sigma-1s 0.00007 --max-book-stale-ms 5000 --vol-lookback 12 --delays-ms 250,1000 --virtual-max-loss-usdc 2.00 --ref-source synthetic-usd --settlement-mode gamma
+WorkingDirectory=/var/lib/deep-prediction-shadow
+Environment=PM_LOG=info
+Environment=RUST_BACKTRACE=1
+Environment=PM_SHADOW_DIAG=1
+Environment=DP_GIT_COMMIT=af7eaa08c3b99247fe9927ec971bd3ed86daee04
+Environment=DP_SOURCE_DIRTY=true
+KillSignal=SIGTERM
+TimeoutStopSec=15
+Restart=always
+RestartSec=5
+Nice=10
+MemoryHigh=96M
+MemoryMax=128M
+MemorySwapMax=64M
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/lib/deep-prediction-shadow
+
+[Install]
+WantedBy=multi-user.target
+=== new run dir ===
+total 76
+drwxr-xr-x 2 root root  4096 Dec 15 07:03 .
+drwxr-xr-x 4 root root  4096 Dec 15 06:56 ..
+-rw-r--r-- 1 root root   413 Dec 15 06:56 manifest.json
+-rw-r--r-- 1 root root 60113 Dec 15 07:03 shadow_state.json
+-rw-r--r-- 1 root root  1388 Dec 15 07:03 shadow_status.json
+=== new manifest ===
+{
+  "run_id": "20261214-225644-48cd59c652e4",
+  "binary_sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+  "git_commit": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "source_dirty": true,
+  "strategy_version": "twap-fair-d37198606cb5",
+  "config_hash": "1417bdb18b60",
+  "schema_version": 1,
+  "started_at": "2026-12-14T22:56:44.529+00:00",
+  "ended_at": null,
+  "status": "running"
+}
+=== old ledger untouched ===
+a59fe88f351e2fb404056431e83f4e7e44fff113f5dc6d0906b40cc8531d869e  /var/lib/deep-prediction-shadow/runs/20261214-144804-082badaa045b/shadow_trades.jsonl
+21 /var/lib/deep-prediction-shadow/runs/20261214-144804-082badaa045b/shadow_trades.jsonl
+=== other services ===
+dp-live.service=failed
+deep-prediction-book.service=active
+deep-prediction-ref.service=failed
+dp-sync.timer=active
+=== kill switch ===
+{"version":1,"checksum":"20e1f18652bd9d5a735349fc433367df0c88753ff656175e434490a1f08e3b69","body":{"actor":"main-brain","engaged":true,"engaged_ms":1796829888605,"reason":"DP-LIVE physical lock per ruling A (2026-12-09)","sequence":1}}
+
+=== panic/fatal since deploy ===
+none
+=== deep-prediction processes ===
+  24752 110672 deep-prediction
+2215542 42604 deep-prediction
