@@ -1,0 +1,61 @@
+DP-DESKTOP-NORMAL-LAUNCH-01 — 双方式正常启动实测记录
+=====================================================
+
+构建产物（修正后 Release，本机现盘）
+- EXE: D:\dev\projects\deep-prediction\desktop\target\release\deep-prediction-desktop.exe
+- 大小: 27,985,920 B
+- SHA256: 941c2a4c399fe4e9590e7521721be7665b0e00110c7af45b94acc054265210f5
+- PE 头: Machine 0x8664 (AMD64), OptionalMagic 0x20B (PE32+ x64)
+- 修正前旧 EXE SHA256（上一轮记录，已被本次构建覆盖）:
+  dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
+- 环境变量: 进程/用户/机器三层均无 DEEP_PREDICTION_* / PM_*（见 launch-env.txt）
+- 未设置 DEEP_PREDICTION_SHADOW_RUN_ID；未设置 DEEP_PREDICTION_DESKTOP_OFFLINE；未注入 fixture DATA_ROOT/MIRROR
+
+正式本地镜像（非 fixture，非合成数据）
+- 镜像根: D:\dev\projects\deep-prediction\data\local-shadow
+- 数据根: D:\dev\projects\deep-prediction\data
+- 唯一 run: 20261214-144804-082badaa045b
+  - started_at: 2026-12-14T14:48:04.706+00:00
+  - status: running
+  - binary_sha256: 483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f
+  - strategy_version: twap-fair-d37198606cb5
+  - config_hash: 1417bdb18b60
+  - 最后同步: 2026-12-14T17:02:24.115996600+00:00；同步状态 synced
+  - 成交: shadow_trades.jsonl 0 行；两条轨道 filled=0、wins=0、losses=0、net_pnl=0.000000
+  - 数据来源性质: 生产脱敏 run（上一轮 A 场景），非上一轮合成 fixture mirror-A…E
+
+方式一：模拟双击（无环境变量，CWD = EXE 目录）
+- PID: 20128
+- 启动时间: 2026-12-15 03:28:31 CST
+- WorkingDirectory: D:\dev\projects\deep-prediction\desktop\target\release
+- 总览最近活动: 03:28:32 Shadow 账本已解析；数据根 D:\dev\projects\deep-prediction\data（仓库归档 data/ 未设环境变量）
+- Shadow 页读到的镜像: D:\dev\projects\deep-prediction\data\local-shadow\runs\20261214-144804-082badaa045b
+- run_id: 20261214-144804-082badaa045b（自动选择最新有效 run，未手填）
+- 成交/统计: 250ms 与 1000ms 轨道 Filled 0、Wins 0、Losses 0；PnL 占位「暂无已结算成交」（两轨道一致）
+- 截图: after-doubleclick-overview.png / after-doubleclick-shadow-formal-run.png
+
+方式二：快捷方式启动（无环境变量，StartIn = 中性目录，非 EXE 目录）
+- 说明: 本机桌面/开始菜单不存在指向该 EXE 的既有快捷方式（实测 0 个）。
+  为验证「不依赖启动工作目录」，在隔离 staging 目录创建测试 .lnk，StartIn 指向中性目录。
+- 测试 .lnk: normal-launch-evidence\deep-prediction-desktop-test.lnk
+- PID: 30880
+- 启动时间: 2026-12-15 03:29:48 CST
+- WorkingDirectory(StartIn): ...\normal-launch-evidence\launch-cwd
+- 总览最近活动: 03:29:49 Shadow 账本已解析；数据根同上
+- Shadow 页读到的镜像: 与方式一同一份正式本地镜像
+- run_id: 20261214-144804-082badaa045b（与方式一相同）
+- 成交/统计: 与方式一完全一致（两轨道 Filled 0、Wins 0、Losses 0、PnL 占位）
+- 截图: after-shortcut-overview.png / after-shortcut-shadow-formal-run.png
+
+一致性核对
+- 两份启动读取同一份正式镜像: 是
+- 选择同一个最新有效 run: 是（20261214-144804-082badaa045b）
+- 成交数量一致: 是（0 笔）
+- PnL 一致: 是（两轨道均占位「暂无已结算成交」，net_pnl 0.000000）
+- 未使用测试 fixture: 是
+- 未回退旧扁平账本: 是（选择器仅扫描 mirror runs/ 目录）
+- 同步失败 fail-closed: 既有语义保留，本轮未改选择/同步/成交/手续费/PnL 逻辑
+
+边界声明
+- 未访问生产 VPS；未重启生产 Shadow；未启用 Live；未改 Kill Switch；未加载交易凭据；未下单。
+- 未修改策略、成交、手续费、PnL 口径；未覆盖用户改动；未 add/commit/push 主仓库。
