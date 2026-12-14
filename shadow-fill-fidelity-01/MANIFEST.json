@@ -1,0 +1,105 @@
+{
+  "task": "DP-SHADOW-FILL-FIDELITY-01",
+  "created_at": "2026-12-15T05:38:22+08:00",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "repo_sync": "origin/main...main = behind 0 / ahead 34",
+  "worktree_note": "57 modified / 179 untracked pre-existing changes untouched this round; this round touched only the six source files listed under source_files. No git add/commit/push on the main repo.",
+  "release_exe": {
+    "path": "desktop/target/release/deep-prediction-desktop.exe",
+    "size_bytes": 28274688,
+    "sha256": "8686d279100bd6000e49a84661ebca39db19f9d5eb4837f1a037e8f43072ce45",
+    "profile": "release (local Windows RC; not deployed to any production environment)"
+  },
+  "production_target": {
+    "access": "none this round: no SSH/VPS connection, no restart, no deploy, no Live, no credential load, no order placement, no Kill Switch change",
+    "local_mirror_run_id": "20261214-144804-082badaa045b"
+  },
+  "source_files": [
+    {
+      "path": "crates/core/src/shadow_fill_observation.rs",
+      "size_bytes": 18391,
+      "sha256": "78437d9dd1e260d48401c4c3ee656d1f72cd6742c81d1c795b79094ce2962892",
+      "note": "New module: observation status enum, PendingObservation, FillObservation, TrackerSnapshot, build_captured/build_missing, 1U ask walk, 6 inline unit tests."
+    },
+    {
+      "path": "crates/core/src/lib.rs",
+      "size_bytes": 2227,
+      "sha256": "fa23d163cc13d72b22b8d40f9861bac90a629965d060676dd142fd0eb6eb7379",
+      "note": "Register pub mod shadow_fill_observation."
+    },
+    {
+      "path": "crates/core/src/shadow.rs",
+      "size_bytes": 639353,
+      "sha256": "0eb976179826a79b654a56544205d339620d5ef530369dfb27b0ad12a588dc57",
+      "note": "StepEvents.observations, pending_obs, observation registration, advance_observations, drain_remaining_observations, guard_observation_line, sidecar write and runner flush."
+    },
+    {
+      "path": "desktop/src/shadow_ledger.rs",
+      "size_bytes": 78527,
+      "sha256": "c5b41f6aa26abdc02e64e8b3b5dac1cfcd39574d5dc02be1a28277768b7efe71",
+      "note": "ShadowObservation deserialization, (slug, track_id) grouping, attach_observations run_id filter, observations_for, SelectedRun.observations_path, 3 inline unit tests."
+    },
+    {
+      "path": "desktop/src/main.rs",
+      "size_bytes": 89691,
+      "sha256": "d550a36fceeaeb4647be122d21b22b19db794ff8839d4f2fcac016edddfe8158",
+      "note": "Read sidecar (empty if absent) and attach_observations."
+    },
+    {
+      "path": "desktop/src/views_shadow.rs",
+      "size_bytes": 42143,
+      "sha256": "8c6142eb395d1986968ee28d3ffa802f0ab5e35a4421c5e0ac46a6e7f71d7ad7",
+      "note": "track_detail split field rows + observation block; absent observations render history/no-observation without fabricating snapshots."
+    }
+  ],
+  "files": [
+    {
+      "filename": "REPORT.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 13924,
+      "sha256": "7cdc4b2b268d78a4c2d96fbd9f262a0ecaf8565c5859d4b06f809ea3fca2d2e2",
+      "evidence_level": "REPORT",
+      "description": "Field-mapping audit, observation schema, Core/Desktop implementation and test results, real-window no-observation capture, byte-parity and Linux-RC gaps, boundary compliance, unverified items."
+    },
+    {
+      "filename": "logs/core-test.log",
+      "mime_type": "text/plain",
+      "size_bytes": 68450,
+      "sha256": "2a099b880472aed75770ae3e045b5e91597393a8ba2945766f171b8b126e6fb9",
+      "evidence_level": "UNIT",
+      "description": "cargo test --lib: 850 passed / 0 failed / 7 ignored; includes 6 module tests and 2 engine-level observation tests."
+    },
+    {
+      "filename": "logs/desktop-test.log",
+      "mime_type": "text/plain",
+      "size_bytes": 16209,
+      "sha256": "929e8122aa95b76e9099d4c9ebd91d73df5b0d929e5abc9e03f23a689c8c94e1",
+      "evidence_level": "UNIT",
+      "description": "cargo test (desktop crate): 173 passed / 0 failed / 1 ignored; includes 3 ledger observation tests."
+    },
+    {
+      "filename": "fixtures/sample-observation.jsonl",
+      "mime_type": "application/jsonl",
+      "size_bytes": 3235,
+      "sha256": "db893201966d2c516d6a55e141e4cf4b0800e77349b2be67a3e5dc6bbb5ab606",
+      "evidence_level": "SAMPLE",
+      "description": "Schema example only (not a production record): 4 observation points CAPTURED / LATE / BOOK_UNAVAILABLE / SHUTDOWN_BEFORE_SAMPLE."
+    },
+    {
+      "filename": "screenshots/cohort-record9-no-observation.png",
+      "mime_type": "image/png",
+      "size_bytes": 156004,
+      "sha256": "24e33fff07d2beb5a19af5a37a211351ecbea93b73b417bf22524b9d4783622b",
+      "evidence_level": "UIA_LIVE",
+      "description": "Real Release GPUI window, local production-desensitized mirror run 20261214-144804-082badaa045b, Cohort Explorer record 9. 250ms filled @0.55, shares 1.777273, fee 0.022500002250, net PnL +0.777273 win; 1000ms no_match needed 0.570 > cap 0.550. Both tracks show history/no-observation; no fabricated snapshots. 2182x1406, DPI 144, scale 1.5, PrintWindow capture."
+    }
+  ],
+  "synthetic_vs_real": "The GUI read the local formal mirror (production read-only desensitized copy); the sample-observation.jsonl is a schema fixture only and is not presented as production data. No production VPS was contacted this round.",
+  "unverified": [
+    "Populated-sidecar observation UI sample (needs offline fixture sidecar, labelled MOCK/UI_TEST).",
+    "Bid/Ask time chart, DeltaBid/DeltaAsk, explanation labels, Markout disclaimer; T0 L1 snapshot is the prerequisite for T0-relative delta.",
+    "Pre/post 60-fill byte-exact parity replay (requires retained baseline fixture).",
+    "Shadow Linux musl RC binary fingerprint (Alpine/WSL2 build; deployment separately approved)."
+  ]
+}
