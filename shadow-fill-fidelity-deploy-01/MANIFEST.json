@@ -1,0 +1,106 @@
+{
+  "task": "DP-SHADOW-FILL-FIDELITY-DEPLOY-01",
+  "stage": "Production deployment of accepted post-fill book observation feature",
+  "created_at": "2026-12-15T07:05:49+08:00",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "repo_sync": "origin/main...main = behind 0 / ahead 34",
+  "worktree_note": "178 porcelain (57 modified tracked + 121 untracked) pre-existing changes untouched this round. No git add/commit/push on the main repo.",
+  "evidence_commit": "688b9db6e7bfb34ed09ae9f641464be72e0c22e2",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/688b9db6e7bfb34ed09ae9f641464be72e0c22e2/shadow-fill-fidelity-deploy-01/",
+  "artifacts": {
+    "linux_shadow_rc": {
+      "build_host": "WSL2 Alpine native x86_64-unknown-linux-musl, cargo +stable build --release --locked --bin deep-prediction",
+      "deployed_path": "/usr/local/bin/deep-prediction-shadow",
+      "size_bytes": 31983232,
+      "sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+      "elf": "ELF64 x86-64 static-pie, no INTERP, no NEEDED, BuildID 57028ff36075963bb1321ed55ebefd2a42513964, not stripped",
+      "features": "default (no execution-ledger / paper / live-execution); no SDK, signer or order-submit path"
+    },
+    "windows_desktop_release": {
+      "path": "desktop/target/release/deep-prediction-desktop.exe",
+      "size_bytes": 28410880,
+      "sha256": "c8f892a5837de78a1ae097cc3b192a47492e38e6c629833ff8b50c2cb55197ac",
+      "pe": "PE32+ machine 0x8664 x64, release profile, --locked, default features (no desktop-devtools)"
+    },
+    "previous_desktop_exe_backup": {
+      "size_bytes": 28410880,
+      "sha256": "09888f7f2373c9d9190d166a06508ed5d41b5f3ae73a61eaa68148bc57d7fe5f",
+      "note": "Pre-deploy local copy retained outside evidence git"
+    },
+    "previous_production_shadow_binary": {
+      "size_bytes": 31965792,
+      "sha256": "483d38f27c00f6755b57b186ca4c3f0c061bfa883cb28e88aad7f323fa22dd4f",
+      "note": "Server rollback copy at /usr/local/bin/deep-prediction-shadow.prev"
+    },
+    "pre_deploy_backup_tar": {
+      "size_bytes": 10547055,
+      "sha256": "371e510cdef3eb05af396b90ea705817ed17b4152d1eef921f5e3f8550695465",
+      "note": "Old binary, unit, env, no drop-in; binary excluded from evidence git"
+    }
+  },
+  "production": {
+    "host": "root@45.152.65.188:53227 (HK VPS, Debian 13)",
+    "shadow": {
+      "pre_deploy_pid": 2210016,
+      "post_deploy_pid": 2215542,
+      "nrestarts": 0,
+      "state": "active/running, ExecMainStatus=0",
+      "memory_current_bytes": 34648064,
+      "memory_limits": "MemoryHigh 96M / MemoryMax 128M / MemorySwapMax 64M (unchanged)",
+      "new_run_id": "20261214-225644-48cd59c652e4",
+      "manifest_binary_sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+      "manifest_git_commit": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+      "manifest_source_dirty": true,
+      "strategy_version": "twap-fair-d37198606cb5",
+      "config_hash": "1417bdb18b60"
+    },
+    "old_run_ledger": {
+      "run_id": "20261214-144804-082badaa045b",
+      "trades_lines": 21,
+      "trades_sha256": "a59fe88f351e2fb404056431e83f4e7e44fff113f5dc6d0906b40cc8531d869e",
+      "note": "Untouched by deployment"
+    },
+    "other_services": {
+      "dp-live.service": "failed (not running)",
+      "deep-prediction-book.service": "active",
+      "deep-prediction-ref.service": "failed (upstream RTDS topic retired, pre-existing)",
+      "dp-sync.timer": "active"
+    },
+    "kill_switch": "engaged=true, sequence=1, actor=main-brain, unchanged"
+  },
+  "source_files": [
+    {"path": "crates/core/src/shadow_fill_observation.rs", "size_bytes": 22964, "sha256": "e6886527fbddb02bfba3b792c6ed302c4d078d35fac97ec68868505b3655b9b7"},
+    {"path": "crates/core/src/shadow.rs", "size_bytes": 642392, "sha256": "2869f2dfa58c127e78b8c03f8ccdf90fbed732c2134792a341af30016fa78ee1"},
+    {"path": "crates/core/src/shadow_sync.rs", "size_bytes": 34604, "sha256": "e58b9c3fff379f14592f3d7ca078ba978eeec07f26eb3a402e8c7e384217ea9d"},
+    {"path": "crates/core/src/shadow_evidence.rs", "size_bytes": 120639, "sha256": "5803f7f4117b237ca4f68d57a3ea1533bb5b8ccc97797036378ba6fbcea1552b"},
+    {"path": "desktop/src/shadow_ledger.rs", "size_bytes": 80705, "sha256": "b2e9593df4a19b3a8838615426b5f7a7c11f871e007c7f42c334b621555a0238"},
+    {"path": "desktop/src/views_shadow.rs", "size_bytes": 50469, "sha256": "ff367e56d9276f2bc006b338e3f89f4d83313dc0f6fb4b70449157881edd0bb1"},
+    {"path": "crates/core/src/fees.rs", "size_bytes": 17662, "sha256": "fb4f08fc4f7c685f4a8fe75b2c453093820b57bcd8ec23f45d342fa973f52621"},
+    {"path": "crates/core/src/strategy_late.rs", "size_bytes": 225661, "sha256": "66aa43a8a5f10a9944c7628f11374f0e395c7b523d48b75496426218e3b41145"},
+    {"path": "crates/core/src/strategy.rs", "size_bytes": 76443, "sha256": "029bd1625e5d88128db8fe71ef9fe0fd435bf1d66323c675be9e88a3c44ea5cc"},
+    {"path": "crates/core/src/settlement.rs", "size_bytes": 24408, "sha256": "32a1d8d2f106e70b124d7b802e886baa5bb402e1994aad450b2258a2620dd75f"},
+    {"path": "crates/core/src/wallet.rs", "size_bytes": 11808, "sha256": "e070f76d40b2cbad4a288772fb795d54eaaa1b1f5ce3e7572a7c75c1edde47bb"}
+  ],
+  "files": [
+    {"filename": "logs/core-test.log", "mime_type": "text/plain", "size_bytes": 68547, "sha256": "27faeb0912e41ef4208e4d34743f967d7ddc2db2fc8f8c43c82357db16e37e7c", "evidence_level": "UNIT", "description": "cargo test --lib --locked: 851 passed / 0 failed / 7 ignored."},
+    {"filename": "logs/desktop-test.log", "mime_type": "text/plain", "size_bytes": 16851, "sha256": "bbb39cc3920d540070e88140ffcad822f7fce317b4ae38ef80972d4ad5695f31", "evidence_level": "UNIT", "description": "cargo test --locked (desktop crate): 175 passed / 0 failed / 1 ignored."},
+    {"filename": "logs/desktop-build.log", "mime_type": "text/plain", "size_bytes": 2894, "sha256": "36f98a6bed0df476bc5cb2ec81faafa5ed637b3458489c0cf134593af13b6fab", "evidence_level": "UNIT", "description": "Desktop release relink log; 5 non-fatal warnings, no errors."},
+    {"filename": "logs/final-state.txt", "mime_type": "text/plain", "size_bytes": 3453, "sha256": "25372dd66e252ad8832f82304d4314708964f76fdc0067f7fc8f14482af08b43", "evidence_level": "LIVE_VENUE", "description": "Post-deploy production snapshot: service state, installed binary hash, unit/env, manifest, old ledger hash, other services, kill switch, panic scan, processes."},
+    {"filename": "artifacts/build-shadow.log", "mime_type": "text/plain", "size_bytes": 8055, "sha256": "73391270cbf1d3a7bb437ed26c415c568513de3f3d6bf296a73e57b315aee6c5", "evidence_level": "UNIT", "description": "Linux musl release build log; Finished in 11m 36s, one dead_code warning on feature-gated SessionKeyArgs."},
+    {"filename": "screenshots/shadow-new-run-zero-filled-synced.png", "mime_type": "image/png", "size_bytes": 180923, "sha256": "880987b34bcfa172f9c757e2914b99d4dc161bc03cb3cfe9f620435aee8e8382", "evidence_level": "UIA_LIVE", "description": "Real Release GPUI window after one-click sync: latest run 20261214-225644-48cd59c652e4 selected, 0 trades, zero-filled PnL placeholder, sync success. 2182x1406, DPI 144, scale 1.5, PrintWindow capture."},
+    {"filename": "backups/pre-deploy/unit/dp-shadow.service", "mime_type": "text/plain", "size_bytes": 1096, "sha256": "029278a716eeec6bcfc14ecbd458505333c4278874d70836b84d1da7cd625a23", "evidence_level": "LIVE_VENUE", "description": "Pre-deploy production systemd unit, preserved unchanged."},
+    {"filename": "backups/pre-deploy/env/deep-prediction.env", "mime_type": "text/plain", "size_bytes": 295, "sha256": "e7576ca9965a88a649d74f665d877becf0040b21c5cdec5b73c5449e53633941", "evidence_level": "LIVE_VENUE", "description": "Pre-deploy shadow env; live secret env not collected."},
+    {"filename": "backups/pre-deploy/drop-in/NONE", "mime_type": "text/plain", "size_bytes": 21, "sha256": "9006450a1bc8df619ad4cc12c22944e72181db31105008dfb249b57d820c9464", "evidence_level": "LIVE_VENUE", "description": "Record that no systemd drop-in directory existed."},
+    {"filename": "backups/pre-deploy/probe.txt", "mime_type": "text/plain", "size_bytes": 281, "sha256": "dca0be49076d28aafffb6e5bc6d80287ec641558fd4656a5e83ec7d7344dd41b", "evidence_level": "LIVE_VENUE", "description": "Pre-deploy probe: latest old run id and ledger hash/line count."},
+    {"filename": "backups/pre-deploy/probe.manifest.json", "mime_type": "application/json", "size_bytes": 413, "sha256": "7075c537d750241926c335fd80b9555a02b27fcc83d800bde4755d1ff6af9887", "evidence_level": "LIVE_VENUE", "description": "Pre-deploy old run manifest copy."},
+    {"filename": "backups/pre-deploy/SHA256SUMS", "mime_type": "text/plain", "size_bytes": 351, "sha256": "824b0c12801c75c84bbf6dc20d43049cfbac28f70b799c5c2b912ad751e3b44d", "evidence_level": "LIVE_VENUE", "description": "VPS-side sha256 manifest over the collected pre-deploy deploy inputs."}
+  ],
+  "synthetic_vs_real": "Deployment and service state read from the live production VPS over read-only SSH/SCP. The only GUI capture reads the local formal mirror after sync; it shows the zero-trade new production run. No MOCK fixture is presented as production data. No order, credential or Live action occurred.",
+  "unverified": [
+    "First real Filled five-point observation sequence (pending warmup completion and first fill; no sidecar yet, no fabricated sample).",
+    "Desktop cohort-detail five-point table and Bid/Ask chart against a real production fill (offline MOCK matrix accepted in prior phase).",
+    "High-DPI 125%/150%/200% observation chart layout and hit-area review.",
+    "Production Shadow observation feature remains subject to主控 review after the first real sample."
+  ]
+}
