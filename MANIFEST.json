@@ -1,0 +1,82 @@
+{
+  "ticket": "DP-DESKTOP-VM-VISUAL-ACCEPTANCE-01",
+  "generated_at_cst": "2026-12-15",
+  "status": "BLOCKED",
+  "summary": "Non-admin non-interactive session could not enumerate/start/connect to any Hyper-V guest; no guest desktop session or credentials available; host-only GUI automation is forbidden by the task. No GPUI launched, no screenshots captured, no UI fabricated.",
+  "git": {
+    "head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+    "branch": "main",
+    "tracking": "origin/main",
+    "ahead": 34,
+    "behind": 0,
+    "staged": 0,
+    "tracked_modified": 57,
+    "untracked": 176,
+    "dirty": true,
+    "git_write_action": "none",
+    "business_source_changed_this_round": false
+  },
+  "exe": {
+    "path": "D:\\dev\\projects\\deep-prediction\\desktop\\target\\release\\deep-prediction-desktop.exe",
+    "size_bytes": 28006912,
+    "sha256": "dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438",
+    "expected_sha256": "dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438",
+    "hash_match": true,
+    "pe_signature": "0x00004550",
+    "machine": "0x8664",
+    "architecture": "x64 Windows PE32+",
+    "is_cli": false,
+    "launched": false
+  },
+  "environment": {
+    "computer": "WIN-NDRD70GD2QJ",
+    "os": "Microsoft Windows 11 专业版 build 26300",
+    "user": "WIN-NDRD70GD2QJ\\Linx",
+    "is_admin": false,
+    "hypervisor_present": true,
+    "vmms": "Running/Automatic",
+    "processors": 1,
+    "blockers": [
+      "Get-VM denied: insufficient privileges (non-admin, Administrators deny-only split token)",
+      "C:\\ProgramData\\Microsoft\\Windows\\Hyper-V access denied; VM inventory/disks unreadable",
+      "UAC elevation unavailable in this non-interactive session (exit -196608); no guest credentials or guest session",
+      "No saved .rdp, no RDP/VMConnect history, no running guest window",
+      "Available GUI tooling drives host only; host GPUI launch and host-desktop screenshots are forbidden",
+      "Cloud host 'vm' is Linux and cannot run the Windows PE32+ EXE"
+    ]
+  },
+  "scenarios": {
+    "A_zero_trade_run": "NOT VERIFIED - guest UI not reached",
+    "B_nonzero_test_run": "NOT VERIFIED - fixture not built, guest UI not reached",
+    "C_newer_run_sync_failed": "NOT VERIFIED - fixture not built, guest UI not reached",
+    "D_latest_run_auto_selected": "NOT VERIFIED - fixture not built, guest UI not reached",
+    "E_no_valid_run": "NOT VERIFIED - fixture not built, guest UI not reached"
+  },
+  "evidence": [
+    { "path": "REPORT.md", "sha256": "36ab817aa5723aa2cee7e0983687e2587af0957e203383077adffd57f63cf6b1", "size_bytes": 6991, "evidence_level": "CODE_REVIEW" },
+    { "path": "logs/exe-verification.txt", "sha256": "17c2d96b8eabb0a15c06cb6f7c0524e8b6c655855005339efc91aa86fce5f727", "size_bytes": 400, "evidence_level": "UNIT" },
+    { "path": "logs/env-inventory.txt", "sha256": "f27089bafbed2582829b0d000d4a086e3b6c902e57409832926ebff5a5312edc", "size_bytes": 245, "evidence_level": "UNIT" },
+    { "path": "logs/mirror-listing.txt", "sha256": "085ad2bcba677ce9212ded2f61631781cff06edc64f618de604931c724c1cafe", "size_bytes": 203, "evidence_level": "UNIT" },
+    { "path": "logs/access-denied.txt", "sha256": "a680647e7a89ce639cfe3ce3de1833cf79cc3ef9b49575ce8db335bcec69f268", "size_bytes": 1969, "evidence_level": "UNIT" }
+  ],
+  "boundary_compliance": {
+    "vps_access": false,
+    "production_restart": false,
+    "binary_deployed": false,
+    "dp_live_started": false,
+    "kill_switch_changed": false,
+    "credentials_loaded": false,
+    "real_order": false,
+    "history_run_deleted": false,
+    "host_user_files_overwritten": false,
+    "main_repo_git_write": false,
+    "host_foreground_gui_launched": false,
+    "screenshots_fabricated": false
+  },
+  "unblock_requires": [
+    "Admin-capable session confirming existing Hyper-V VM name/state/network/guest OS, or a usable isolated Windows guest",
+    "Guest login account/credentials or an already-logged-in guest desktop; VMConnect / PowerShell Direct / RDP channel",
+    "Isolated guest network confirmed (no production VPS, no live trading service, no credentials)",
+    "User authorization for local elevation/foreground interaction, or a controlled session that manages the guest directly"
+  ]
+}

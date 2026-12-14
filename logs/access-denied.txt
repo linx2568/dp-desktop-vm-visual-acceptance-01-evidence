@@ -1,0 +1,32 @@
+=== 阻塞性访问证据（本轮只读命令与实际返回） ===
+
+1) Get-VM（枚举 Hyper-V 虚拟机）
+   命令: Get-VM
+   返回: 你没有完成此任务所需的权限。请与计算机"WIN-NDRD70GD2QJ"授权策略的管理员联系。
+   权限: 当前 shell 为非管理员 (is_admin=False)，Administrators 组为 deny-only 拆分令牌。
+
+2) Get-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
+   返回: 请求的操作需要提升。
+
+3) 文件系统 ACL: C:\ProgramData\Microsoft\Windows\Hyper-V
+   返回: Access to the path 'C:\ProgramData\Microsoft\Windows\Hyper-V' is denied.
+   （非管理员无法读取 VM 配置目录，因此无法确认是否存在已注册 VM、其磁盘或状态。）
+
+4) 尝试提权枚举（Start-Process -Verb RunAs，脚本 -File）
+   结果: 退出码 -196608，未生成输出文件；本非交互会话未能获得 UAC 同意/提权。
+   提权后仍缺失: Guest OS 凭据、Guest 登录会话、VMConnect/PowerShell Direct 通道。
+
+5) 已保存远程连接检查
+   - 搜索 *.rdp: 无结果。
+   - HKCU:\Software\Microsoft\Terminal Server Client\Servers: 无历史条目。
+   - HKCU:\Software\Microsoft\Windows NT\CurrentVersion\Hyper-V: 无已保存配置。
+   - gcu.listWindows('Microsoft.Windows.RemoteDesktop'): 空；无运行中的 VMConnect/mstsc/Desktop 窗口。
+
+6) 其他可用执行环境
+   - 云主机 "vm": Linux，无法运行 Windows GPUI EXE（PE32+ x64）。
+   - 本机可用 GUI 自动化 (omni_device_use/gcu) 仅驱动宿主机桌面；任务明确禁止在宿主机前台启动 GPUI、
+     禁止用 Windows 虚拟桌面/最小化窗口冒充 Hyper-V Guest 隔离，故宿主机侧截图不满足验收要求。
+
+=== 结论 ===
+在当前非管理员、非交互会话中，无法枚举/启动任何 Hyper-V Guest，也无法进入 Guest 图形桌面执行
+五状态界面验收。未启动任何 GPUI 进程，未生成任何截图，未伪造界面图片。

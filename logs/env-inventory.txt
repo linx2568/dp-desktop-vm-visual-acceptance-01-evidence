@@ -1,0 +1,10 @@
+computer=WIN-NDRD70GD2QJ
+user=WIN-NDRD70GD2QJ\Linx
+is_admin=False
+hypervisor_present=True
+processors=1
+ram_bytes=42326388736
+os=Microsoft Windows 11 专业版 build=26300
+vmms_service=Running/Automatic
+ps_version=7.6.4
+host_name=WIN-NDRD70GD2QJ

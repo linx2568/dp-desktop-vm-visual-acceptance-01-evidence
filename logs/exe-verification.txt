@@ -1,0 +1,9 @@
+path=D:\dev\projects\deep-prediction\desktop\target\release\deep-prediction-desktop.exe
+size_bytes=28006912
+sha256=dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
+expected_sha256=dfac05ca000ef546dee67c30c96b8478746caec5331579a47c3676621c3b9438
+match=True
+pe_signature=0x00004550
+machine=0x8664
+architecture=x64 Windows PE32+
+is_cli=false (bin target desktop/src/main.rs, GPUI types)

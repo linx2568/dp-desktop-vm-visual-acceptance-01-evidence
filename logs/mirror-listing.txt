@@ -1,0 +1,4 @@
+\sync-manifest.json  551B
+\runs\20261214-144804-082badaa045b\manifest.json  413B
+\runs\20261214-144804-082badaa045b\shadow_state.json  39906B
+\runs\20261214-144804-082badaa045b\shadow_status.json  1388B
