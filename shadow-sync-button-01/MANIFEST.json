@@ -1,0 +1,68 @@
+{
+  "task": "DP-SHADOW-SYNC-BUTTON-01",
+  "created_at": "2026-12-15T04:20:00+08:00",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "release_exe": {
+    "path": "desktop/target/release/deep-prediction-desktop.exe",
+    "size_bytes": 28183552,
+    "sha256": "18fb199ce5f242ba4f67da5e85e594f892a795f9be4fd679c68c2d47e44f64c9",
+    "pe": "PE32+ x64 (Machine 0x8664, OptionalMagic 0x20B)"
+  },
+  "production_target": {
+    "host": "root@45.152.65.188:53227",
+    "access": "read-only BatchMode SSH/SCP; no remote write, restart, deploy, Live, credential load, order placement",
+    "run_id": "20261214-144804-082badaa045b"
+  },
+  "files": [
+    {
+      "filename": "REPORT.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 18019,
+      "sha256": "3229b3a2571210929eedce4048edbc0fe44a4b2f51e13197fa8079499c9bccc8",
+      "evidence_level": "UNIT",
+      "description": "12h production read-only diagnosis, before/after local counts, button implementation, test matrix, binary fingerprint, source hashes, git state, data provenance, restrictions honored, unverified items."
+    },
+    {
+      "filename": "screenshots/sync-success.png",
+      "mime_type": "image/png",
+      "size_bytes": 187110,
+      "sha256": "6026a81262b7d884cb8ab37d6cec4d6c8e17474acf05bb97bb1edf1f6cf718c6",
+      "evidence_level": "SCREENSHOT",
+      "description": "Real GPUI Shadow page after a successful one-click sync against production. Status line: 同步成功 · run 20261214-144804-082badaa045b · 9 条 · 上次成功 2026-12-14T20:06:06.946041900+00:00. Cohort 9 settled / 9 wins 0 losses; 250ms Filled 9 Wins 9; 1000ms Filled 7 No match 2 Wins 7. 2182x1406, DPI 144, scale 1.5."
+    },
+    {
+      "filename": "screenshots/sync-failure-unreachable.png",
+      "mime_type": "image/png",
+      "size_bytes": 184690,
+      "sha256": "9da21c137c7bb23162e72aa804246f633ed99c3f3b68e252266822f37fd3f4f0",
+      "evidence_level": "SCREENSHOT",
+      "description": "Real GPUI Shadow page after a failed sync to a controlled unreachable target root@127.0.0.1:1 (not production). Status line: 同步失败 · run — · 0 条 · 上次成功 — · 原因：源端不可达：连接生产 VPS 超时或被拒绝. Last-good cohort retained (9 条); failed candidate never enters current statistics. 2182x1406, DPI 144, scale 1.5."
+    },
+    {
+      "filename": "screenshots/F-main-window-layout.png",
+      "mime_type": "image/png",
+      "size_bytes": 175756,
+      "sha256": "040233ecc3e7d837e600406930eea15177e2ae1297d3cd22d78a573dc8a30090",
+      "evidence_level": "SCREENSHOT",
+      "description": "Real GPUI Overview main window layout, default launch, no test fixture env. 2182x1406, DPI 144, scale 1.5."
+    },
+    {
+      "filename": "logs/desktop-test.log",
+      "mime_type": "text/plain",
+      "size_bytes": 15923,
+      "sha256": "a022adf5f07ba330b5b3cfba3fb9ebd2249751963ffba979fff48464dce22b8c",
+      "evidence_level": "UI_TEST",
+      "description": "cargo test --bin deep-prediction-desktop: 170 passed / 0 failed / 1 ignored. Includes 6 shadow_sync_action offline tests."
+    },
+    {
+      "filename": "logs/core-test.log",
+      "mime_type": "text/plain",
+      "size_bytes": 67736,
+      "sha256": "6b5dac955684ceaac27511ce9d0c13fc95510b87d60fbced0e57f25c2c17ebde",
+      "evidence_level": "UI_TEST",
+      "description": "cargo test --lib: 842 passed / 0 failed / 7 ignored."
+    }
+  ],
+  "synthetic_vs_real": "Real production-desensitized mirror: data/local-shadow/runs/20261214-144804-082badaa045b (read-only pull from VPS, no credentials). Synthetic fixtures live only in temporary offline unit-test dirs; they are not presented as production data in the GUI."
+}
