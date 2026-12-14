@@ -128,8 +128,25 @@
 ## 10. 提交与 Raw 链接
 
 - 证据仓：`https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence`
-- 证据提交（fixed commit）：见 `MANIFEST.json` 的 `evidence_commit`；Raw 根：`https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/<commit>/`
-- 截图 Raw 链接在提交后于 `MANIFEST.json` 的 `evidence[].raw_url` 字段固定给出；本文件随报告提交，链接以 `MANIFEST.json` 为准。
+- 证据提交（fixed commit）：`cc2fe0a54d86d13eb8b19aefaf5f17609ccfa301`
+- Raw 根：`https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/cc2fe0a54d86d13eb8b19aefaf5f17609ccfa301/`
+- 逐文件 Raw 链接与哈希见 `MANIFEST.json` 的 `evidence[].raw_url` / `evidence[].sha256`；9 张截图、5 个 fixture 与全部日志在该提交上已逐文件复核 Raw 200 且 SHA256 一致。
+
+### 10.1 固定截图 Raw 链接
+
+| 截图 | Raw URL |
+|---|---|
+| A 零成交（汇总） | `…/cc2fe0a…/screenshots/A-zero-trade-run.png` |
+| A 零成交（PnL 占位） | `…/cc2fe0a…/screenshots/A-zero-trade-pnl-placeholder.png` |
+| B 有成交（表格/PnL） | `…/cc2fe0a…/screenshots/B-nonzero-test-run.png` |
+| B provenance | `…/cc2fe0a…/screenshots/B-run-provenance.png` |
+| C 同步失败阻断 | `…/cc2fe0a…/screenshots/C-newer-run-sync-failed.png` |
+| D 自动选新 | `…/cc2fe0a…/screenshots/D-latest-run-selected.png` |
+| D provenance | `…/cc2fe0a…/screenshots/D-run-provenance.png` |
+| E 无有效 run | `…/cc2fe0a…/screenshots/E-no-valid-run.png` |
+| F 普通尺寸布局 | `…/cc2fe0a…/screenshots/F-main-window-layout.png` |
+
+完整前缀：`https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/cc2fe0a54d86d13eb8b19aefaf5f17609ccfa301/`。
 
 ## 11. 边界遵守（本轮）
 
