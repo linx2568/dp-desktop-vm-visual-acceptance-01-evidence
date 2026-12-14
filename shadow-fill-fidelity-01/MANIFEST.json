@@ -4,6 +4,9 @@
   "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
   "repo_branch": "main",
   "repo_sync": "origin/main...main = behind 0 / ahead 34",
+  "evidence_commit": "5b99a5b389b361f5b0fbcc0522eb791e53657f8f",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/5b99a5b389b361f5b0fbcc0522eb791e53657f8f/shadow-fill-fidelity-01/",
+  "raw_verified": "All 7 evidence files fetched over Raw returned HTTP 200; downloaded SHA256 matches the local committed hash for every file.",
   "worktree_note": "57 modified / 179 untracked pre-existing changes untouched this round; this round touched only the six source files listed under source_files. No git add/commit/push on the main repo.",
   "release_exe": {
     "path": "desktop/target/release/deep-prediction-desktop.exe",
@@ -57,8 +60,8 @@
     {
       "filename": "REPORT.md",
       "mime_type": "text/markdown",
-      "size_bytes": 13924,
-      "sha256": "7cdc4b2b268d78a4c2d96fbd9f262a0ecaf8565c5859d4b06f809ea3fca2d2e2",
+      "size_bytes": 14227,
+      "sha256": "d327df007648c71a89d6ba6e1efef39d4107d30d047fe0640f1c1b02d50e6991",
       "evidence_level": "REPORT",
       "description": "Field-mapping audit, observation schema, Core/Desktop implementation and test results, real-window no-observation capture, byte-parity and Linux-RC gaps, boundary compliance, unverified items."
     },

@@ -4,6 +4,7 @@
 
 - 仓库：`D:\dev\projects\deep-prediction`
 - HEAD：`af7eaa08c3b99247fe9927ec971bd3ed86daee04`
+- 证据仓库提交：`5b99a5b389b361f5b0fbcc0522eb791e53657f8f`；Raw 基址 `https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/5b99a5b389b361f5b0fbcc0522eb791e53657f8f/shadow-fill-fidelity-01/`（7 个文件下载 SHA256 与本地逐一核对一致，HTTP 200）
 - 分支：`main`，tracking `origin/main`；`git rev-list --left-right --count origin/main...main` = `0  34`（behind 0 / ahead 34）
 - 工作区：既有大量未提交脏改动（57 modified / 179 untracked，均为本会话之前已存在）。本轮改动只落在下表 6 个文件；未 `add/commit/push` 主仓库。
 
