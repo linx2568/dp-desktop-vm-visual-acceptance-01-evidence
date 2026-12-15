@@ -1,0 +1,9 @@
+run_id,file,size_bytes,lines,sha256,manifest_status,note
+20261214-225644-48cd59c652e4,manifest.json,413,,857ae3065125ccc041a86c01f103e2ef77434dd040a360cf0aa949661c48cac1,synced,local mirror copy
+20261214-225644-48cd59c652e4,shadow_trades.jsonl,178229,39,4395bc46ff9a07c0754c998273e4f19b61c94d9ca43f2bb624c08a202ff14151,synced,ledger 39 rows
+20261214-225644-48cd59c652e4,shadow_fill_observations.jsonl,340838,385,f7ddf98f92e1e19f59e5faf9c490d45c1220043ba7e56c9282e1e13e08e507f7,synced,sidecar record_count=385 size=340838 sha matches manifest
+20261214-225644-48cd59c652e4,shadow_state.json,102938,,deaba095238db803975a29e0eebb75e674650a3e2454fdc378c313c6d208406b,synced,local mirror snapshot
+20261214-225644-48cd59c652e4,shadow_status.json,11523,,a9bad4fbd4a6d522c2d097fcec73aa4896b26f774fb3fe305fa9df6901427413,synced,local mirror snapshot
+20261214-144804-082badaa045b,manifest.json,413,,7075c537d750241926c335fd80b9555a02b27fcc83d800bde4755d1ff6af9887,synced,legacy run
+20261214-144804-082badaa045b,shadow_trades.jsonl,82137,18,bd5777b70412c9ffa21491f174b762fdeac560abc94a2d6fbe6555acf96e842b,synced,legacy ledger 18 rows
+20261214-144804-082badaa045b,shadow_fill_observations.jsonl,0,0,,absent,legacy run sidecar absent on source and mirror; manifest observations_file_present=false

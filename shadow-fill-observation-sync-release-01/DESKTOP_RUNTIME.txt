@@ -1,0 +1,40 @@
+DP-DESKTOP-FILL-OBSERVATION-SYNC-RELEASE-01 — Runtime 指纹
+============================================================
+（公开归档副本：本地绝对路径与用户名已替换为 <repo> / <local-temp> 占位符；
+<repo> 为主项目 checkout 目录，<local-temp> 为系统临时目录。原始本地交付目录保持不变。）
+
+正式 EXE（本轮更新后）
+- 路径: <repo>\desktop\target\release\deep-prediction-desktop.exe
+- 大小: 28,433,920 bytes
+- SHA256: 00c10ce95ec4fbf42418178395797ef4a64cfe6e9bfe61b888f8045c23c39dd3
+- mtime: 2026-12-15 18:00:07
+- 与候选 RC 源文件逐字节一致（哈希、大小双匹配）。
+
+候选 RC 源文件（临时构建目录，未覆盖正式目录）
+- 路径: <local-temp>\dp-fix01-rc-target\release\deep-prediction-desktop.exe
+- 大小: 28,433,920 bytes
+- SHA256: 00c10ce95ec4fbf42418178395797ef4a64cfe6e9bfe61b888f8045c23c39dd3
+
+旧 EXE 备份（保留，未删除）
+- 路径: <repo>\desktop\target\release\backup\deep-prediction-desktop.exe.bak-20261215-065422
+- 大小: 28,410,880 bytes
+- SHA256: c8f892a5837de78a1ae097cc3b192a47492e38e6c629833ff8b50c2cb55197ac
+- mtime: 2026-12-15 06:54:22
+- 备份哈希与更新前正式 EXE 完全一致。
+
+更新后正式运行进程
+- PID: 26672
+- 可执行路径: <repo>\desktop\target\release\deep-prediction-desktop.exe
+- 进程内文件 SHA256: 00c10ce95ec4fbf42418178395797ef4a64cfe6e9bfe61b888f8045c23c39dd3
+- 进程内文件大小: 28,433,920 bytes
+- 启动时间: 2026-12-15 18:19:15
+- 启动方式: 从正式 EXE 路径启动，未从 RC 临时目录启动。
+- 运行中仅这一个 deep-prediction-desktop 进程；未误关闭其他程序。
+
+未触碰的其他构建产物
+- debug 构建: <repo>\desktop\target\debug\deep-prediction-desktop.exe
+  大小 63,254,528 bytes，mtime 2026-12-13 19:53:49，SHA256 6a787d227cd6e186e577930af53e45a5ce6d232ed527539fd9f9fafe02a17766。
+
+更新前进程盘点
+- 替换前无 deep-prediction-desktop 进程在运行，正式 EXE 未被锁定。
+- 桌面与开始菜单未发现指向 deep-prediction-desktop.exe 的快捷方式。
