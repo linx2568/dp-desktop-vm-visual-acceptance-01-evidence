@@ -1,0 +1,71 @@
+{
+  "task": "DP-SHADOW-FILL-FIDELITY-ERRATA-01",
+  "stage": "Read-only supplementary cross-check to ACCEPT-01: A-class LATE breakdown, entry-price recompute, evidence-level semantics clarification",
+  "created_at": "2026-12-15T08:10:33Z",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "worktree_note": "Supplementary package only. The original ACCEPT-01 snapshot, ledger and pre-existing worktree changes are untouched. No git add/commit/push on the main repo; material lives only in this separate evidence repo.",
+  "based_on": {
+    "accept_dir": "shadow-fill-fidelity-accept-01",
+    "accept_data_commit": "0bb3ee31187a5c608baecc1693d88345b06c17b2",
+    "accept_manifest_commit": "0967303fc00f69126514c393391dfa182de7f01e",
+    "run_id": "20261214-225644-48cd59c652e4",
+    "manifest_binary_sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+    "note": "Original A/B/C/D grades and ACCEPT-01 artifacts are preserved unchanged; this directory adds supplementary material and does not overwrite the frozen snapshot."
+  },
+  "evidence_commit": "83a03f54aee79b69d55eb83eccb057ced535a631",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-errata-01/",
+  "raw_base_note": "Raw/CDN serve files only, no directory listing: opening the bare base URL returns 404 by design. Open full file URLs only. Artifacts are pinned by SHA256 below, not by commit pointer. SSH host/account/port are intentionally omitted from this public evidence package.",
+  "errata_summary": {
+    "section_a_late_breakdown": {
+      "A_total": 43,
+      "A_punctual": 30,
+      "A_with_late": 13,
+      "by_track": {
+        "250ms": { "A_total": 22, "A_punctual": 16, "A_with_late": 6, "late_points_sum": 6 },
+        "1000ms": { "A_total": 21, "A_punctual": 14, "A_with_late": 7, "late_points_sum": 8 }
+      },
+      "late_points_by_grade": { "A": 14, "B": 3, "C": 1 },
+      "clarification": "A does NOT mean every observation hit its target on time. A-With-Late tracks are grade A but carry one or more LATE (>50 ms) post-T0 points."
+    },
+    "section_b_entry_price": {
+      "filled_tracks": 54,
+      "entry_eq_worst": 54,
+      "entry_eq_best_ask": 54,
+      "entry_eq_level0": 54,
+      "entry_eq_t0_ask": 54,
+      "entry_eq_t0_vwap": 54,
+      "gross_recompute_ok": 54,
+      "recomputation_entry_ok": 54,
+      "fill_provable": 54,
+      "mismatch_count": 0,
+      "sample_condition": "All 54 walks consumed one level; entry equals best ask / level 0 / crossing / T0 ask / 1U vwap in this sample only. On a multi-level walk entry is the crossing (worst) level and may be above best ask."
+    }
+  },
+  "evidence_semantics": {
+    "provenance_axis": "LIVE_PRODUCTION_SHADOW: record emitted by the shadow (paper) process in the live production VPS on the real venue WebSocket feed; this says nothing about a real order being placed or filled.",
+    "execution_axis": "E2_SIMULATED: ledger evidence_level=E2, label 'Snapshot-Reproducible'; the simulator walk over the recorded snapshot can be re-derived offline. E2 does NOT prove the fill was achievable in the real market.",
+    "manifest_live_venue": "LIVE_VENUE is a Manifest provenance tag: the artifact/record was read from the live production deployment read-only. It is not LIVE_VENUE_VERIFIED and not E4 'Venue-Confirmed'. No on-chain/order confirmation exists; real_filled_shares=NOT_AVAILABLE; fill_provable is classification-only and never gates signal, fill, entry price or PnL.",
+    "levels": {
+      "E0": "Unverified",
+      "E1": "Incomplete Evidence",
+      "E2": "Snapshot-Reproducible",
+      "E3": "Externally Corroborated (not implemented stage 1)",
+      "E4": "Venue-Confirmed (not implemented)"
+    }
+  },
+  "files": [
+    {"filename": "ERRATA.md", "mime_type": "text/markdown", "size_bytes": 11702, "sha256": "2c94af23fcaa85db37268892c1511332d2947f90b4fc41c0cc1952d624684da2", "evidence_level": "LIVE_VENUE", "description": "Supplementary report: A LATE breakdown, entry-price recompute, evidence-level semantics, open items and red-line compliance."},
+    {"filename": "ERRATA_SUPPLEMENT.json", "mime_type": "application/json", "size_bytes": 5880, "sha256": "514627e963013a39d8329ab50e7fdc0785fccf435008dd85e5846f6b60185a37", "evidence_level": "LIVE_VENUE", "description": "Machine-readable supplementary statistics: A-Punctual/A-With-Late split and per-track entry-price recompute summary."},
+    {"filename": "ENTRY_PRICE_AUDIT.csv", "mime_type": "text/csv", "size_bytes": 12953, "sha256": "244227efae65f86bb7fc9f5c2edf68929f3486cf9d820fafe410772b6ba2a3c2", "evidence_level": "LIVE_VENUE", "description": "54 settled tracks: entry price vs walk best ask / worst / level 0 / T0 ask / T0 vwap, recomputed shares and boolean flags."},
+    {"filename": "SHA256SUMS", "mime_type": "text/plain", "size_bytes": 1510, "sha256": "d35c2eadcab94a35fd6e66c518607599058afa2058ac24af5a7512e21355cc4d", "evidence_level": "CHECKSUM", "description": "SHA256 over supplementary artifacts plus referenced frozen ACCEPT-01 snapshot hashes."},
+    {"filename": "scripts/errata-audit.ps1", "mime_type": "text/plain", "size_bytes": 9366, "sha256": "a049931453661534154a7b9285d7038ebd149ec43a4c672bf33ae22dea0e1e9e", "evidence_level": "UNIT", "description": "Read-only supplementary recompute script over the frozen ACCEPT-01 snapshot."}
+  ],
+  "synthetic_vs_real": "Supplementary counts and price recompute are derived from the frozen live-production shadow snapshot pulled read-only in ACCEPT-01; no MOCK fixture is presented as production data. No service was stopped/restarted, no production file changed, no observation backfilled, no credential loaded, no order placed. Observation sidecar is record-only; markout-style book levels are indicators, not realized exit PnL.",
+  "unverified": [
+    "PENDING chain btc-updown-5m-1797318900: ledger/evidence not yet written at snapshot; recheck T0 and money after settlement.",
+    "C crossed-book snapshot 1797302400 1000ms @+3000ms source remains unverified (upstream L1 cross vs local snapshot splicing); not speculated.",
+    "T0 bid side has no evidence counterpart; real_filled_shares remain NOT_AVAILABLE.",
+    "No pre-deploy byte-level ledger snapshot; ledger immutability rests on logical/numeric consistency only."
+  ]
+}
