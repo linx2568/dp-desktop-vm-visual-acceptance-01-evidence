@@ -1,0 +1,118 @@
+{
+  "task": "DP-SHADOW-FILL-FIDELITY-ACCEPT-01",
+  "stage": "Read-only production acceptance audit of first real post-fill book observation samples",
+  "created_at": "2026-12-15T07:58:45.319Z",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "repo_sync": "origin/main...main = behind 0 / ahead 34",
+  "worktree_note": "178 porcelain (57 modified tracked + 121 untracked) pre-existing changes untouched this round. No git add/commit/push on the main repo; evidence lives only in this separate evidence repo.",
+  "evidence_commit": "0bb3ee31187a5c608baecc1693d88345b06c17b2",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/",
+  "raw_base_note": "Raw/CDN serve files only, no directory listing: opening the bare base URL returns 404 by design. Open full file URLs only. Artifacts are pinned by SHA256 below, not by commit pointer. SSH host/account/port are intentionally redacted from this public evidence package.",
+  "audit_summary": {
+    "run_id": "20261214-225644-48cd59c652e4",
+    "trades": 27,
+    "filled_tracks": 54,
+    "tracks_250ms": 27,
+    "tracks_1000ms": 27,
+    "observation_total": 280,
+    "t0_records": 56,
+    "t0_evidence_matched": 54,
+    "post_points_settled": 216,
+    "post_status": {
+      "CAPTURED": 181,
+      "LATE": 18,
+      "STALE": 6,
+      "GENERATION_MISMATCH": 11
+    },
+    "grade": { "A": 43, "B": 10, "C": 1, "D": 0, "PENDING": 2 },
+    "by_track": {
+      "250ms": { "A": 22, "B": 5 },
+      "1000ms": { "A": 21, "B": 5, "C": 1 }
+    },
+    "money_recompute_ok": "54/54",
+    "evidence_level_e2": "54/54",
+    "max_post_delay_ms": 789,
+    "delay_p50_ms": 3,
+    "delay_p90_ms": 111,
+    "delay_p99_ms": 499
+  },
+  "production": {
+    "host_redacted": "SSH host/account/port omitted from public evidence; internal ops record only.",
+    "shadow": {
+      "state": "active/running, NRestarts=0, MainPID 2215542, MemoryCurrent 52,002,816 B (~49.6 MiB, limit 128M)",
+      "run_id": "20261214-225644-48cd59c652e4",
+      "manifest_binary_sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+      "manifest_git_commit": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+      "manifest_source_dirty": true,
+      "strategy_version": "twap-fair-d37198606cb5",
+      "config_hash": "1417bdb18b60"
+    },
+    "other_services": {
+      "dp-live.service": "not active (failed, Restart=no historical capped run)",
+      "kill_switch": "engaged=true, sequence=1, actor=main-brain, unchanged"
+    },
+    "read_only": true
+  },
+  "file_links": {
+    "REPORT.md": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/REPORT.md",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/REPORT.md",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/REPORT.md"
+    },
+    "MANIFEST.json": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/MANIFEST.json",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/MANIFEST.json",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/MANIFEST.json"
+    },
+    "SHA256SUMS": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/SHA256SUMS",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/SHA256SUMS",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/SHA256SUMS"
+    },
+    "SUMMARY.json": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/SUMMARY.json",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/SUMMARY.json",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/SUMMARY.json"
+    },
+    "TRACK_AUDIT.csv": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/TRACK_AUDIT.csv",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/TRACK_AUDIT.csv",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/TRACK_AUDIT.csv"
+    },
+    "ANOMALIES.md": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/ANOMALIES.md",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/ANOMALIES.md",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/ANOMALIES.md"
+    },
+    "REPRODUCE.md": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-accept-01/REPRODUCE.md",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-accept-01/REPRODUCE.md",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-accept-01/REPRODUCE.md"
+    }
+  },
+  "files": [
+    {"filename": "REPORT.md", "mime_type": "text/markdown", "size_bytes": 20168, "sha256": "4a3a973a932a9cd29715241d3df7ed6b15ddf98279c34c5730d315f7b54c300b", "evidence_level": "LIVE_VENUE", "description": "Read-only acceptance report: four verdict questions, T0 provenance, continuity/quality, money recompute, grades, anomalies and unverified items."},
+    {"filename": "SUMMARY.json", "mime_type": "application/json", "size_bytes": 1228, "sha256": "6b210da78910090c6c491ba15f94e30bd58263cd7d4b1a43301924974c17ca2b", "evidence_level": "LIVE_VENUE", "description": "Machine-readable audit summary."},
+    {"filename": "TRACK_AUDIT.csv", "mime_type": "text/csv", "size_bytes": 13167, "sha256": "315b8654d16e9f96af9bbaa4fb2341125c20a794b231f51023d8b9b225e63b5a", "evidence_level": "LIVE_VENUE", "description": "56 rows: 54 settled tracks graded A/B/C plus 2 PENDING tracks; five-point statuses, T0 bid/ask/age/quality/generation, delay, money flag, reason."},
+    {"filename": "ANOMALIES.md", "mime_type": "text/markdown", "size_bytes": 4598, "sha256": "0b58a9b409d491ca8df7a0f8e52c096d343ed1f679609cfb7289f69940e0b3e7", "evidence_level": "LIVE_VENUE", "description": "24 anomalies/downgrades/pending: 1 C crossed book, 21 B (11 gen mismatch, 6 stale, 4 one-sided), 2 PENDING."},
+    {"filename": "REPRODUCE.md", "mime_type": "text/markdown", "size_bytes": 5494, "sha256": "178f73a14aef3722fc5490106c5d798138049dd2f08751761991bafc459e7041", "evidence_level": "UNIT", "description": "Reproduce method, source version, thresholds, Decimal formulas and commands; SSH connection info redacted."},
+    {"filename": "audit_raw.json", "mime_type": "application/json", "size_bytes": 78867, "sha256": "c9a5a0a8c77d5a35238dd959878868d489ea65fd3c76b8c05358e6798e9e4755", "evidence_level": "LIVE_VENUE", "description": "Raw script output: per-track rows, pending rows and anomaly list feeding the CSV and report."},
+    {"filename": "SHA256SUMS", "mime_type": "text/plain", "size_bytes": 1127, "sha256": "d9acd2ae3e3a683f4d55aedcabb5c6a01ccdc2b275a56e862eeb934c1b29c29e", "evidence_level": "CHECKSUM", "description": "SHA256 over inputs/ and committed artifacts (13 entries); self-verified 0 mismatch."},
+    {"filename": "inputs/manifest.json", "mime_type": "application/json", "size_bytes": 413, "sha256": "857ae3065125ccc041a86c01f103e2ef77434dd040a360cf0aa949661c48cac1", "evidence_level": "LIVE_VENUE", "description": "Read-only copy of production run manifest."},
+    {"filename": "inputs/shadow_trades.jsonl", "mime_type": "application/x-ndjson", "size_bytes": 123319, "sha256": "1242457bcf78cf36a75e57cf12a8e37584c9741c7df725e489be48d1d2984127", "evidence_level": "LIVE_VENUE", "description": "27 settled shadow trade records with track-level evidence; ledger hash matches VPS byte-for-byte."},
+    {"filename": "inputs/shadow_fill_observations.jsonl", "mime_type": "application/x-ndjson", "size_bytes": 247742, "sha256": "c2db47ef9d271e2aa250fd8fc64d8c2b873f6f7d619e2b31a00110ac27fcd978", "evidence_level": "LIVE_VENUE", "description": "280 post-fill observation sidecar records (54 settled tracks + 1 pending chain), append-only snapshot at audit time."},
+    {"filename": "inputs/shadow_state.json", "mime_type": "application/json", "size_bytes": 102938, "sha256": "96d9d3f64ad4570ccc1a9922959b9c7486b9daf6199fc274baf7dd3d4cad6544", "evidence_level": "LIVE_VENUE", "description": "Live mutable state snapshot; its hash drifts over time and is not a ledger-tamper signal."},
+    {"filename": "inputs/shadow_status.json", "mime_type": "application/json", "size_bytes": 11516, "sha256": "39b020ea3aae02d0776fb9b559df42beaaf65043de3a8d2b1272217986b3f492", "evidence_level": "LIVE_VENUE", "description": "Live mutable status snapshot; hash drift expected."},
+    {"filename": "scripts/audit.ps1", "mime_type": "text/plain", "size_bytes": 16691, "sha256": "f25e2c27c5aca10a60a2be549f7ed7335dbfbe04dc0ae1501fc987615d075e19", "evidence_level": "UNIT", "description": "Parse trades/observations, T0-evidence cross-check, money recompute, validity/generation/late/stale checks, grading."},
+    {"filename": "scripts/generate-deliverables.ps1", "mime_type": "text/plain", "size_bytes": 6855, "sha256": "b11978fc889c3141863876bcf5f5e2154d592df31422845af76d5556814ba489", "evidence_level": "UNIT", "description": "Builds TRACK_AUDIT.csv and ANOMALIES.md from audit_raw.json."}
+  ],
+  "synthetic_vs_real": "All graded data comes from the live production run pulled read-only over SSH/SCP; no MOCK fixture is presented as production data. The audit stopped/restarted no service, changed no production file, backfilled no observation, loaded no credential, and placed no order. Observation sidecar is record-only and does not enter fill/settlement/fee/PnL paths; markout-style book levels are indicators, not realized exit PnL.",
+  "unverified": [
+    "PENDING chain btc-updown-5m-1797318900: ledger row/evidence not yet written at snapshot; T0 and money recompute must be rechecked after settlement.",
+    "Source of the single C crossed-book snapshot (upstream L1 cross vs local snapshot splicing) could not be determined read-only; main-brain to decide against upstream feed.",
+    "T0 bid side has no evidence counterpart (walk records ask only); bid price/size cannot be independently reproduced from evidence. real_filled_shares remain NOT_AVAILABLE.",
+    "No pre-deploy byte-level ledger snapshot exists, so ledger immutability rests on logical/numeric consistency, not a diff against an earlier copy.",
+    "Production keeps appending observations after this 280-line snapshot; a newer sample set requires re-pull, double-end hash check and re-run of the scripts."
+  ]
+}
