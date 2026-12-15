@@ -1,0 +1,72 @@
+{
+  "task": "DP-DESKTOP-FILL-OBSERVATION-DIAG-01",
+  "archive_task": "DP-DESKTOP-FILL-OBSERVATION-DIAG-ARCHIVE-01",
+  "stage": "Read-only end-to-end diagnosis: why the Desktop 'post-fill book observations' panel shows '历史记录 / 无观察数据' despite filled ledger rows. Evidence archived to the separate evidence repo; no fix applied.",
+  "created_at": "2026-12-15T09:15:09Z",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "worktree_note": "Diagnosis-only. Main project source was not modified, no fix committed, no add/commit/push on the main repo. This material lives only in the separate evidence repo. Production VPS/Shadow service was not stopped, restarted, configured or written; Desktop EXE and local mirror/cache were not changed.",
+  "target": {
+    "run_id": "20261214-225644-48cd59c652e4",
+    "shadow_binary_sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+    "desktop_exe_sha256": "c8f892a5837de78a1ae097cc3b192a47492e38e6c629833ff8b50c2cb55197ac",
+    "desktop_exe_size_bytes": 28410880,
+    "probe_note": "VPS figures in vps-snapshot.json were recorded from a read-only SSH probe (ls/sha256sum/wc -l) at 2026-12-15 17:05 CST. Endpoint host/account/port are intentionally omitted from this public package."
+  },
+  "evidence_commit": "926962ecbd4273515ba651ca6e2f12bc249824e5",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/926962ecbd4273515ba651ca6e2f12bc249824e5/shadow-fill-observation-sync-diag-01/",
+  "raw_base_note": "Links are pinned to the evidence commit SHA, not to main or a CDN cache. Raw serves files only; opening the bare directory base URL returns 404 by design. Open full file URLs. Artifacts are pinned by SHA256 below.",
+  "root_cause": {
+    "verdict": "Single primary cause: the sync publisher did not copy the observation sidecar into the local mirror.",
+    "chain": "One-click sync recursively SCP-pulls the whole remote run into the local landing staging dir; shadow_fill_observations.jsonl reaches landing. shadow_sync::sync_run_inner then copies only manifest/state/status (required) and shadow_trades.jsonl (optional) into staging and atomically publishes staging to runs/<run_id>/. No sidecar constant or copy branch exists; the landing copy is discarded after publish. On the Desktop read side, observations_path.is_file() is false, the observation text is empty, attach_observations resolves zero rows, and views_shadow renders the fixed empty-state text.",
+    "excluded": {
+      "exe_outdated": "Excluded: running PID 14840 resolves to the latest Release EXE; full SHA256 matches c8f892a5…5197ac; no stale process held another copy.",
+      "selected_old_run": "Excluded: the selected run is the target production run 20261214-225644-48cd59c652e4.",
+      "join_key_mismatch": "Excluded: writer and reader keys agree (slug + track_id); on the landing sidecar both sampled trades resolve 5 rows per track under the same keys.",
+      "reader_missing_or_wrong_field": "Excluded: read chain exists and is covered by inline tests; it returns empty by design when the sidecar file is absent.",
+      "stale_cache": "Excluded: the sidecar is physically absent from the mirror, so there is no synced data a refresh could miss."
+    }
+  },
+  "sample_counts_at_probe": {
+    "vps_trades_lines": 34,
+    "vps_observation_lines": 340,
+    "landing_trades_lines": 32,
+    "landing_observation_lines": 330,
+    "mirror_trades_lines": 32,
+    "mirror_observation_lines": 0,
+    "sampled_trades": 2,
+    "sampled_tracks": 4,
+    "note": "Landing is the 16:29 pull snapshot; VPS kept writing afterwards. The mirror sidecar is missing for the whole run, independent of which row is selected."
+  },
+  "anomalies": [
+    "E-1 Confirmed: sync publisher omits shadow_fill_observations.jsonl from its copy set; observation evidence stops in landing and never reaches the mirror.",
+    "E-2 sync-manifest.json has no sidecar presence field, so the missing sidecar is not visible in the sync result.",
+    "E-3 The empty-state text cannot distinguish 'old run, never had a sidecar' from 'current run, sidecar failed to sync'."
+  ],
+  "unverified": [
+    "The exact rows on the user's screen could not be read from the background; the mirror's two latest settled trades were used as representatives. The verdict holds run-wide because the sidecar file is missing wholesale.",
+    "Landing predates later VPS writes; current VPS observation completeness/grade was not recomputed in this diagnosis (see ACCEPT-01 / ERRATA-01 for the frozen-snapshot grading).",
+    "STALE and GENERATION_MISMATCH states in the sampled rows are carried over from the prior grading pass; this diagnosis does not re-grade book quality.",
+    "No independent observation cache directory was found on the read path; any other local cache masking the missing file was not exhaustively checked."
+  ],
+  "privacy_sanitization": {
+    "removed": "SSH host, IP, port, account, credentials, private keys, seed, signing keys and private checkout absolute paths were removed from the public copies. Local paths are shown as <repo>/… and <local-temp>/….",
+    "kept": "Minimal sample needed for the diagnosis: two trade slugs, two Polymarket asset (token) ids, prices, book statuses and generation ids. No full production trades ledger or full observation sidecar is included.",
+    "originals_preserved": "The original diagnostic package in the agent workspace was not overwritten; public copies were sanitized separately."
+  },
+  "files": [
+    {"filename": "ROOT_CAUSE.md", "mime_type": "text/markdown", "size_bytes": 14208, "sha256": "98abcb04aa88e1d0d996cea1e101ba5b27ba5779ca7320c63bb51b3d9059314f", "evidence_level": "LIVE_VENUE", "description": "Root-cause report: single primary cause, excluded alternatives, per-link source evidence, four-way UI state classification, anomalies and red-line compliance."},
+    {"filename": "DESKTOP_RUNTIME.txt", "mime_type": "text/plain", "size_bytes": 2712, "sha256": "690fb26752d8f85cec41d4a73de4234b73edbd1d8735212e31dba033e9c4c777", "evidence_level": "UI_TEST", "description": "Running EXE path (sanitized), PID, start time, window/DPI, disk EXE copies and hashes."},
+    {"filename": "RUN_SYNC_AUDIT.csv", "mime_type": "text/csv", "size_bytes": 2349, "sha256": "9854b83ea705857042083a868f08ad3f31d726fdcd6ffe9ee426bfe0d32b0879", "evidence_level": "LIVE_VENUE", "description": "VPS / landing / mirror three-side file comparison: bytes, lines, SHA256, note."},
+    {"filename": "SELECTED_TRACK_TRACE.csv", "mime_type": "text/csv", "size_bytes": 2501, "sha256": "e83cb9969a28d620a9aa639fb79f83e011b8051cbac39029b85db987ca80c2b4", "evidence_level": "LIVE_VENUE", "description": "Two sampled trades x two tracks: join keys, T0 book, four post-T0 states, mirror vs landing row counts, max delay, verdict."},
+    {"filename": "REPRODUCE.md", "mime_type": "text/markdown", "size_bytes": 3236, "sha256": "f6ea9a2ad1f6e4d44c5f873c5f1c1867f40c3c2bdc28d4c8511487256ffffe4a", "evidence_level": "UNIT", "description": "Recompute method: code/binary identity, read-only steps, source code pointers, scope and boundaries."},
+    {"filename": "SHA256SUMS", "mime_type": "text/plain", "size_bytes": 937, "sha256": "4f1979c94beda57a967c4bdc6766183a68d463f8f993f3eb8bdf38dcdc22dd91", "evidence_level": "CHECKSUM", "description": "SHA256 over the archived artifacts and scripts in this directory."},
+    {"filename": "GUI_EVIDENCE/gui-shadow-overview-selected-run.png", "mime_type": "image/png", "size_bytes": 185088, "sha256": "28176e5774fa8545553b8eec464338e31145b91de533d8e3681e893fb7e770ad", "evidence_level": "SCREENSHOT", "description": "Release GUI overview: target run selected, mirror path, 32 ledger rows, binary prefix, synced state. 2582x1390."},
+    {"filename": "GUI_EVIDENCE/gui-row32-1797322200-detail.png", "mime_type": "image/png", "size_bytes": 153011, "sha256": "87ab25e30703550df78e298949bc4f014e43e8b253a1bb87fc1c18402ea99517", "evidence_level": "SCREENSHOT", "description": "Release GUI detail: both tracks show filled price/shares/fee/PnL normally; both post-fill observation panels render the empty-state text. 2582x1390."},
+    {"filename": "scripts/build-artifacts.ps1", "mime_type": "text/plain", "size_bytes": 5363, "sha256": "e23cfa2e76d5ce4fdc0e78972606336b91c417fd004d33795d1c77d28d94d201", "evidence_level": "UNIT", "description": "Read-only recompute of the two CSVs over local mirror + landing; VPS figures come from the snapshot JSON. Paths are parameterized, no absolute private paths baked in."},
+    {"filename": "scripts/capture-window.ps1", "mime_type": "text/plain", "size_bytes": 1835, "sha256": "a48b90c5f58540ddc76c76a4b275745ff08d84d935c6eb8daa5c278bfe3c5906", "evidence_level": "UNIT", "description": "Isolated short-lived window capture helper (PrintWindow flag 3 + DPI scaling); no network or credential access."},
+    {"filename": "scripts/vps-snapshot.json", "mime_type": "application/json", "size_bytes": 968, "sha256": "397c9b2676067cfd4376068d4808736df3db0db5f236b16e7d8de63980561bb0", "evidence_level": "LIVE_VENUE", "description": "Read-only probe snapshot: VPS-side bytes/lines/SHA256 for the five run files; endpoint identity omitted."}
+  ],
+  "synthetic_vs_real": "Screenshots were taken from the real Release binary reading the local real mirror; no MOCK fixture is presented as production data. The local mirror trade rows are the shadow (paper) ledger, not real orders; observation sidecar is record-only, and book levels shown are indicators, not realized exit PnL. No service was stopped/restarted, no production file changed, no observation backfilled, no credential loaded, no order placed.",
+  "red_lines": "No dp-live enabled, no kill-switch released, no trading credentials loaded, no real order placed/cancelled/permission changed; production Shadow binary not restarted or replaced; strategy, prices, fees, PnL or settlement logic unchanged; no new WebSocket/service/DB/daemon/background poller; historical ledger untouched; no backfill or fabricated observation; no fix committed before master approval."
+}
