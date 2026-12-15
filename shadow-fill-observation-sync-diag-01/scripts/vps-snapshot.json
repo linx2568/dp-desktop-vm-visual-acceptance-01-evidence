@@ -1,0 +1,12 @@
+{
+  "measured_at_cst": "2026-12-15 17:05",
+  "run_id": "20261214-225644-48cd59c652e4",
+  "note": "Read-only SSH probe (ls/sha256sum/wc -l). No service stopped, restarted, configured or written. Endpoint identity omitted from the public evidence pack.",
+  "files": {
+    "manifest.json": { "bytes": 413, "lines": 12, "sha256": "857ae3065125ccc041a86c01f103e2ef77434dd040a360cf0aa949661c48cac1" },
+    "shadow_state.json": { "bytes": 102938, "lines": 3699, "sha256": "885945f0fe5d932221e117ab7533aac086941919d9402206d554eaaad061aa0a" },
+    "shadow_status.json": { "bytes": 11535, "lines": 462, "sha256": "f7f4a28ffcc34ca9fc0f78203b8a3386604ad7befbf038c85cf76204241482ef" },
+    "shadow_trades.jsonl": { "bytes": 155441, "lines": 34, "sha256": "a36af03dd40a1aa53bc92024bdda0642b63f5c47547a43e9558e7075ead89bdc" },
+    "shadow_fill_observations.jsonl": { "bytes": 301094, "lines": 340, "sha256": "f0762e90746c55e46e17ad375401f854c9bee32dc56afcac1ab385a692fb97a2" }
+  }
+}

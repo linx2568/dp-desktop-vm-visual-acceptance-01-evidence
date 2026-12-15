@@ -1,0 +1,53 @@
+DP-DESKTOP-FILL-OBSERVATION-DIAG-01 — Desktop 运行时取证
+=========================================================
+
+采样与复现时间（CST, UTC+8）: 2026-12-15 16:57–17:10
+
+1. 采样时刻是否已有 Desktop 进程
+--------------------------------
+- 16:57 复现前进程枚举（进程名匹配 deep-prediction / desktop / gpui）: 无命中。
+  即采样开始前没有任何正在运行的 Desktop 实例，不存在“旧进程仍持有旧 EXE”的情形。
+- 本轮由诊断启动的 Release 实例:
+  PID .................... 14840
+  进程名 ................. deep-prediction-desktop
+  可执行文件路径 ......... <repo>\desktop\target\release\deep-prediction-desktop.exe
+  进程启动时间 ........... 2026-12-15 16:57:52
+  主窗口标题 ............. deep-prediction · 只读监控
+  主窗口句柄 (HWND) ...... 394178
+  窗口 DPI / 缩放 ........ 144 DPI (scale 1.5)
+  数据根解析 ............. <repo>\data （仓库归档 data/，未设环境变量）
+  Shadow mirror .......... <repo>\data\local-shadow
+  选中 run_id ............ 20261214-225644-48cd59c652e4
+  选中 run 账本 .......... ...\local-shadow\runs\20261214-225644-48cd59c652e4\shadow_trades.jsonl （32 行）
+
+2. 正在运行 EXE 的文件身份（磁盘副本 vs 进程路径）
+--------------------------------------------------
+进程 Path 指向的 EXE 与磁盘 Release 产物为同一文件:
+  路径 ......... <repo>\desktop\target\release\deep-prediction-desktop.exe
+  大小 (bytes) . 28,410,880
+  LastWriteTime  2026-12-15 06:54:22
+  SHA256 ....... c8f892a5837de78a1ae097cc3b192a47492e38e6c629833ff8b50c2cb55197ac
+
+工单给定 Release 指纹前缀 c8f892a5…197ac 与全量哈希一致。
+
+3. 磁盘上的其他 EXE 副本（采样时刻均无进程持有）
+------------------------------------------------
+- debug 构建:
+  <repo>\desktop\target\debug\deep-prediction-desktop.exe
+  63,254,528 B, 2026-12-13 19:53:49, SHA256 前缀 6a787d227cd6e186…
+- 旧 release 副本:
+  <repo>\target\release\deep-prediction-desktop.exe
+  11,647,488 B, 2026-11-29 14:30:36, SHA256 前缀 466b2d69f86d26de…
+- CLI（非 Desktop）:
+  <repo>\target\release\deep-prediction.exe
+  25,229,824 B, 2026-12-15 01:02:01, SHA256 前缀 81b69de110591875…
+
+结论: 运行中的实例即最新 Release，未误开旧目录下的旧 EXE；磁盘存在旧/debug 副本但未被加载。
+
+4. 复现使用的数据
+----------------
+- 本地真实 production mirror（非 MOCK fixture，未指向 fixture-mirror）。
+- 复现过程只读取本地 mirror；未点击“立即同步”“探测生产 VPS”，未触发任何远端写入、
+  服务重启或凭据加载。
+- 取证截图见 GUI_EVIDENCE/。
+
