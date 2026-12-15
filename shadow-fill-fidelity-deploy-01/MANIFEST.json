@@ -6,8 +6,9 @@
   "repo_branch": "main",
   "repo_sync": "origin/main...main = behind 0 / ahead 34",
   "worktree_note": "178 porcelain (57 modified tracked + 121 untracked) pre-existing changes untouched this round. No git add/commit/push on the main repo.",
-  "evidence_commit": "688b9db6e7bfb34ed09ae9f641464be72e0c22e2",
-  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/688b9db6e7bfb34ed09ae9f641464be72e0c22e2/shadow-fill-fidelity-deploy-01/",
+  "evidence_commit": "2e61b5f4bc5c40ac2291e5f80f66528dbbc01a8e",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/2e61b5f4bc5c40ac2291e5f80f66528dbbc01a8e/shadow-fill-fidelity-deploy-01/",
+  "raw_base_note": "This docs commit 2e61b5f is a descendant of product commit 688b9db and contains every file (artifacts + docs). All listed artifact SHA256 values are unchanged; logs/screenshot/configs verified HTTP 200 at this base. The earlier product-only commit 688b9db does not contain REPORT.md/MANIFEST.json/SHA256SUMS and must not be used as the docs base.",
   "artifacts": {
     "linux_shadow_rc": {
       "build_host": "WSL2 Alpine native x86_64-unknown-linux-musl, cargo +stable build --release --locked --bin deep-prediction",

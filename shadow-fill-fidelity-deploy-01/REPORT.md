@@ -4,8 +4,9 @@
 - 结论：**Shadow 观察功能已部署上线，服务 active/running，未启用 Live，Kill Switch 仍 engaged。**
 - 真实成交后五时点观察：**尚待首笔真实 Filled 样本验证**（新 run 仍在 warmup，截止报告时 0 成交、0 观察记录，未伪造任何样本）。
 - 报告时间：2026-12-15T07:05:49+08:00
-- 证据产物 commit：`688b9db6e7bfb34ed09ae9f641464be72e0c22e2`
-- Raw 基准：`https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/688b9db6e7bfb34ed09ae9f641464be72e0c22e2/shadow-fill-fidelity-deploy-01/`
+- 证据 commit（产物 + 文档，单一基准）：`2e61b5f4bc5c40ac2291e5f80f66528dbbc01a8e`
+- Raw 基准：`https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/2e61b5f4bc5c40ac2291e5f80f66528dbbc01a8e/shadow-fill-fidelity-deploy-01/`
+- 说明：`2e61b5f` 是产物 commit `688b9db` 的后继提交，包含全部文件；产物 SHA256 未变。仅含产物的 `688b9db` 不含 REPORT/MANIFEST/SHA256SUMS，不能作为文档基准。
 
 标记约定：`[已实测]` 本轮在生产/构建机上实际读数或命令验证；`[未验证]` 本轮未能验证、需后续样本或另行批准。
 
