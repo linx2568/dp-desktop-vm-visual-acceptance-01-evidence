@@ -1,0 +1,229 @@
+{
+  "task": "DP-SHADOW-FILL-FIDELITY-ERRATA-01",
+  "based_on_run": "20261214-225644-48cd59c652e4",
+  "based_on_commit": "0bb3ee31187a5c608baecc1693d88345b06c17b2",
+  "note": "Supplementary audit only. Original A/B/C/D grades and ACCEPT-01 artifacts are preserved unchanged.",
+  "section_a": {
+    "definition": "A-Punctual: grade A with zero LATE post-T0 point. A-With-Late: grade A carrying one or more LATE points (>50 ms delay). A is NOT equivalent to every observation hitting its target on time.",
+    "A_total": 43,
+    "A_punctual": 30,
+    "A_with_late": 13,
+    "by_track": {
+      "250ms": {
+        "A_total": 22,
+        "A_punctual": 16,
+        "A_with_late": 6,
+        "late_points_sum": 6.0
+      },
+      "1000ms": {
+        "A_total": 21,
+        "A_punctual": 14,
+        "A_with_late": 7,
+        "late_points_sum": 8.0
+      }
+    },
+    "late_points_by_grade": {
+      "A": 14,
+      "B": 3,
+      "C": 1
+    },
+    "a_with_late_rows": [
+      {
+        "slug": "btc-updown-5m-1797293400",
+        "track": "250ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|CAPTURED|LATE",
+        "post_delays": [
+          8,
+          0,
+          1,
+          311
+        ],
+        "max_delay_ms": 311.0
+      },
+      {
+        "slug": "btc-updown-5m-1797295200",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 2,
+        "post_statuses": "CAPTURED|LATE|LATE|CAPTURED",
+        "post_delays": [
+          46,
+          85,
+          132,
+          10
+        ],
+        "max_delay_ms": 132.0
+      },
+      {
+        "slug": "btc-updown-5m-1797295500",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|LATE|CAPTURED",
+        "post_delays": [
+          2,
+          0,
+          289,
+          0
+        ],
+        "max_delay_ms": 289.0
+      },
+      {
+        "slug": "btc-updown-5m-1797299100",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|LATE|CAPTURED",
+        "post_delays": [
+          0,
+          1,
+          167,
+          4
+        ],
+        "max_delay_ms": 167.0
+      },
+      {
+        "slug": "btc-updown-5m-1797297000",
+        "track": "250ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|LATE|CAPTURED",
+        "post_delays": [
+          11,
+          0,
+          155,
+          0
+        ],
+        "max_delay_ms": 155.0
+      },
+      {
+        "slug": "btc-updown-5m-1797294900",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|LATE|CAPTURED",
+        "post_delays": [
+          2,
+          0,
+          176,
+          33
+        ],
+        "max_delay_ms": 176.0
+      },
+      {
+        "slug": "btc-updown-5m-1797309300",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|LATE|CAPTURED|CAPTURED",
+        "post_delays": [
+          8,
+          163,
+          0,
+          8
+        ],
+        "max_delay_ms": 163.0
+      },
+      {
+        "slug": "btc-updown-5m-1797314100",
+        "track": "250ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|LATE|CAPTURED|CAPTURED",
+        "post_delays": [
+          0,
+          152,
+          8,
+          0
+        ],
+        "max_delay_ms": 152.0
+      },
+      {
+        "slug": "btc-updown-5m-1797295500",
+        "track": "250ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "LATE|CAPTURED|CAPTURED|CAPTURED",
+        "post_delays": [
+          254,
+          0,
+          4,
+          0
+        ],
+        "max_delay_ms": 254.0
+      },
+      {
+        "slug": "btc-updown-5m-1797295200",
+        "track": "250ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "LATE|CAPTURED|CAPTURED|CAPTURED",
+        "post_delays": [
+          499,
+          46,
+          46,
+          4
+        ],
+        "max_delay_ms": 499.0
+      },
+      {
+        "slug": "btc-updown-5m-1797298800",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|LATE|CAPTURED",
+        "post_delays": [
+          35,
+          6,
+          395,
+          0
+        ],
+        "max_delay_ms": 395.0
+      },
+      {
+        "slug": "btc-updown-5m-1797302400",
+        "track": "250ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "CAPTURED|CAPTURED|CAPTURED|LATE",
+        "post_delays": [
+          0,
+          0,
+          3,
+          174
+        ],
+        "max_delay_ms": 174.0
+      },
+      {
+        "slug": "btc-updown-5m-1797314100",
+        "track": "1000ms",
+        "grade": "A",
+        "late_points": 1,
+        "post_statuses": "LATE|CAPTURED|CAPTURED|CAPTURED",
+        "post_delays": [
+          151,
+          6,
+          0,
+          0
+        ],
+        "max_delay_ms": 151.0
+      }
+    ]
+  },
+  "section_b": {
+    "filled_tracks": 54,
+    "entry_eq_worst": 54,
+    "entry_eq_best_ask": 54,
+    "entry_eq_level0": 54,
+    "entry_eq_t0_ask": 54,
+    "entry_eq_t0_vwap": 54,
+    "gross_recompute_ok": 54,
+    "recomputation_entry_ok": 54,
+    "fill_provable": 54,
+    "mismatch_count": 0,
+    "relation_rule": "Simulator walks ask levels ascending; crossing level's price is the FOK limit (entry). Entry = crossing (worst) level price; with one consumed level worst == best ask == level 0. Entry is NOT required to equal a later post-T0 observation ask.",
+    "mismatches": []
+  }
+}
