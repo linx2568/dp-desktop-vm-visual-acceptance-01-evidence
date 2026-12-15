@@ -1,0 +1,62 @@
+{
+  "run_id": "20261214-225644-48cd59c652e4",
+  "manifest_binary_sha256": "91ac0ee31a84e82354ab1a10293742977c8f8ffe33a0f7ad87f6114465782dcc",
+  "manifest_git_commit": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "trades": 27,
+  "filled_tracks": 54,
+  "tracks_250ms": 27,
+  "tracks_1000ms": 27,
+  "observation_total": 280,
+  "t0_valid": 54,
+  "complete_five_point_tracks": 54,
+  "partial_tracks": 0,
+  "generation_mismatch_points": 12,
+  "late_points": 18,
+  "stale_points": 7,
+  "captured_points": 187,
+  "missing_status_points": 0,
+  "pending_chains": 1,
+  "pending_tracks": 2,
+  "pending_t0_present": 2,
+  "classification": [
+    {
+      "grade": "A",
+      "count": 43
+    },
+    {
+      "grade": "B",
+      "count": 10
+    },
+    {
+      "grade": "C",
+      "count": 1
+    }
+  ],
+  "by_track": {
+    "250ms": [
+      {
+        "grade": "A",
+        "count": 22
+      },
+      {
+        "grade": "B",
+        "count": 5
+      }
+    ],
+    "1000ms": [
+      {
+        "grade": "A",
+        "count": 21
+      },
+      {
+        "grade": "B",
+        "count": 5
+      },
+      {
+        "grade": "C",
+        "count": 1
+      }
+    ]
+  },
+  "max_delay_ms": 789.0
+}

@@ -1,0 +1,3693 @@
+{
+  "schema_version": 1,
+  "saved_at_ms": 1797319500007,
+  "window_duration_ms": 300000,
+  "boundary_spots": {
+    "1797315000000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797314999534,
+      "source_ms": 1797314999534,
+      "value_e18": "44212345000000000000000"
+    },
+    "1797315300000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797315299956,
+      "source_ms": 1797315299956,
+      "value_e18": "44348400000000000000000"
+    },
+    "1797315600000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797315599806,
+      "source_ms": 1797315599806,
+      "value_e18": "44258050000000000000000"
+    },
+    "1797315900000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797315899169,
+      "source_ms": 1797315899169,
+      "value_e18": "44111250000000000000000"
+    },
+    "1797316200000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797316199947,
+      "source_ms": 1797316199947,
+      "value_e18": "44019420000000000000000"
+    },
+    "1797316500000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797316499020,
+      "source_ms": 1797316499020,
+      "value_e18": "44052280000000000000000"
+    },
+    "1797316800000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797316799545,
+      "source_ms": 1797316799545,
+      "value_e18": "43966355000000000000000"
+    },
+    "1797317100000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797317099375,
+      "source_ms": 1797317099375,
+      "value_e18": "43850000000000000000000"
+    },
+    "1797317400000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797317399928,
+      "source_ms": 1797317399928,
+      "value_e18": "43684155000000000000000"
+    },
+    "1797317700000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797317699503,
+      "source_ms": 1797317699503,
+      "value_e18": "43645900000000000000000"
+    },
+    "1797318000000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797317999910,
+      "source_ms": 1797317999910,
+      "value_e18": "43665150000000000000000"
+    },
+    "1797318300000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797318299779,
+      "source_ms": 1797318299779,
+      "value_e18": "43990145000000000000000"
+    },
+    "1797318600000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797318599626,
+      "source_ms": 1797318599626,
+      "value_e18": "44116600000000000000000"
+    },
+    "1797318900000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797318899770,
+      "source_ms": 1797318899770,
+      "value_e18": "44243660000000000000000"
+    },
+    "1797319200000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797319199643,
+      "source_ms": 1797319199643,
+      "value_e18": "44187570000000000000000"
+    },
+    "1797319500000": {
+      "topic": "crypto_prices_chainlink",
+      "recv_ms": 1797319499601,
+      "source_ms": 1797319499601,
+      "value_e18": "44199440000000000000000"
+    }
+  },
+  "recent_twap_ticks": [
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318900770,
+      "source_ms": 1797318900770,
+      "value_e18": "44235350372000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318901770,
+      "source_ms": 1797318901770,
+      "value_e18": "44234830576916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318902770,
+      "source_ms": 1797318902770,
+      "value_e18": "44234185326916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318903770,
+      "source_ms": 1797318903770,
+      "value_e18": "44233611579916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318904770,
+      "source_ms": 1797318904770,
+      "value_e18": "44233111696916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318905770,
+      "source_ms": 1797318905770,
+      "value_e18": "44232811001583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318906771,
+      "source_ms": 1797318906771,
+      "value_e18": "44232613470916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318907770,
+      "source_ms": 1797318907770,
+      "value_e18": "44232441034250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318908770,
+      "source_ms": 1797318908770,
+      "value_e18": "44232387867583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318909774,
+      "source_ms": 1797318909774,
+      "value_e18": "44232316918250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318910770,
+      "source_ms": 1797318910770,
+      "value_e18": "44232147919416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318911770,
+      "source_ms": 1797318911770,
+      "value_e18": "44231899586083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318912770,
+      "source_ms": 1797318912770,
+      "value_e18": "44231585419416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318913773,
+      "source_ms": 1797318913773,
+      "value_e18": "44231334669416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318914771,
+      "source_ms": 1797318914771,
+      "value_e18": "44231085319416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318915771,
+      "source_ms": 1797318915771,
+      "value_e18": "44230926652750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318916783,
+      "source_ms": 1797318916783,
+      "value_e18": "44230558690583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318917785,
+      "source_ms": 1797318917785,
+      "value_e18": "44230223855583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318918784,
+      "source_ms": 1797318918784,
+      "value_e18": "44229890023083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318919784,
+      "source_ms": 1797318919784,
+      "value_e18": "44229556468500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318920785,
+      "source_ms": 1797318920785,
+      "value_e18": "44229202346083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318921784,
+      "source_ms": 1797318921784,
+      "value_e18": "44228677124333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318922785,
+      "source_ms": 1797318922785,
+      "value_e18": "44228204625666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318923784,
+      "source_ms": 1797318923784,
+      "value_e18": "44227703964833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318924785,
+      "source_ms": 1797318924785,
+      "value_e18": "44227202663166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318925784,
+      "source_ms": 1797318925784,
+      "value_e18": "44226536628166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318926785,
+      "source_ms": 1797318926785,
+      "value_e18": "44225711589583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318927784,
+      "source_ms": 1797318927784,
+      "value_e18": "44224912389583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318928784,
+      "source_ms": 1797318928784,
+      "value_e18": "44224103366000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318929785,
+      "source_ms": 1797318929785,
+      "value_e18": "44223311313750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318930784,
+      "source_ms": 1797318930784,
+      "value_e18": "44222512113750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318931787,
+      "source_ms": 1797318931787,
+      "value_e18": "44221709713750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318932784,
+      "source_ms": 1797318932784,
+      "value_e18": "44220912729083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318933784,
+      "source_ms": 1797318933784,
+      "value_e18": "44220160062416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318934785,
+      "source_ms": 1797318934785,
+      "value_e18": "44219435212916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318935784,
+      "source_ms": 1797318935784,
+      "value_e18": "44218803844916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318936784,
+      "source_ms": 1797318936784,
+      "value_e18": "44218184145916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318937787,
+      "source_ms": 1797318937787,
+      "value_e18": "44217583850416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318938785,
+      "source_ms": 1797318938785,
+      "value_e18": "44216986547416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318939786,
+      "source_ms": 1797318939786,
+      "value_e18": "44216387342250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318940784,
+      "source_ms": 1797318940784,
+      "value_e18": "44215783864750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318941784,
+      "source_ms": 1797318941784,
+      "value_e18": "44215215510833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318942784,
+      "source_ms": 1797318942784,
+      "value_e18": "44214645171666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318943786,
+      "source_ms": 1797318943786,
+      "value_e18": "44214041508916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318944785,
+      "source_ms": 1797318944785,
+      "value_e18": "44213463032666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318945784,
+      "source_ms": 1797318945784,
+      "value_e18": "44212920831083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318946784,
+      "source_ms": 1797318946784,
+      "value_e18": "44212495675416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318947784,
+      "source_ms": 1797318947784,
+      "value_e18": "44212065095250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318948785,
+      "source_ms": 1797318948785,
+      "value_e18": "44211601664333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318949784,
+      "source_ms": 1797318949784,
+      "value_e18": "44210546332416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318950784,
+      "source_ms": 1797318950784,
+      "value_e18": "44209421742250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318951785,
+      "source_ms": 1797318951785,
+      "value_e18": "44208306634333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318952785,
+      "source_ms": 1797318952785,
+      "value_e18": "44207103801000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318953784,
+      "source_ms": 1797318953784,
+      "value_e18": "44205902170500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318954784,
+      "source_ms": 1797318954784,
+      "value_e18": "44204695831666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318955785,
+      "source_ms": 1797318955785,
+      "value_e18": "44203620590833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318956784,
+      "source_ms": 1797318956784,
+      "value_e18": "44202467495083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318957787,
+      "source_ms": 1797318957787,
+      "value_e18": "44201309797000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318958785,
+      "source_ms": 1797318958785,
+      "value_e18": "44200084501333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318959784,
+      "source_ms": 1797318959784,
+      "value_e18": "44198854232833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318960784,
+      "source_ms": 1797318960784,
+      "value_e18": "44197612232833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318961784,
+      "source_ms": 1797318961784,
+      "value_e18": "44196371902333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318962785,
+      "source_ms": 1797318962785,
+      "value_e18": "44195227140166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318963785,
+      "source_ms": 1797318963785,
+      "value_e18": "44193988223500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318964784,
+      "source_ms": 1797318964784,
+      "value_e18": "44192796879666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318965784,
+      "source_ms": 1797318965784,
+      "value_e18": "44191679629666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318966787,
+      "source_ms": 1797318966787,
+      "value_e18": "44190564130166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318967784,
+      "source_ms": 1797318967784,
+      "value_e18": "44189435072000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318968784,
+      "source_ms": 1797318968784,
+      "value_e18": "44188305983666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318969784,
+      "source_ms": 1797318969784,
+      "value_e18": "44187195140333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318970786,
+      "source_ms": 1797318970786,
+      "value_e18": "44186305781666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318971785,
+      "source_ms": 1797318971785,
+      "value_e18": "44185487794166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318972785,
+      "source_ms": 1797318972785,
+      "value_e18": "44184906985833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318973784,
+      "source_ms": 1797318973784,
+      "value_e18": "44184574901583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318974785,
+      "source_ms": 1797318974785,
+      "value_e18": "44184257822000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318975784,
+      "source_ms": 1797318975784,
+      "value_e18": "44183999740583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318976785,
+      "source_ms": 1797318976785,
+      "value_e18": "44183747292333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318977784,
+      "source_ms": 1797318977784,
+      "value_e18": "44183444262333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318978784,
+      "source_ms": 1797318978784,
+      "value_e18": "44183140929000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318979784,
+      "source_ms": 1797318979784,
+      "value_e18": "44182837595666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318980787,
+      "source_ms": 1797318980787,
+      "value_e18": "44182511647083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318981784,
+      "source_ms": 1797318981784,
+      "value_e18": "44182242374000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318982784,
+      "source_ms": 1797318982784,
+      "value_e18": "44182047290666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318983784,
+      "source_ms": 1797318983784,
+      "value_e18": "44181852874000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318984784,
+      "source_ms": 1797318984784,
+      "value_e18": "44181669540666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318985787,
+      "source_ms": 1797318985787,
+      "value_e18": "44181649778083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318986788,
+      "source_ms": 1797318986788,
+      "value_e18": "44181785130583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318987785,
+      "source_ms": 1797318987785,
+      "value_e18": "44181947318500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318988785,
+      "source_ms": 1797318988785,
+      "value_e18": "44182119234333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318989784,
+      "source_ms": 1797318989784,
+      "value_e18": "44182277326083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318990785,
+      "source_ms": 1797318990785,
+      "value_e18": "44182380938000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318991784,
+      "source_ms": 1797318991784,
+      "value_e18": "44182484168000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318992784,
+      "source_ms": 1797318992784,
+      "value_e18": "44182604251333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318993784,
+      "source_ms": 1797318993784,
+      "value_e18": "44182739168000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318994786,
+      "source_ms": 1797318994786,
+      "value_e18": "44182873869500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318995788,
+      "source_ms": 1797318995788,
+      "value_e18": "44182956653500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318996784,
+      "source_ms": 1797318996784,
+      "value_e18": "44182966281500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318997784,
+      "source_ms": 1797318997784,
+      "value_e18": "44182975948166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318998784,
+      "source_ms": 1797318998784,
+      "value_e18": "44182991698166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797318999785,
+      "source_ms": 1797318999785,
+      "value_e18": "44183001374500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319000786,
+      "source_ms": 1797319000786,
+      "value_e18": "44183011050833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319001784,
+      "source_ms": 1797319001784,
+      "value_e18": "44183020698166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319002784,
+      "source_ms": 1797319002784,
+      "value_e18": "44182933198166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319003784,
+      "source_ms": 1797319003784,
+      "value_e18": "44182845698166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319004784,
+      "source_ms": 1797319004784,
+      "value_e18": "44182625166000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319005784,
+      "source_ms": 1797319005784,
+      "value_e18": "44182404582666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319006785,
+      "source_ms": 1797319006785,
+      "value_e18": "44182107035416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319007784,
+      "source_ms": 1797319007784,
+      "value_e18": "44181771870916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319008784,
+      "source_ms": 1797319008784,
+      "value_e18": "44181371370916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319009784,
+      "source_ms": 1797319009784,
+      "value_e18": "44180952628916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319010785,
+      "source_ms": 1797319010785,
+      "value_e18": "44180446873666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319011785,
+      "source_ms": 1797319011785,
+      "value_e18": "44179927540333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319012784,
+      "source_ms": 1797319012784,
+      "value_e18": "44179454097583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319013784,
+      "source_ms": 1797319013784,
+      "value_e18": "44178916264250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319014785,
+      "source_ms": 1797319014785,
+      "value_e18": "44178383329333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319015784,
+      "source_ms": 1797319015784,
+      "value_e18": "44178095367583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319016785,
+      "source_ms": 1797319016785,
+      "value_e18": "44177886912666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319017785,
+      "source_ms": 1797319017785,
+      "value_e18": "44177678746000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319018786,
+      "source_ms": 1797319018786,
+      "value_e18": "44177568530666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319019785,
+      "source_ms": 1797319019785,
+      "value_e18": "44177448328166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319020784,
+      "source_ms": 1797319020784,
+      "value_e18": "44177289820166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319021785,
+      "source_ms": 1797319021785,
+      "value_e18": "44177131014666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319022784,
+      "source_ms": 1797319022784,
+      "value_e18": "44176992320166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319023784,
+      "source_ms": 1797319023784,
+      "value_e18": "44176880709583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319024784,
+      "source_ms": 1797319024784,
+      "value_e18": "44176911756666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319025784,
+      "source_ms": 1797319025784,
+      "value_e18": "44176818006666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319026785,
+      "source_ms": 1797319026785,
+      "value_e18": "44176718740833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319027785,
+      "source_ms": 1797319027785,
+      "value_e18": "44176615407500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319028784,
+      "source_ms": 1797319028784,
+      "value_e18": "44176571951000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319029785,
+      "source_ms": 1797319029785,
+      "value_e18": "44176638560166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319030787,
+      "source_ms": 1797319030787,
+      "value_e18": "44176765647166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319031784,
+      "source_ms": 1797319031784,
+      "value_e18": "44176892100000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319032784,
+      "source_ms": 1797319032784,
+      "value_e18": "44176916535833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319033784,
+      "source_ms": 1797319033784,
+      "value_e18": "44176858368416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319034786,
+      "source_ms": 1797319034786,
+      "value_e18": "44176785138916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319035787,
+      "source_ms": 1797319035787,
+      "value_e18": "44176742125500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319036788,
+      "source_ms": 1797319036788,
+      "value_e18": "44176736937666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319037784,
+      "source_ms": 1797319037784,
+      "value_e18": "44176911237666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319038788,
+      "source_ms": 1797319038788,
+      "value_e18": "44177092794333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319039789,
+      "source_ms": 1797319039789,
+      "value_e18": "44177342310250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319040789,
+      "source_ms": 1797319040789,
+      "value_e18": "44177734810250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319041789,
+      "source_ms": 1797319041789,
+      "value_e18": "44178070393583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319042789,
+      "source_ms": 1797319042789,
+      "value_e18": "44178349890250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319043789,
+      "source_ms": 1797319043789,
+      "value_e18": "44178628668166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319044789,
+      "source_ms": 1797319044789,
+      "value_e18": "44178896443166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319045789,
+      "source_ms": 1797319045789,
+      "value_e18": "44179170943166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319046790,
+      "source_ms": 1797319046790,
+      "value_e18": "44179445641000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319047789,
+      "source_ms": 1797319047789,
+      "value_e18": "44179735850500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319048789,
+      "source_ms": 1797319048789,
+      "value_e18": "44180102568500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319049791,
+      "source_ms": 1797319049791,
+      "value_e18": "44180489831833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319050789,
+      "source_ms": 1797319050789,
+      "value_e18": "44180921467500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319051789,
+      "source_ms": 1797319051789,
+      "value_e18": "44181477883750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319052790,
+      "source_ms": 1797319052790,
+      "value_e18": "44182097664000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319053789,
+      "source_ms": 1797319053789,
+      "value_e18": "44182701337500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319054790,
+      "source_ms": 1797319054790,
+      "value_e18": "44183278518166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319055789,
+      "source_ms": 1797319055789,
+      "value_e18": "44183959980416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319056790,
+      "source_ms": 1797319056790,
+      "value_e18": "44184703806833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319057789,
+      "source_ms": 1797319057789,
+      "value_e18": "44185449363416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319058789,
+      "source_ms": 1797319058789,
+      "value_e18": "44186444310500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319059789,
+      "source_ms": 1797319059789,
+      "value_e18": "44187124643833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319060790,
+      "source_ms": 1797319060790,
+      "value_e18": "44187813582083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319061789,
+      "source_ms": 1797319061789,
+      "value_e18": "44188493720916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319062789,
+      "source_ms": 1797319062789,
+      "value_e18": "44189271220916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319063789,
+      "source_ms": 1797319063789,
+      "value_e18": "44189978591750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319064791,
+      "source_ms": 1797319064791,
+      "value_e18": "44190736771750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319065791,
+      "source_ms": 1797319065791,
+      "value_e18": "44191451058416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319066790,
+      "source_ms": 1797319066790,
+      "value_e18": "44192240875916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319067792,
+      "source_ms": 1797319067792,
+      "value_e18": "44193050260416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319068789,
+      "source_ms": 1797319068789,
+      "value_e18": "44193850985750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319069789,
+      "source_ms": 1797319069789,
+      "value_e18": "44194664751583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319070789,
+      "source_ms": 1797319070789,
+      "value_e18": "44195501474583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319071789,
+      "source_ms": 1797319071789,
+      "value_e18": "44196348891250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319072789,
+      "source_ms": 1797319072789,
+      "value_e18": "44197009627500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319073789,
+      "source_ms": 1797319073789,
+      "value_e18": "44197751045000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319074794,
+      "source_ms": 1797319074794,
+      "value_e18": "44198494266250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319075799,
+      "source_ms": 1797319075799,
+      "value_e18": "44198991238750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319076933,
+      "source_ms": 1797319076933,
+      "value_e18": "44199723235750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319077935,
+      "source_ms": 1797319077935,
+      "value_e18": "44200404293750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319078935,
+      "source_ms": 1797319078935,
+      "value_e18": "44201176155416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319079934,
+      "source_ms": 1797319079934,
+      "value_e18": "44202256191083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319080937,
+      "source_ms": 1797319080937,
+      "value_e18": "44203394011000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319081934,
+      "source_ms": 1797319081934,
+      "value_e18": "44204435460583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319082934,
+      "source_ms": 1797319082934,
+      "value_e18": "44205474293916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319083935,
+      "source_ms": 1797319083935,
+      "value_e18": "44206485526416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319084935,
+      "source_ms": 1797319084935,
+      "value_e18": "44207334693083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319085952,
+      "source_ms": 1797319085952,
+      "value_e18": "44208198295583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319086963,
+      "source_ms": 1797319086963,
+      "value_e18": "44209158644750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319087965,
+      "source_ms": 1797319087965,
+      "value_e18": "44210103114750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319089156,
+      "source_ms": 1797319089156,
+      "value_e18": "44211211844750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319090156,
+      "source_ms": 1797319090156,
+      "value_e18": "44212086290416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319091156,
+      "source_ms": 1797319091156,
+      "value_e18": "44212803540416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319092156,
+      "source_ms": 1797319092156,
+      "value_e18": "44213501540416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319093157,
+      "source_ms": 1797319093157,
+      "value_e18": "44214102891166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319094156,
+      "source_ms": 1797319094156,
+      "value_e18": "44214623037166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319095156,
+      "source_ms": 1797319095156,
+      "value_e18": "44215132603833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319096157,
+      "source_ms": 1797319096157,
+      "value_e18": "44215600154250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319097156,
+      "source_ms": 1797319097156,
+      "value_e18": "44215902322083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319098156,
+      "source_ms": 1797319098156,
+      "value_e18": "44216131485416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319099156,
+      "source_ms": 1797319099156,
+      "value_e18": "44216318961416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319100156,
+      "source_ms": 1797319100156,
+      "value_e18": "44216463739666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319101159,
+      "source_ms": 1797319101159,
+      "value_e18": "44216593875083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319102159,
+      "source_ms": 1797319102159,
+      "value_e18": "44216780292583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319103157,
+      "source_ms": 1797319103157,
+      "value_e18": "44217164439416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319104156,
+      "source_ms": 1797319104156,
+      "value_e18": "44217569617166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319105157,
+      "source_ms": 1797319105157,
+      "value_e18": "44217974962083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319106157,
+      "source_ms": 1797319106157,
+      "value_e18": "44218378795416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319107156,
+      "source_ms": 1797319107156,
+      "value_e18": "44218959141916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319108156,
+      "source_ms": 1797319108156,
+      "value_e18": "44219527938750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319109156,
+      "source_ms": 1797319109156,
+      "value_e18": "44220065158750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319110159,
+      "source_ms": 1797319110159,
+      "value_e18": "44220660522833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319111156,
+      "source_ms": 1797319111156,
+      "value_e18": "44221204967666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319112156,
+      "source_ms": 1797319112156,
+      "value_e18": "44221643624500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319113156,
+      "source_ms": 1797319113156,
+      "value_e18": "44221938457833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319114159,
+      "source_ms": 1797319114159,
+      "value_e18": "44222164132833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319115156,
+      "source_ms": 1797319115156,
+      "value_e18": "44222365161416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319116158,
+      "source_ms": 1797319116158,
+      "value_e18": "44222481059416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319117159,
+      "source_ms": 1797319117159,
+      "value_e18": "44222639686500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319118156,
+      "source_ms": 1797319118156,
+      "value_e18": "44222651324250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319119156,
+      "source_ms": 1797319119156,
+      "value_e18": "44222615008916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319120157,
+      "source_ms": 1797319120157,
+      "value_e18": "44222723206583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319121157,
+      "source_ms": 1797319121157,
+      "value_e18": "44222836778666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319122157,
+      "source_ms": 1797319122157,
+      "value_e18": "44222947945333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319123156,
+      "source_ms": 1797319123156,
+      "value_e18": "44222878642000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319124157,
+      "source_ms": 1797319124157,
+      "value_e18": "44222862159000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319125157,
+      "source_ms": 1797319125157,
+      "value_e18": "44222872199833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319126158,
+      "source_ms": 1797319126158,
+      "value_e18": "44222795039416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319127156,
+      "source_ms": 1797319127156,
+      "value_e18": "44222725948750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319128156,
+      "source_ms": 1797319128156,
+      "value_e18": "44222694625416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319129159,
+      "source_ms": 1797319129159,
+      "value_e18": "44222707330083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319130160,
+      "source_ms": 1797319130160,
+      "value_e18": "44222744278416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319131156,
+      "source_ms": 1797319131156,
+      "value_e18": "44222821861750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319132156,
+      "source_ms": 1797319132156,
+      "value_e18": "44222970490750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319133156,
+      "source_ms": 1797319133156,
+      "value_e18": "44223230387833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319134156,
+      "source_ms": 1797319134156,
+      "value_e18": "44223436137833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319135158,
+      "source_ms": 1797319135158,
+      "value_e18": "44223565685666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319136157,
+      "source_ms": 1797319136157,
+      "value_e18": "44223651654166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319137156,
+      "source_ms": 1797319137156,
+      "value_e18": "44223632432000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319138156,
+      "source_ms": 1797319138156,
+      "value_e18": "44223561021666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319139157,
+      "source_ms": 1797319139157,
+      "value_e18": "44223377080833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319140156,
+      "source_ms": 1797319140156,
+      "value_e18": "44222992521333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319141156,
+      "source_ms": 1797319141156,
+      "value_e18": "44222618111500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319142637,
+      "source_ms": 1797319142637,
+      "value_e18": "44222203894666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319143638,
+      "source_ms": 1797319143638,
+      "value_e18": "44222115556416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319144638,
+      "source_ms": 1797319144638,
+      "value_e18": "44221918223083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319145639,
+      "source_ms": 1797319145639,
+      "value_e18": "44221641279750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319146638,
+      "source_ms": 1797319146638,
+      "value_e18": "44221296289750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319147641,
+      "source_ms": 1797319147641,
+      "value_e18": "44220918493083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319148638,
+      "source_ms": 1797319148638,
+      "value_e18": "44220408205916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319149638,
+      "source_ms": 1797319149638,
+      "value_e18": "44219814367250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319150639,
+      "source_ms": 1797319150639,
+      "value_e18": "44219094051500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319151638,
+      "source_ms": 1797319151638,
+      "value_e18": "44218405778250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319152643,
+      "source_ms": 1797319152643,
+      "value_e18": "44217784144000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319153646,
+      "source_ms": 1797319153646,
+      "value_e18": "44217211976250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319154643,
+      "source_ms": 1797319154643,
+      "value_e18": "44216725107916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319155643,
+      "source_ms": 1797319155643,
+      "value_e18": "44216248259666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319156646,
+      "source_ms": 1797319156646,
+      "value_e18": "44215848356833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319157644,
+      "source_ms": 1797319157644,
+      "value_e18": "44215503060500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319158644,
+      "source_ms": 1797319158644,
+      "value_e18": "44215166737833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319159643,
+      "source_ms": 1797319159643,
+      "value_e18": "44214827092666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319160644,
+      "source_ms": 1797319160644,
+      "value_e18": "44214475908500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319161643,
+      "source_ms": 1797319161643,
+      "value_e18": "44214020198000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319162647,
+      "source_ms": 1797319162647,
+      "value_e18": "44213452796000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319163644,
+      "source_ms": 1797319163644,
+      "value_e18": "44212788699333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319164643,
+      "source_ms": 1797319164643,
+      "value_e18": "44212112709333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319165644,
+      "source_ms": 1797319165644,
+      "value_e18": "44211435366000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319166644,
+      "source_ms": 1797319166644,
+      "value_e18": "44210493427000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319167643,
+      "source_ms": 1797319167643,
+      "value_e18": "44209426998250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319168644,
+      "source_ms": 1797319168644,
+      "value_e18": "44208323342333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319169644,
+      "source_ms": 1797319169644,
+      "value_e18": "44207181444333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319170643,
+      "source_ms": 1797319170643,
+      "value_e18": "44206010628250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319171643,
+      "source_ms": 1797319171643,
+      "value_e18": "44204839628250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319172643,
+      "source_ms": 1797319172643,
+      "value_e18": "44203714162750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319173644,
+      "source_ms": 1797319173644,
+      "value_e18": "44202817728500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319174643,
+      "source_ms": 1797319174643,
+      "value_e18": "44202079502916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319175643,
+      "source_ms": 1797319175643,
+      "value_e18": "44201356964916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319176647,
+      "source_ms": 1797319176647,
+      "value_e18": "44200614827916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319177644,
+      "source_ms": 1797319177644,
+      "value_e18": "44199856502500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319178643,
+      "source_ms": 1797319178643,
+      "value_e18": "44199081510500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319179644,
+      "source_ms": 1797319179644,
+      "value_e18": "44198318219500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319180647,
+      "source_ms": 1797319180647,
+      "value_e18": "44197578301666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319181644,
+      "source_ms": 1797319181644,
+      "value_e18": "44196842555000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319182643,
+      "source_ms": 1797319182643,
+      "value_e18": "44196157533500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319183643,
+      "source_ms": 1797319183643,
+      "value_e18": "44195530614500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319184644,
+      "source_ms": 1797319184644,
+      "value_e18": "44194867439166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319185644,
+      "source_ms": 1797319185644,
+      "value_e18": "44194482119500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319186644,
+      "source_ms": 1797319186644,
+      "value_e18": "44194323369500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319187643,
+      "source_ms": 1797319187643,
+      "value_e18": "44194187245333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319188643,
+      "source_ms": 1797319188643,
+      "value_e18": "44194060162000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319189643,
+      "source_ms": 1797319189643,
+      "value_e18": "44193923925333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319190644,
+      "source_ms": 1797319190644,
+      "value_e18": "44193787122000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319191644,
+      "source_ms": 1797319191644,
+      "value_e18": "44193607122000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319192643,
+      "source_ms": 1797319192643,
+      "value_e18": "44193324977333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319193644,
+      "source_ms": 1797319193644,
+      "value_e18": "44193029808000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319194644,
+      "source_ms": 1797319194644,
+      "value_e18": "44192797482666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319195644,
+      "source_ms": 1797319195644,
+      "value_e18": "44192538482666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319196643,
+      "source_ms": 1797319196643,
+      "value_e18": "44192290314416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319197643,
+      "source_ms": 1797319197643,
+      "value_e18": "44192064397750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319198644,
+      "source_ms": 1797319198644,
+      "value_e18": "44191826055166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319199643,
+      "source_ms": 1797319199643,
+      "value_e18": "44191551829666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319200643,
+      "source_ms": 1797319200643,
+      "value_e18": "44191277329666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319201643,
+      "source_ms": 1797319201643,
+      "value_e18": "44190992196833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319203104,
+      "source_ms": 1797319203104,
+      "value_e18": "44190465906250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319204106,
+      "source_ms": 1797319204106,
+      "value_e18": "44189960763750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319205106,
+      "source_ms": 1797319205106,
+      "value_e18": "44189183558416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319206106,
+      "source_ms": 1797319206106,
+      "value_e18": "44188325225083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319207105,
+      "source_ms": 1797319207105,
+      "value_e18": "44187467750083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319208105,
+      "source_ms": 1797319208105,
+      "value_e18": "44186695213416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319209107,
+      "source_ms": 1797319209107,
+      "value_e18": "44186021803333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319210105,
+      "source_ms": 1797319210105,
+      "value_e18": "44185425325916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319211105,
+      "source_ms": 1797319211105,
+      "value_e18": "44184816992583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319212106,
+      "source_ms": 1797319212106,
+      "value_e18": "44184176785916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319213217,
+      "source_ms": 1797319213217,
+      "value_e18": "44183596168916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319214218,
+      "source_ms": 1797319214218,
+      "value_e18": "44183069416500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319215221,
+      "source_ms": 1797319215221,
+      "value_e18": "44182523951666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319216218,
+      "source_ms": 1797319216218,
+      "value_e18": "44181808534666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319217218,
+      "source_ms": 1797319217218,
+      "value_e18": "44181098067333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319218219,
+      "source_ms": 1797319218219,
+      "value_e18": "44180393530166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319219221,
+      "source_ms": 1797319219221,
+      "value_e18": "44179748576166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319220218,
+      "source_ms": 1797319220218,
+      "value_e18": "44179106840500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319221219,
+      "source_ms": 1797319221219,
+      "value_e18": "44178527351083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319222218,
+      "source_ms": 1797319222218,
+      "value_e18": "44178010860166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319223219,
+      "source_ms": 1797319223219,
+      "value_e18": "44177445462000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319224218,
+      "source_ms": 1797319224218,
+      "value_e18": "44176941716250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319225222,
+      "source_ms": 1797319225222,
+      "value_e18": "44176377802916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319226220,
+      "source_ms": 1797319226220,
+      "value_e18": "44175899825583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319227219,
+      "source_ms": 1797319227219,
+      "value_e18": "44175492899583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319228218,
+      "source_ms": 1797319228218,
+      "value_e18": "44175084308583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319229218,
+      "source_ms": 1797319229218,
+      "value_e18": "44174627308583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319230218,
+      "source_ms": 1797319230218,
+      "value_e18": "44174021308583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319231219,
+      "source_ms": 1797319231219,
+      "value_e18": "44173383337916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319232218,
+      "source_ms": 1797319232218,
+      "value_e18": "44172746641916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319233220,
+      "source_ms": 1797319233220,
+      "value_e18": "44171833976000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319234219,
+      "source_ms": 1797319234219,
+      "value_e18": "44170786041250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319235218,
+      "source_ms": 1797319235218,
+      "value_e18": "44169643007750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319236219,
+      "source_ms": 1797319236219,
+      "value_e18": "44168491941166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319237218,
+      "source_ms": 1797319237218,
+      "value_e18": "44167356688083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319238221,
+      "source_ms": 1797319238221,
+      "value_e18": "44165816869416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319239218,
+      "source_ms": 1797319239218,
+      "value_e18": "44164334084416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319240218,
+      "source_ms": 1797319240218,
+      "value_e18": "44162684667750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319241219,
+      "source_ms": 1797319241219,
+      "value_e18": "44161086738083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319242219,
+      "source_ms": 1797319242219,
+      "value_e18": "44159522138083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319243218,
+      "source_ms": 1797319243218,
+      "value_e18": "44157957795250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319244279,
+      "source_ms": 1797319244279,
+      "value_e18": "44156376094333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319245280,
+      "source_ms": 1797319245280,
+      "value_e18": "44154773292166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319246280,
+      "source_ms": 1797319246280,
+      "value_e18": "44152974830500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319247280,
+      "source_ms": 1797319247280,
+      "value_e18": "44151110952166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319248281,
+      "source_ms": 1797319248281,
+      "value_e18": "44149217316833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319249281,
+      "source_ms": 1797319249281,
+      "value_e18": "44147295649333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319250281,
+      "source_ms": 1797319250281,
+      "value_e18": "44145409232666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319251281,
+      "source_ms": 1797319251281,
+      "value_e18": "44143564919333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319252280,
+      "source_ms": 1797319252280,
+      "value_e18": "44141855597833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319253280,
+      "source_ms": 1797319253280,
+      "value_e18": "44140193422500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319254280,
+      "source_ms": 1797319254280,
+      "value_e18": "44138543589166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319255280,
+      "source_ms": 1797319255280,
+      "value_e18": "44136830139833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319256280,
+      "source_ms": 1797319256280,
+      "value_e18": "44135135075500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319257280,
+      "source_ms": 1797319257280,
+      "value_e18": "44133365159666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319258282,
+      "source_ms": 1797319258282,
+      "value_e18": "44131583520166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319259281,
+      "source_ms": 1797319259281,
+      "value_e18": "44129848045000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319260371,
+      "source_ms": 1797319260371,
+      "value_e18": "44127963798333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319261371,
+      "source_ms": 1797319261371,
+      "value_e18": "44126235131666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319262371,
+      "source_ms": 1797319262371,
+      "value_e18": "44124509301000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319263371,
+      "source_ms": 1797319263371,
+      "value_e18": "44122905517666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319264371,
+      "source_ms": 1797319264371,
+      "value_e18": "44121448209333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319265372,
+      "source_ms": 1797319265372,
+      "value_e18": "44120321524333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319266371,
+      "source_ms": 1797319266371,
+      "value_e18": "44119287559333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319267372,
+      "source_ms": 1797319267372,
+      "value_e18": "44118246026916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319268371,
+      "source_ms": 1797319268371,
+      "value_e18": "44117160859500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319269371,
+      "source_ms": 1797319269371,
+      "value_e18": "44116035659500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319270372,
+      "source_ms": 1797319270372,
+      "value_e18": "44114918948166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319271371,
+      "source_ms": 1797319271371,
+      "value_e18": "44114026914416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319272372,
+      "source_ms": 1797319272372,
+      "value_e18": "44113159388083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319273371,
+      "source_ms": 1797319273371,
+      "value_e18": "44112152562583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319274371,
+      "source_ms": 1797319274371,
+      "value_e18": "44111144729250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319275372,
+      "source_ms": 1797319275372,
+      "value_e18": "44110161759416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319276371,
+      "source_ms": 1797319276371,
+      "value_e18": "44109326095916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319277371,
+      "source_ms": 1797319277371,
+      "value_e18": "44108344595916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319278372,
+      "source_ms": 1797319278372,
+      "value_e18": "44107352908916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319279372,
+      "source_ms": 1797319279372,
+      "value_e18": "44106311242250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319280371,
+      "source_ms": 1797319280371,
+      "value_e18": "44105213107250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319281372,
+      "source_ms": 1797319281372,
+      "value_e18": "44104135614166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319282372,
+      "source_ms": 1797319282372,
+      "value_e18": "44103137034333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319283371,
+      "source_ms": 1797319283371,
+      "value_e18": "44102185142416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319284372,
+      "source_ms": 1797319284372,
+      "value_e18": "44101193318250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319285372,
+      "source_ms": 1797319285372,
+      "value_e18": "44100399651583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319286371,
+      "source_ms": 1797319286371,
+      "value_e18": "44099634334333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319287371,
+      "source_ms": 1797319287371,
+      "value_e18": "44098869171000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319288371,
+      "source_ms": 1797319288371,
+      "value_e18": "44098112098333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319289371,
+      "source_ms": 1797319289371,
+      "value_e18": "44097418478666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319290374,
+      "source_ms": 1797319290374,
+      "value_e18": "44096849734250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319291372,
+      "source_ms": 1797319291372,
+      "value_e18": "44096467167583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319292371,
+      "source_ms": 1797319292371,
+      "value_e18": "44096113032583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319293372,
+      "source_ms": 1797319293372,
+      "value_e18": "44096020023000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319294372,
+      "source_ms": 1797319294372,
+      "value_e18": "44095883994166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319295371,
+      "source_ms": 1797319295371,
+      "value_e18": "44095765929166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319296372,
+      "source_ms": 1797319296372,
+      "value_e18": "44095638134833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319297372,
+      "source_ms": 1797319297372,
+      "value_e18": "44095632567000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319298371,
+      "source_ms": 1797319298371,
+      "value_e18": "44095992953250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319299372,
+      "source_ms": 1797319299372,
+      "value_e18": "44096363085833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319300371,
+      "source_ms": 1797319300371,
+      "value_e18": "44096868117083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319301371,
+      "source_ms": 1797319301371,
+      "value_e18": "44097232755083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319302372,
+      "source_ms": 1797319302372,
+      "value_e18": "44097622603166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319303371,
+      "source_ms": 1797319303371,
+      "value_e18": "44098055254166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319304372,
+      "source_ms": 1797319304372,
+      "value_e18": "44098472170666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319305376,
+      "source_ms": 1797319305376,
+      "value_e18": "44098891728666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319306372,
+      "source_ms": 1797319306372,
+      "value_e18": "44099357291666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319307372,
+      "source_ms": 1797319307372,
+      "value_e18": "44099899936000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319308372,
+      "source_ms": 1797319308372,
+      "value_e18": "44100466128333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319309373,
+      "source_ms": 1797319309373,
+      "value_e18": "44101067029916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319310371,
+      "source_ms": 1797319310371,
+      "value_e18": "44101635749250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319311372,
+      "source_ms": 1797319311372,
+      "value_e18": "44102188233000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319312371,
+      "source_ms": 1797319312371,
+      "value_e18": "44102628052166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319313375,
+      "source_ms": 1797319313375,
+      "value_e18": "44103079350166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319314373,
+      "source_ms": 1797319314373,
+      "value_e18": "44103537948666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319315371,
+      "source_ms": 1797319315371,
+      "value_e18": "44104011167000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319316372,
+      "source_ms": 1797319316372,
+      "value_e18": "44104491021166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319317372,
+      "source_ms": 1797319317372,
+      "value_e18": "44104926854500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319318372,
+      "source_ms": 1797319318372,
+      "value_e18": "44105360362833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319319371,
+      "source_ms": 1797319319371,
+      "value_e18": "44105732740083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319320371,
+      "source_ms": 1797319320371,
+      "value_e18": "44106105490083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319321372,
+      "source_ms": 1797319321372,
+      "value_e18": "44106478612666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319322371,
+      "source_ms": 1797319322371,
+      "value_e18": "44106850823416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319323371,
+      "source_ms": 1797319323371,
+      "value_e18": "44107120156750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319324371,
+      "source_ms": 1797319324371,
+      "value_e18": "44107426740083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319325427,
+      "source_ms": 1797319325427,
+      "value_e18": "44107514740083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319326429,
+      "source_ms": 1797319326429,
+      "value_e18": "44107521033416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319327429,
+      "source_ms": 1797319327429,
+      "value_e18": "44107377700083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319328428,
+      "source_ms": 1797319328428,
+      "value_e18": "44107234510083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319329429,
+      "source_ms": 1797319329429,
+      "value_e18": "44107090666083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319330428,
+      "source_ms": 1797319330428,
+      "value_e18": "44106986625416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319331428,
+      "source_ms": 1797319331428,
+      "value_e18": "44106665866166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319332428,
+      "source_ms": 1797319332428,
+      "value_e18": "44106167210166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319333428,
+      "source_ms": 1797319333428,
+      "value_e18": "44105730543500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319334428,
+      "source_ms": 1797319334428,
+      "value_e18": "44105293876833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319335428,
+      "source_ms": 1797319335428,
+      "value_e18": "44104857210166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319336428,
+      "source_ms": 1797319336428,
+      "value_e18": "44104428808500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319337428,
+      "source_ms": 1797319337428,
+      "value_e18": "44104137141833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319338429,
+      "source_ms": 1797319338429,
+      "value_e18": "44104076748166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319339428,
+      "source_ms": 1797319339428,
+      "value_e18": "44103992190000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319340428,
+      "source_ms": 1797319340428,
+      "value_e18": "44103959767583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319341431,
+      "source_ms": 1797319341431,
+      "value_e18": "44103898255166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319342429,
+      "source_ms": 1797319342429,
+      "value_e18": "44103729177333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319343429,
+      "source_ms": 1797319343429,
+      "value_e18": "44103559644666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319344428,
+      "source_ms": 1797319344428,
+      "value_e18": "44103384284000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319345428,
+      "source_ms": 1797319345428,
+      "value_e18": "44103080786666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319346428,
+      "source_ms": 1797319346428,
+      "value_e18": "44102748165333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319347429,
+      "source_ms": 1797319347429,
+      "value_e18": "44102442732166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319348428,
+      "source_ms": 1797319348428,
+      "value_e18": "44102138536666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319349429,
+      "source_ms": 1797319349429,
+      "value_e18": "44101855347833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319350429,
+      "source_ms": 1797319350429,
+      "value_e18": "44101582282416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319351430,
+      "source_ms": 1797319351430,
+      "value_e18": "44101160194083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319352428,
+      "source_ms": 1797319352428,
+      "value_e18": "44100828362000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319353429,
+      "source_ms": 1797319353429,
+      "value_e18": "44100400870750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319354429,
+      "source_ms": 1797319354429,
+      "value_e18": "44099860848750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319355428,
+      "source_ms": 1797319355428,
+      "value_e18": "44099325486500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319356428,
+      "source_ms": 1797319356428,
+      "value_e18": "44098792309166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319357428,
+      "source_ms": 1797319357428,
+      "value_e18": "44098101192500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319358428,
+      "source_ms": 1797319358428,
+      "value_e18": "44097379109166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319359429,
+      "source_ms": 1797319359429,
+      "value_e18": "44096685285250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319360429,
+      "source_ms": 1797319360429,
+      "value_e18": "44095996917250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319361428,
+      "source_ms": 1797319361428,
+      "value_e18": "44095415883750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319362428,
+      "source_ms": 1797319362428,
+      "value_e18": "44094817179750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319363429,
+      "source_ms": 1797319363429,
+      "value_e18": "44094153933833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319364429,
+      "source_ms": 1797319364429,
+      "value_e18": "44093498017166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319365429,
+      "source_ms": 1797319365429,
+      "value_e18": "44092840121833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319366428,
+      "source_ms": 1797319366428,
+      "value_e18": "44092177313333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319367428,
+      "source_ms": 1797319367428,
+      "value_e18": "44091367550666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319368429,
+      "source_ms": 1797319368429,
+      "value_e18": "44090549296666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319369428,
+      "source_ms": 1797319369428,
+      "value_e18": "44089725454666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319370428,
+      "source_ms": 1797319370428,
+      "value_e18": "44088916954666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319371428,
+      "source_ms": 1797319371428,
+      "value_e18": "44088113608666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319372428,
+      "source_ms": 1797319372428,
+      "value_e18": "44087462275333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319373431,
+      "source_ms": 1797319373431,
+      "value_e18": "44086788175750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319374428,
+      "source_ms": 1797319374428,
+      "value_e18": "44086084113833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319375428,
+      "source_ms": 1797319375428,
+      "value_e18": "44085536197166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319376429,
+      "source_ms": 1797319376429,
+      "value_e18": "44084989810916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319377429,
+      "source_ms": 1797319377429,
+      "value_e18": "44084463477583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319378428,
+      "source_ms": 1797319378428,
+      "value_e18": "44083923106583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319379428,
+      "source_ms": 1797319379428,
+      "value_e18": "44083346356583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319380428,
+      "source_ms": 1797319380428,
+      "value_e18": "44082715439916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319381429,
+      "source_ms": 1797319381429,
+      "value_e18": "44082083892333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319382429,
+      "source_ms": 1797319382429,
+      "value_e18": "44081427392333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319383429,
+      "source_ms": 1797319383429,
+      "value_e18": "44080750148500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319384428,
+      "source_ms": 1797319384428,
+      "value_e18": "44080049642500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319385428,
+      "source_ms": 1797319385428,
+      "value_e18": "44079532385833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319386428,
+      "source_ms": 1797319386428,
+      "value_e18": "44079091719166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319387428,
+      "source_ms": 1797319387428,
+      "value_e18": "44078794242500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319388428,
+      "source_ms": 1797319388428,
+      "value_e18": "44078492575833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319389429,
+      "source_ms": 1797319389429,
+      "value_e18": "44078190607500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319390428,
+      "source_ms": 1797319390428,
+      "value_e18": "44077834297500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319391429,
+      "source_ms": 1797319391429,
+      "value_e18": "44077462407500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319392428,
+      "source_ms": 1797319392428,
+      "value_e18": "44077147639250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319393428,
+      "source_ms": 1797319393428,
+      "value_e18": "44076827639250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319394428,
+      "source_ms": 1797319394428,
+      "value_e18": "44076497389250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319395428,
+      "source_ms": 1797319395428,
+      "value_e18": "44076167139250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319396432,
+      "source_ms": 1797319396432,
+      "value_e18": "44075835568250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319397428,
+      "source_ms": 1797319397428,
+      "value_e18": "44075506639250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319398429,
+      "source_ms": 1797319398429,
+      "value_e18": "44074954754583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319399429,
+      "source_ms": 1797319399429,
+      "value_e18": "44074474254583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319400428,
+      "source_ms": 1797319400428,
+      "value_e18": "44073994235083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319401428,
+      "source_ms": 1797319401428,
+      "value_e18": "44073600318416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319402428,
+      "source_ms": 1797319402428,
+      "value_e18": "44073290519250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319403428,
+      "source_ms": 1797319403428,
+      "value_e18": "44072981852583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319404429,
+      "source_ms": 1797319404429,
+      "value_e18": "44072668782916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319405428,
+      "source_ms": 1797319405428,
+      "value_e18": "44072345356666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319406429,
+      "source_ms": 1797319406429,
+      "value_e18": "44072036353250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319407428,
+      "source_ms": 1797319407428,
+      "value_e18": "44071699940000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319408428,
+      "source_ms": 1797319408428,
+      "value_e18": "44071462940000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319409428,
+      "source_ms": 1797319409428,
+      "value_e18": "44071248856666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319410429,
+      "source_ms": 1797319410429,
+      "value_e18": "44071037659916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319411518,
+      "source_ms": 1797319411518,
+      "value_e18": "44071065599916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319412520,
+      "source_ms": 1797319412520,
+      "value_e18": "44071003901916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319413519,
+      "source_ms": 1797319413519,
+      "value_e18": "44070963646416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319414519,
+      "source_ms": 1797319414519,
+      "value_e18": "44071145646416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319415520,
+      "source_ms": 1797319415520,
+      "value_e18": "44071387888416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319416519,
+      "source_ms": 1797319416519,
+      "value_e18": "44071734250333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319417520,
+      "source_ms": 1797319417520,
+      "value_e18": "44072062326750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319418520,
+      "source_ms": 1797319418520,
+      "value_e18": "44072413742083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319419519,
+      "source_ms": 1797319419519,
+      "value_e18": "44072741081083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319420519,
+      "source_ms": 1797319420519,
+      "value_e18": "44073135991083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319421519,
+      "source_ms": 1797319421519,
+      "value_e18": "44073514824416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319422535,
+      "source_ms": 1797319422535,
+      "value_e18": "44073906486833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319423536,
+      "source_ms": 1797319423536,
+      "value_e18": "44074653103416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319424537,
+      "source_ms": 1797319424537,
+      "value_e18": "44075393760000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319425537,
+      "source_ms": 1797319425537,
+      "value_e18": "44076129959666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319426536,
+      "source_ms": 1797319426536,
+      "value_e18": "44076842071166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319427536,
+      "source_ms": 1797319427536,
+      "value_e18": "44077613821166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319428536,
+      "source_ms": 1797319428536,
+      "value_e18": "44078386321166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319429537,
+      "source_ms": 1797319429537,
+      "value_e18": "44079158582250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319430536,
+      "source_ms": 1797319430536,
+      "value_e18": "44079914746500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319431537,
+      "source_ms": 1797319431537,
+      "value_e18": "44080661230000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319432537,
+      "source_ms": 1797319432537,
+      "value_e18": "44081399491750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319433538,
+      "source_ms": 1797319433538,
+      "value_e18": "44082225366666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319434536,
+      "source_ms": 1797319434536,
+      "value_e18": "44083170648333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319435537,
+      "source_ms": 1797319435537,
+      "value_e18": "44084062569000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319436536,
+      "source_ms": 1797319436536,
+      "value_e18": "44084997056666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319437537,
+      "source_ms": 1797319437537,
+      "value_e18": "44085997854666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319438536,
+      "source_ms": 1797319438536,
+      "value_e18": "44087043566916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319439537,
+      "source_ms": 1797319439537,
+      "value_e18": "44088126380250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319440536,
+      "source_ms": 1797319440536,
+      "value_e18": "44089255250250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319441536,
+      "source_ms": 1797319441536,
+      "value_e18": "44090418737666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319442537,
+      "source_ms": 1797319442537,
+      "value_e18": "44091631621000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319443536,
+      "source_ms": 1797319443536,
+      "value_e18": "44092851899500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319444556,
+      "source_ms": 1797319444556,
+      "value_e18": "44094080914500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319445557,
+      "source_ms": 1797319445557,
+      "value_e18": "44095287036083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319446558,
+      "source_ms": 1797319446558,
+      "value_e18": "44096508589750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319447556,
+      "source_ms": 1797319447556,
+      "value_e18": "44097777352916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319448557,
+      "source_ms": 1797319448557,
+      "value_e18": "44099072730333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319449557,
+      "source_ms": 1797319449557,
+      "value_e18": "44100364980333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319450556,
+      "source_ms": 1797319450556,
+      "value_e18": "44101597382333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319451557,
+      "source_ms": 1797319451557,
+      "value_e18": "44102905087666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319452557,
+      "source_ms": 1797319452557,
+      "value_e18": "44104292138583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319453556,
+      "source_ms": 1797319453556,
+      "value_e18": "44105692050583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319454556,
+      "source_ms": 1797319454556,
+      "value_e18": "44107102300583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319455556,
+      "source_ms": 1797319455556,
+      "value_e18": "44108598717250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319456556,
+      "source_ms": 1797319456556,
+      "value_e18": "44110095133916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319457561,
+      "source_ms": 1797319457561,
+      "value_e18": "44111597669416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319458562,
+      "source_ms": 1797319458562,
+      "value_e18": "44113079558916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319459563,
+      "source_ms": 1797319459563,
+      "value_e18": "44114523835083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319460564,
+      "source_ms": 1797319460564,
+      "value_e18": "44115956335916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319461563,
+      "source_ms": 1797319461563,
+      "value_e18": "44117201422916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319462563,
+      "source_ms": 1797319462563,
+      "value_e18": "44118343787916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319463562,
+      "source_ms": 1797319463562,
+      "value_e18": "44119460003916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319464563,
+      "source_ms": 1797319464563,
+      "value_e18": "44120543085916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319465562,
+      "source_ms": 1797319465562,
+      "value_e18": "44121624003916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319466562,
+      "source_ms": 1797319466562,
+      "value_e18": "44122706003916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319467562,
+      "source_ms": 1797319467562,
+      "value_e18": "44123774637416666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319468563,
+      "source_ms": 1797319468563,
+      "value_e18": "44124751895916666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319469565,
+      "source_ms": 1797319469565,
+      "value_e18": "44125898481250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319470570,
+      "source_ms": 1797319470570,
+      "value_e18": "44127144484000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319471572,
+      "source_ms": 1797319471572,
+      "value_e18": "44128176293500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319472572,
+      "source_ms": 1797319472572,
+      "value_e18": "44129183139500000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319473599,
+      "source_ms": 1797319473599,
+      "value_e18": "44130204859833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319474600,
+      "source_ms": 1797319474600,
+      "value_e18": "44131123088666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319475600,
+      "source_ms": 1797319475600,
+      "value_e18": "44131926565333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319476600,
+      "source_ms": 1797319476600,
+      "value_e18": "44132714346333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319477600,
+      "source_ms": 1797319477600,
+      "value_e18": "44133610263000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319478600,
+      "source_ms": 1797319478600,
+      "value_e18": "44134564639666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319479601,
+      "source_ms": 1797319479601,
+      "value_e18": "44135561663666666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319480601,
+      "source_ms": 1797319480601,
+      "value_e18": "44136494497000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319481600,
+      "source_ms": 1797319481600,
+      "value_e18": "44137413826750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319482600,
+      "source_ms": 1797319482600,
+      "value_e18": "44138312867583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319483601,
+      "source_ms": 1797319483601,
+      "value_e18": "44138927815250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319484600,
+      "source_ms": 1797319484600,
+      "value_e18": "44139640435250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319485600,
+      "source_ms": 1797319485600,
+      "value_e18": "44140802935250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319486601,
+      "source_ms": 1797319486601,
+      "value_e18": "44141935580833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319487601,
+      "source_ms": 1797319487601,
+      "value_e18": "44143076948750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319488600,
+      "source_ms": 1797319488600,
+      "value_e18": "44144216426750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319489601,
+      "source_ms": 1797319489601,
+      "value_e18": "44145357483333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319490600,
+      "source_ms": 1797319490600,
+      "value_e18": "44146496260083333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319491600,
+      "source_ms": 1797319491600,
+      "value_e18": "44147651797583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319492600,
+      "source_ms": 1797319492600,
+      "value_e18": "44148897671750000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319493601,
+      "source_ms": 1797319493601,
+      "value_e18": "44150082631166666666667"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319494601,
+      "source_ms": 1797319494601,
+      "value_e18": "44151175250333333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319495600,
+      "source_ms": 1797319495600,
+      "value_e18": "44152250784833333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319496601,
+      "source_ms": 1797319496601,
+      "value_e18": "44153296663000000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319497600,
+      "source_ms": 1797319497600,
+      "value_e18": "44154338913250000000000"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319498601,
+      "source_ms": 1797319498601,
+      "value_e18": "44155362576583333333333"
+    },
+    {
+      "topic": "crypto_prices_twap_sixty",
+      "recv_ms": 1797319499601,
+      "source_ms": 1797319499601,
+      "value_e18": "44156417243250000000000"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "started_at_ms": 1797289004529,
+  "updated_at_ms": 1797319586142,
+  "pid": 2215542,
+  "ws_book_connected": true,
+  "ws_ref_connected": true,
+  "current_window_slug": "btc-updown-5m-1797319500",
+  "warmed_up": true,
+  "warmup_windows": 12,
+  "windows_observed": 104,
+  "stake_usdc": "1.00",
+  "virtual_max_loss_usdc": "2.00",
+  "ref_source": "synthetic-usd",
+  "settlement_mode": "gamma",
+  "tracks": {
+    "1000ms": {
+      "signals": 28,
+      "filled": 28,
+      "no_match": 0,
+      "stale": 0,
+      "unhealthy": 0,
+      "wins": 27,
+      "losses": 1,
+      "pending": 0,
+      "win_rate": 0.9643,
+      "avg_entry_price": "0.6879",
+      "avg_slippage": "-0.0150",
+      "net_pnl_usdc": "11.184772",
+      "max_drawdown_usdc": "1.000000",
+      "current_loss_streak": 0,
+      "max_loss_streak": 1,
+      "virtual_breaker_tripped": false,
+      "virtual_breaker_tripped_at_ms": null
+    },
+    "250ms": {
+      "signals": 28,
+      "filled": 28,
+      "no_match": 0,
+      "stale": 0,
+      "unhealthy": 0,
+      "wins": 27,
+      "losses": 1,
+      "pending": 0,
+      "win_rate": 0.9643,
+      "avg_entry_price": "0.7004",
+      "avg_slippage": "-0.0025",
+      "net_pnl_usdc": "10.586139",
+      "max_drawdown_usdc": "1.000000",
+      "current_loss_streak": 0,
+      "max_loss_streak": 1,
+      "virtual_breaker_tripped": false,
+      "virtual_breaker_tripped_at_ms": null
+    }
+  },
+  "recent_trades": [
+    {
+      "slug": "btc-updown-5m-1797305700",
+      "window_start_ms": 1797305700000,
+      "signal_ts_ms": 1797305945004,
+      "side": "Down",
+      "ask_sig": "0.77",
+      "cap": "0.78",
+      "p_fair": 0.9058729710672976,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.72",
+          "slippage": "-0.05",
+          "net_pnl_usdc": "0.369445",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.77",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.283766",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797306000",
+      "window_start_ms": 1797306000000,
+      "signal_ts_ms": 1797306241000,
+      "side": "Up",
+      "ask_sig": "0.59",
+      "cap": "0.62",
+      "p_fair": 0.7414111540895798,
+      "settled": true,
+      "winner": "Up",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.58",
+          "slippage": "-0.01",
+          "net_pnl_usdc": "0.687931",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.59",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.660169",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797307200",
+      "window_start_ms": 1797307200000,
+      "signal_ts_ms": 1797307473003,
+      "side": "Down",
+      "ask_sig": "0.88",
+      "cap": "0.88",
+      "p_fair": 1.0,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.86",
+          "slippage": "-0.02",
+          "net_pnl_usdc": "0.154651",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.86",
+          "slippage": "-0.02",
+          "net_pnl_usdc": "0.154651",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797307800",
+      "window_start_ms": 1797307800000,
+      "signal_ts_ms": 1797308077004,
+      "side": "Up",
+      "ask_sig": "0.57",
+      "cap": "0.87",
+      "p_fair": 0.9934024630265468,
+      "settled": true,
+      "winner": "Up",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.57",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.716667",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.57",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.716667",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797308400",
+      "window_start_ms": 1797308400000,
+      "signal_ts_ms": 1797308647004,
+      "side": "Up",
+      "ask_sig": "0.66",
+      "cap": "0.67",
+      "p_fair": 0.7902260067142227,
+      "settled": true,
+      "winner": "Up",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.65",
+          "slippage": "-0.01",
+          "net_pnl_usdc": "0.511539",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.66",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.489394",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797309300",
+      "window_start_ms": 1797309300000,
+      "signal_ts_ms": 1797309540003,
+      "side": "Down",
+      "ask_sig": "0.76",
+      "cap": "0.76",
+      "p_fair": 0.8864877118657142,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.76",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.300000",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.76",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.300000",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797310500",
+      "window_start_ms": 1797310500000,
+      "signal_ts_ms": 1797310765000,
+      "side": "Up",
+      "ask_sig": "0.74",
+      "cap": "0.76",
+      "p_fair": 0.8880735379099265,
+      "settled": true,
+      "winner": "Up",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.70",
+          "slippage": "-0.04",
+          "net_pnl_usdc": "0.407142",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.74",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.333783",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797312000",
+      "window_start_ms": 1797312000000,
+      "signal_ts_ms": 1797312242002,
+      "side": "Down",
+      "ask_sig": "0.56",
+      "cap": "0.86",
+      "p_fair": 0.9845346866726772,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.57",
+          "slippage": "0.01",
+          "net_pnl_usdc": "0.716667",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.57",
+          "slippage": "0.01",
+          "net_pnl_usdc": "0.716667",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797312300",
+      "window_start_ms": 1797312300000,
+      "signal_ts_ms": 1797312541002,
+      "side": "Down",
+      "ask_sig": "0.76",
+      "cap": "0.76",
+      "p_fair": 0.8849368609420485,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.76",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.300000",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.76",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.300000",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797313200",
+      "window_start_ms": 1797313200000,
+      "signal_ts_ms": 1797313441000,
+      "side": "Down",
+      "ask_sig": "0.85",
+      "cap": "0.85",
+      "p_fair": 0.972061776127815,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.85",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.167647",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.85",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.167647",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797314100",
+      "window_start_ms": 1797314100000,
+      "signal_ts_ms": 1797314340002,
+      "side": "Down",
+      "ask_sig": "0.6",
+      "cap": "0.66",
+      "p_fair": 0.7808805976067938,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.60",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.633334",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.60",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.633334",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797316200",
+      "window_start_ms": 1797316200000,
+      "signal_ts_ms": 1797316449006,
+      "side": "Up",
+      "ask_sig": "0.74",
+      "cap": "0.80",
+      "p_fair": 0.9230917409053203,
+      "settled": true,
+      "winner": "Up",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.69",
+          "slippage": "-0.05",
+          "net_pnl_usdc": "0.426811",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.74",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.333783",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797317400",
+      "window_start_ms": 1797317400000,
+      "signal_ts_ms": 1797317650003,
+      "side": "Down",
+      "ask_sig": "0.68",
+      "cap": "0.77",
+      "p_fair": 0.8934723101423458,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.66",
+          "slippage": "-0.02",
+          "net_pnl_usdc": "0.489394",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.67",
+          "slippage": "-0.01",
+          "net_pnl_usdc": "0.467910",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797317700",
+      "window_start_ms": 1797317700000,
+      "signal_ts_ms": 1797317951005,
+      "side": "Up",
+      "ask_sig": "0.74",
+      "cap": "0.83",
+      "p_fair": 0.9564883945554623,
+      "settled": true,
+      "winner": "Up",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.74",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.333783",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.74",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.333783",
+          "won": true
+        }
+      }
+    },
+    {
+      "slug": "btc-updown-5m-1797318900",
+      "window_start_ms": 1797318900000,
+      "signal_ts_ms": 1797319174000,
+      "side": "Down",
+      "ask_sig": "0.56",
+      "cap": "0.87",
+      "p_fair": 0.9999895871913589,
+      "settled": true,
+      "winner": "Down",
+      "tracks": {
+        "1000ms": {
+          "status": "filled",
+          "entry_price": "0.54",
+          "slippage": "-0.02",
+          "net_pnl_usdc": "0.809259",
+          "won": true
+        },
+        "250ms": {
+          "status": "filled",
+          "entry_price": "0.56",
+          "slippage": "0.00",
+          "net_pnl_usdc": "0.746428",
+          "won": true
+        }
+      }
+    }
+  ]
+}
