@@ -1,0 +1,70 @@
+{
+  "task": "DP-DESKTOP-FILL-OBSERVATION-SYNC-RELEASE-01",
+  "archive_task": "DP-DESKTOP-FILL-OBSERVATION-SYNC-RELEASE-ARCHIVE-01",
+  "stage": "Promote the FIX-01 accepted RC to the formal local Windows Desktop EXE, back up the old binary, and verify the promoted formal binary against the real local production mirror. Local Windows Desktop only; production VPS and Shadow service untouched.",
+  "created_at": "2026-12-15T10:46:11Z",
+  "repo_head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+  "repo_branch": "main",
+  "worktree_note": "Promotion was binary-only. Main project source was not committed or pushed; the FIX-01 source edits remain an uncommitted working-tree state. Production VPS/Shadow service was not stopped, restarted, configured or written; no dp-live enabled, no kill-switch released, no trading credential loaded, no order placed/cancelled. Local mirror, cache, old EXE backup and historical data were retained.",
+  "target": {
+    "run_id": "20261214-225644-48cd59c652e4",
+    "sidecar_file": "shadow_fill_observations.jsonl",
+    "sidecar_size_bytes": 340838,
+    "sidecar_lines": 385,
+    "sidecar_sha256": "f7ddf98f92e1e19f59e5faf9c490d45c1220043ba7e56c9282e1e13e08e507f7",
+    "sidecar_manifest_status": "synced",
+    "formal_exe_sha256": "00c10ce95ec4fbf42418178395797ef4a64cfe6e9bfe61b888f8045c23c39dd3",
+    "formal_exe_size_bytes": 28433920,
+    "previous_exe_sha256": "c8f892a5837de78a1ae097cc3b192a47492e38e6c629833ff8b50c2cb55197ac",
+    "previous_exe_size_bytes": 28410880,
+    "backup_sha256": "c8f892a5837de78a1ae097cc3b192a47492e38e6c629833ff8b50c2cb55197ac",
+    "running_pid": 26672,
+    "probe_note": "No production endpoint host/account/port, credential or key is recorded in this package. Local checkout paths are shown as <repo>/… and the system temp directory as <local-temp>/…"
+  },
+  "evidence_commit": "4b64add5f05fc902668cc26406f4537432a01837",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/4b64add5f05fc902668cc26406f4537432a01837/shadow-fill-observation-sync-release-01/",
+  "raw_base_note": "Links are pinned to the evidence commit SHA, not to main or a CDN cache. Raw serves files only; opening the bare directory base URL returns 404 by design. Open full file URLs. The MANIFEST.json commit is recorded separately below; artifact bytes and hashes are pinned in the files list and SHA256SUMS.",
+  "promotion": {
+    "verdict": "RC and formal EXE matched on SHA256 and size before replacement; old EXE was backed up and hashed; RC copied to a staging temp file, re-hashed, then atomically published; post-publish formal EXE hash and size re-verified. No rollback condition was triggered.",
+    "steps": [
+      "Pre-check: no Desktop process running; no shortcut targets the EXE; old EXE hash/size/mtime recorded.",
+      "Backup: old EXE copied to release/backup, backup SHA256 matches the previous formal EXE.",
+      "Staging: RC copied to deep-prediction-desktop.exe.new; temp file hash and size match the RC source before publish.",
+      "Atomic publish: temp moved over the formal EXE; post-publish formal hash 00c10ce9…39dd3, size 28,433,920.",
+      "Launch: started from the formal EXE path (not the RC temp dir); running PID 26672, in-process file hash matches."
+    ],
+    "rollback": "Restore the backup file over the formal EXE and verify the hash returns to c8f892a5…197ac, size 28,410,880."
+  },
+  "gui_verification": {
+    "selected_run": "20261214-225644-48cd59c652e4 (latest in the local mirror; no newer legal run present locally)",
+    "sidecar_consistency": "Local sidecar 340,838 B / 385 lines / f7ddf98f…e507f7 matches the sync manifest record count, size, SHA256 and status synced.",
+    "sampled_trades": [
+      {"slug": "btc-updown-5m-1797322200", "side": "UP", "ledger_row": 32, "entry_250ms": 0.72, "entry_1000ms": 0.70, "pnl_250ms": "+0.369445", "pnl_1000ms": "+0.407142"},
+      {"slug": "btc-updown-5m-1797321900", "side": "DOWN", "ledger_row": 31, "entry_250ms": 0.74, "entry_1000ms": 0.74, "pnl_250ms": "+0.333783", "pnl_1000ms": "+0.333783"}
+    ],
+    "five_points": "T0, +250ms, +1s, +3s, +10s shown on both 250ms and 1000ms tracks. Blind stale/expired book and GENERATION_MISMATCH states are preserved; missing quotes are not priced or interpolated.",
+    "legacy_run": "20261214-144804-082badaa045b has no sidecar on source or mirror; manifest marks observations_file_present=false / status absent, read side classifies as source-absent, not sync failure.",
+    "unchanged": "Ledger prices, fees and PnL match the ledger and the FIX-01 trace; no historical PnL was recomputed or modified."
+  },
+  "privacy_sanitization": {
+    "removed": "SSH host, IP, port, account, credentials, private keys, seed and signing keys are absent from this package. The Windows username and the C:\\Users\\… temp prefix were replaced with <local-temp>; the checkout absolute path was replaced with <repo>.",
+    "kept": "Minimal sample needed to prove the real GUI: run_id, two trade slugs, prices, book statuses, generation ids, and binary/sidecar SHA256 values. No full production trades ledger and no full observation sidecar are included.",
+    "originals_preserved": "The original local delivery directory was not overwritten; public copies were sanitized separately."
+  },
+  "files": [
+    {"filename": "REPORT.md", "mime_type": "text/markdown", "size_bytes": 4097, "sha256": "3540c838b24608ff3f1d49188a83aad2a02b9b21781522a7b3fd70b9f0c109fb", "evidence_level": "UI_TEST", "description": "Release promotion report: before/after binary fingerprints, three-hash staging and atomic publish flow, GUI verification summary, rollback path, red-line compliance."},
+    {"filename": "DESKTOP_RUNTIME.txt", "mime_type": "text/plain", "size_bytes": 2095, "sha256": "95f8a7600120aab35a080907cb832ae01047e6617fae01f94089e8bc0e46a21a", "evidence_level": "UI_TEST", "description": "Formal EXE, RC source, old EXE backup and running-process fingerprints (sanitized paths); untouched debug build hash."},
+    {"filename": "SYNC_AUDIT.csv", "mime_type": "text/csv", "size_bytes": 1284, "sha256": "aedee3480c0244bfc6f3ad18fc645ca7fb751611f16cff9800a813c7040a6cec", "evidence_level": "LIVE_VENUE", "description": "Per-run file size, lines, SHA256 and manifest status for the current run and the legacy sidecar-absent run."},
+    {"filename": "GUI_TRACE_VERIFY.md", "mime_type": "text/markdown", "size_bytes": 4068, "sha256": "b42717ba725e4810f19588bc65aea8a2b4663a80ee4cea5df6aeb278f5cf6162", "evidence_level": "LIVE_VENUE", "description": "Two sampled trades x two tracks, five-point GUI book/state table matched against the FIX-01 trace; unchanged price/fee/PnL checklist."},
+    {"filename": "REPRODUCE.md", "mime_type": "text/markdown", "size_bytes": 3349, "sha256": "9968811d3853a53996cd24aead7d0cd70b813680df393c757b8307b7d791535d", "evidence_level": "UNIT", "description": "Promotion and verification steps, source file pointers, FIX-01 test baseline, and scope/boundary rules."},
+    {"filename": "GUI_EVIDENCE/formal-shadow-overview.png", "mime_type": "image/png", "size_bytes": 183706, "sha256": "91c3faa49c5333250601b659e9994fb75270b9932cccb261f30983a1172d20be", "evidence_level": "SCREENSHOT", "description": "Formal EXE Shadow overview: target run 20261214-225644-48cd59c652e4, 39 ledger rows, Filled 250ms 39 / 1000ms 38. 2182x1406, DPI 144, scale 1.5."},
+    {"filename": "GUI_EVIDENCE/formal-detail-1797322200-header.png", "mime_type": "image/png", "size_bytes": 221497, "sha256": "d3f6fd2e57b3cbc4d949f6b4a07e0fd04177b9ec51fcf708762f7e5479788405", "evidence_level": "SCREENSHOT", "description": "Row 32 UP decision header: slug btc-updown-5m-1797322200, ledger source run, two-track entry prices 0.72 / 0.70."},
+    {"filename": "GUI_EVIDENCE/formal-detail-1797322200-both-tracks.png", "mime_type": "image/png", "size_bytes": 175303, "sha256": "4bad6304b1c26af4e43769fa419e5481aa3b11a254dec4c7ed976874403a047e", "evidence_level": "SCREENSHOT", "description": "Row 32 both tracks five points; T0/250ms/1s/3s captured, +10s generation mismatch 0.95/0.96."},
+    {"filename": "GUI_EVIDENCE/formal-detail-1797321900-header.png", "mime_type": "image/png", "size_bytes": 181861, "sha256": "28efdd9b9f75d05466525e1ed9d1177fb7d584d139e11517c073091b9822b4cf", "evidence_level": "SCREENSHOT", "description": "Row 31 DOWN decision header: slug btc-updown-5m-1797321900, ledger source run, two-track entry price 0.74."},
+    {"filename": "GUI_EVIDENCE/formal-detail-1797321900-both-tracks.png", "mime_type": "image/png", "size_bytes": 153767, "sha256": "3c55281b88070221b845dcb76c60ca05b88a799780027aa1b4576159eaadedee", "evidence_level": "SCREENSHOT", "description": "Row 31 both tracks five points; +3s Blind stale/expired book, +10s generation mismatch 0.99 / ask absent."},
+    {"filename": "SHA256SUMS", "mime_type": "text/plain", "size_bytes": 994, "sha256": "d74a9e17999493ea3941d564b55b8515cfdbbb693ed040d7f1e01a6bf5cfa400", "evidence_level": "CHECKSUM", "description": "SHA256 over the archived artifacts and screenshots in this directory."}
+  ],
+  "file_count": 11,
+  "synthetic_vs_real": "Screenshots were taken from the promoted formal binary reading the real local production mirror; no MOCK fixture is presented as production data. The mirror trade rows are the shadow (paper) ledger, not real orders; observation levels are indicators, not realized exit PnL. No service was stopped/restarted, no production file changed, no observation backfilled, no credential loaded, no order placed.",
+  "red_lines": "No dp-live enabled, no kill-switch released, no trading credentials loaded, no real order placed/cancelled/permission changed; production Shadow binary not restarted or replaced; strategy, prices, fees, PnL or settlement logic unchanged; no new WebSocket/service/DB/daemon/background poller; historical ledger and mirror/cache retained; main project not committed or pushed."
+}
