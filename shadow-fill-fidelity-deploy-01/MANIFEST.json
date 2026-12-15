@@ -6,9 +6,26 @@
   "repo_branch": "main",
   "repo_sync": "origin/main...main = behind 0 / ahead 34",
   "worktree_note": "178 porcelain (57 modified tracked + 121 untracked) pre-existing changes untouched this round. No git add/commit/push on the main repo.",
-  "evidence_commit": "bc99bf8deeaa2f3f23f899c51deaf511b71e359b",
+  "evidence_commit": "128977cb450ae4b4234bd7129cb274dd928f8022",
   "raw_base": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/",
-  "raw_base_note": "Branch-relative base always resolves to the current main HEAD; evidence_commit bc99bf8 is the verified snapshot (all files HTTP 200, artifact hashes match SHA256SUMS). The docs live on the docs commits, so do NOT use the product-only commit 688b9db as a docs base (404 there). Immutable artifacts are pinned by SHA256 below, not by commit pointer.",
+  "raw_base_note": "Raw/CDN serve files only, no directory listing: opening the bare base URL returns 404 by design. Open full file URLs only. evidence_commit 128977c is the verified snapshot (all files HTTP 200, artifact hashes match SHA256SUMS). The docs live on docs commits; do NOT use the product-only commit 688b9db as a docs base (404 there). Immutable artifacts are pinned by SHA256 below, not by commit pointer.",
+  "file_links": {
+    "REPORT.md": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/REPORT.md",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-deploy-01/REPORT.md",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-deploy-01/REPORT.md"
+    },
+    "MANIFEST.json": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/MANIFEST.json",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-deploy-01/MANIFEST.json",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-deploy-01/MANIFEST.json"
+    },
+    "SHA256SUMS": {
+      "raw": "https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/SHA256SUMS",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-deploy-01/SHA256SUMS",
+      "blob": "https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-deploy-01/SHA256SUMS"
+    }
+  },
   "artifacts": {
     "linux_shadow_rc": {
       "build_host": "WSL2 Alpine native x86_64-unknown-linux-musl, cargo +stable build --release --locked --bin deep-prediction",

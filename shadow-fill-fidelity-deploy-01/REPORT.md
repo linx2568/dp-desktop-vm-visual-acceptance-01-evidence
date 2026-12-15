@@ -4,8 +4,16 @@
 - 结论：**Shadow 观察功能已部署上线，服务 active/running，未启用 Live，Kill Switch 仍 engaged。**
 - 真实成交后五时点观察：**尚待首笔真实 Filled 样本验证**（新 run 仍在 warmup，截止报告时 0 成交、0 观察记录，未伪造任何样本）。
 - 报告时间：2026-12-15T07:05:49+08:00
-- 已核验快照 commit：`bc99bf8deeaa2f3f23f899c51deaf511b71e359b`（全部文件 HTTP 200，产物哈希与 SHA256SUMS 一致）
-- Raw 基准（分支相对，恒指向 main 最新）：`https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/`
+- 已核验快照 commit：`128977cb450ae4b4234bd7129cb274dd928f8022`（全部文件 HTTP 200，产物哈希与 SHA256SUMS 一致）
+- 注意：Raw / CDN **不支持目录列表**，直接打开目录基址会 404；必须打开下面的**完整文件链接**。
+- 完整文件链接（三通道，任选其一，内容一致）：
+
+  | 文件 | GitHub Raw | jsDelivr 镜像 | GitHub 页面 |
+  |---|---|---|---|
+  | REPORT.md | https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/REPORT.md | https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-deploy-01/REPORT.md | https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-deploy-01/REPORT.md |
+  | MANIFEST.json | https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/MANIFEST.json | https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-deploy-01/MANIFEST.json | https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-deploy-01/MANIFEST.json |
+  | SHA256SUMS | https://raw.githubusercontent.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/main/shadow-fill-fidelity-deploy-01/SHA256SUMS | https://cdn.jsdelivr.net/gh/linx2568/dp-desktop-vm-visual-acceptance-01-evidence@main/shadow-fill-fidelity-deploy-01/SHA256SUMS | https://github.com/linx2568/dp-desktop-vm-visual-acceptance-01-evidence/blob/main/shadow-fill-fidelity-deploy-01/SHA256SUMS |
+
 - 说明：文档在 docs commit 上，仅含产物的 commit `688b9db` 不含 REPORT/MANIFEST/SHA256SUMS，取该 commit 会 404；不可作为文档基准。产物文件以本报告 SHA256SUMS 中的哈希为准，不依赖 commit 指针。
 
 标记约定：`[已实测]` 本轮在生产/构建机上实际读数或命令验证；`[未验证]` 本轮未能验证、需后续样本或另行批准。
